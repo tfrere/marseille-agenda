@@ -86,16 +86,6 @@ LOCATION:La Colorada
 URL:https://www.instagram.com/p/DdW7GkytFy7/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Dinosaures de Provence
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20270621
-UID:5ea844f05bff@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://musees.marseille.fr/dinosaures-de-provence
-LOCATION:[mac] Musée d'art contemporain
-URL:https://musees.marseille.fr/dinosaures-de-provence
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Souffles terrestres
 DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261214
@@ -175,34 +165,6 @@ LOCATION:Friche la Belle de Mai - Studio Accrorap\, 2ᵉ étage de la Manu
 URL:https://www.instagram.com/p/DfZ2VvPCJDd/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:JEST #6 : Jamais d’Eux Sans Toi
-DTSTART;VALUE=DATE:20261122
-DTEND;VALUE=DATE:20261129
-UID:2ee448883d81@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Le festival JEST est un temps de rencontres artistiques d’un
-  nouveau genre dédié à la création et l'expérimentation musicale. All
- iant exigence artistique et éclectisme\, le festival fait rayonner autant
-  la scène locale qu’internationale à...\nhttps://www.lafriche.org/even
- ements/jest-6-jamais-deux-sans-toi/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/jest-6-jamais-deux-sans-toi/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Entrez libres
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261129
-UID:a213f00bdaa2@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab
-  propose de découvrir un ensemble d'activités créatives en lien avec la
-  résistance : Venez jouer en autonomie avec les codes de la vidéo survei
- llance\, de l’IA ou des techniques L...\nPrix : Gratuit !\nhttps://www.l
- afriche.org/evenements/entrez-libres-7/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/entrez-libres-7/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:6 + (1+1+1) / Morellet mis à neuf
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20280131
@@ -225,42 +187,6 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Françé
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261129
-UID:14c06e7c9382@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://theatre-lacriee.com/programmation/evenements/france
-LOCATION:Théâtre La Criée
-URL:https://theatre-lacriee.com/programmation/evenements/france
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FamilyTech
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-UID:d9acb8ad495a@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Création d'hologrammes\, fabrication de vos propres fanzines
- \, mapping video et plein d'autres surprises vous attendent ! Une proposit
- ion de CHRONIQUES\nPrix : Gratuit !\nhttps://www.lafriche.org/evenements/f
- amilytech-10/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/familytech-10/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Report du spectacle Tic-Tac et de la Boum le 2 décembre
-DTSTART;TZID=Europe/Paris:20261128T100000
-DTEND;TZID=Europe/Paris:20261128T180000
-UID:ecaf546f10b9@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
- a.com/bibliotheque-lalcazar-marseille/events/10100352_report-du-spectacle-
- tic-tac-et-de-la-boum-le-2-decembre
-LOCATION:Alcazar - Bibliothèque de l'Alcazar
-URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/10100352
- _report-du-spectacle-tic-tac-et-de-la-boum-le-2-decembre
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Primed : le festival de la Méditerranée en Images
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261206
@@ -272,154 +198,6 @@ DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
 LOCATION:Alcazar - Bibliothèque de l'Alcazar
 URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/46911674
  _primed-le-festival-de-la-mediterranee-en-images
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Baby populaire
-DTSTART;TZID=Europe/Paris:20261128T103000
-DTEND;TZID=Europe/Paris:20261128T111500
-UID:37aa59b98670@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://mucem.org/evenement/baby-populaire/
-LOCATION:Mucem - J4
-URL:https://mucem.org/evenement/baby-populaire/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le Marché du Samedi Vert
-DTSTART;TZID=Europe/Paris:20261128T110000
-DTEND;TZID=Europe/Paris:20261128T160000
-UID:7676077faef4@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Le Black Friday éco-responsable Une proposition de Transforam
- a - La Ruche\nPrix : Gratuit !\nhttps://www.lafriche.org/evenements/le-mar
- che-du-samedi-vert-2/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/le-marche-du-samedi-vert-2/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:AMOUR ET BARRICADES\, la Grande Crémaillère
-DTSTART;TZID=Europe/Paris:20261128T140000
-DTEND;TZID=Europe/Paris:20261128T020000
-UID:3867334fc87f@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:
-LOCATION:La Cité des arts de la rue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Un lugar más grande
-DTSTART;TZID=Europe/Paris:20261128T140000
-DTEND;TZID=Europe/Paris:20261128T160000
-UID:47cf5b499df8@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:Dans le cadre des Rencontres solidaires organisées par l’AS
- PAS · Précédée d’une conférence à 13h\nhttps://cinemalegyptis.org/
- films/un-lugar-mas-grande/
-LOCATION:Le Gyptis
-URL:https://cinemalegyptis.org/films/un-lugar-mas-grande/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Atelier danses traditionnelles tunisiennes
-DTSTART;TZID=Europe/Paris:20261128T143000
-DTEND;TZID=Europe/Paris:20261128T170000
-UID:25a730bd5114@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://mucem.org/evenement/atelier-danses-traditionnelles-tun
- isiennes/
-LOCATION:Mucem - J4
-URL:https://mucem.org/evenement/atelier-danses-traditionnelles-tunisiennes
- /
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visite flash
-DTSTART;TZID=Europe/Paris:20261128T150000
-DTEND;TZID=Europe/Paris:20261128T160000
-UID:89418eab29e4@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Des visites commentées des expositions de 30 minutes.\nPrix :
-  Gratuit !\nhttps://www.lafriche.org/evenements/visite-flash-16/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/visite-flash-16/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Un objet\, une histoire
-DTSTART;TZID=Europe/Paris:20261128T160000
-DTEND;TZID=Europe/Paris:20261128T170000
-UID:d8e0902940fb@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://mucem.org/evenement/un-objet-une-histoire/
-LOCATION:Mucem - J4
-URL:https://mucem.org/evenement/un-objet-une-histoire/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cercle Catalan de Marseille x Festival Òmnium de Cinéma | Carto
- graphier le désir
-DTSTART;TZID=Europe/Paris:20261128T170000
-DTEND;TZID=Europe/Paris:20261128T190000
-UID:732acddb1e45@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:https://www.videodrome2.fr/cercle-catalan-de-marseille-x-festi
- val-omnium-de-cinema-cartographier-le-desir/
-LOCATION:Vidéodrome 2
-URL:https://www.videodrome2.fr/cercle-catalan-de-marseille-x-festival-omni
- um-de-cinema-cartographier-le-desir/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Présentation de "Je ne suis pas leur récit"
-DTSTART;TZID=Europe/Paris:20261128T173000
-DTEND;TZID=Europe/Paris:20261128T193000
-UID:f778c26f599a@marseille-agenda
-CATEGORIES:milite
-DESCRIPTION:https://transit-librairie.org/Presentation-de-Je-ne-suis-pas-l
- eur-recit
-LOCATION:Transit librairie
-URL:https://transit-librairie.org/Presentation-de-Je-ne-suis-pas-leur-reci
- t
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le Poulpe Savant | Que ton règne vienne de Mathias Averty
-DTSTART;TZID=Europe/Paris:20261128T193000
-DTEND;TZID=Europe/Paris:20261128T213000
-UID:41a2e694e0b0@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:https://www.videodrome2.fr/le-poulpe-savant-que-ton-regne-vien
- ne-de-mathias-averty/
-LOCATION:Vidéodrome 2
-URL:https://www.videodrome2.fr/le-poulpe-savant-que-ton-regne-vienne-de-ma
- thias-averty/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Queer me
-DTSTART;TZID=Europe/Paris:20261128T200000
-DTEND;TZID=Europe/Paris:20261128T220000
-UID:67a909f9f621@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:Avant-première en présence de la réalisatrice · En partena
- riat avec l’association Transat\nhttps://cinemalegyptis.org/films/queer-
- me/
-LOCATION:Le Gyptis
-URL:https://cinemalegyptis.org/films/queer-me/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:M U T O C O M P A 01
-DTSTART;TZID=Europe/Paris:20261128T210000
-DTEND;TZID=Europe/Paris:20261128T230000
-UID:a919853a6a8d@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Soirée avec BEAU WANZER\, NAOMIE KLAUS et MATTHIEU FUENTES.\n
- Prix : 10€ + 2€ adh.\nhttps://www.instagram.com/p/DfC1mCdy2Un/
-LOCATION:L'Embobineuse - L'EMBOBINEUSE
-URL:https://www.instagram.com/p/DfC1mCdy2Un/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:MUTOCOMPA
-DTSTART;TZID=Europe/Paris:20261128T210000
-DTEND;TZID=Europe/Paris:20261128T230000
-UID:52c8f5c63fb0@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://www.lembobineuse.biz/events/2026/11/28/beauwanzer-matt
- hieufuentes
-LOCATION:L'Embobineuse
-URL:https://www.lembobineuse.biz/events/2026/11/28/beauwanzer-matthieufuen
- tes
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cinekids : LE NOEL D'ERNEST ET CELESTINE
@@ -1694,18 +1472,6 @@ DESCRIPTION:Le 13 décembre\, pour chiner ou pour offrir\, La Baleine s’
  ttps://www.facebook.com/events/1445571474368966/
 LOCATION:La Baleine - La Baleine Marseille
 URL:https://www.facebook.com/events/1445571474368966/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Festival Trans Gaze | Plateau Radio 1 : Libre antenne ! [lsf]
-DTSTART;TZID=Europe/Paris:20261213T154500
-DTEND;TZID=Europe/Paris:20261213T174500
-UID:78850fd0f2c4@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:https://www.videodrome2.fr/festival-trans-gaze-plateau-radio-1
- -libre-antenne-lsf/
-LOCATION:Vidéodrome 2
-URL:https://www.videodrome2.fr/festival-trans-gaze-plateau-radio-1-libre-a
- ntenne-lsf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Festival Trans Gaze | Plateau radio 2 : Corps contraints avec Har
@@ -4633,8 +4399,8 @@ URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Entrez libres
-DTSTART;TZID=Europe/Paris:20270818T153000
-DTEND;TZID=Europe/Paris:20270818T173000
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
 UID:74994058c556@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab

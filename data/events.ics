@@ -11,10 +11,10 @@ DTEND;VALUE=DATE:20270426
 UID:a09713f21970@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:https://musees.marseille.fr/par-une-langue-echappee-nouveau-pa
- rcours-des-collections-modernes-et-contemporaines
+ rcours-des-collections-modernes-et-contemporaines?museum=musee-cantini
 LOCATION:[mac] Musée d'art contemporain
 URL:https://musees.marseille.fr/par-une-langue-echappee-nouveau-parcours-d
- es-collections-modernes-et-contemporaines
+ es-collections-modernes-et-contemporaines?museum=musee-cantini
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AFRICA - Louisa Babari
@@ -198,33 +198,6 @@ DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
 LOCATION:Alcazar - Bibliothèque de l'Alcazar
 URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/46911674
  _primed-le-festival-de-la-mediterranee-en-images
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cinekids : LE NOEL D'ERNEST ET CELESTINE
-DTSTART;TZID=Europe/Paris:20261129T153000
-DTEND;TZID=Europe/Paris:20261129T173000
-UID:33f452a8351b@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:Tous les derniers dimanches c'est CINEKIDS au Variétés ! Un 
- film suivi d'un atelier en accès libre et d'un goûter offert par le Bioc
- oop la Joliette. Dimanche 29 novembre à 15h30 Atelier "Fabrique ta d\nhtt
- ps://lesvarietes-marseille.com/FR/fiche-film-cinema/MTS47I/le-noel-d-ernes
- t-et-celestine.html
-LOCATION:Les Variétés - 37 rue Vincent Scotto\, 13001 Marseille\, France
-URL:https://lesvarietes-marseille.com/FR/fiche-film-cinema/MTS47I/le-noel-
- d-ernest-et-celestine.html
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ecrans d'Aflam | Treat Me Like Your Mother de Mohamad Abdouni
-DTSTART;TZID=Europe/Paris:20261129T193000
-DTEND;TZID=Europe/Paris:20261129T213000
-UID:f5e8837af3da@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:https://www.videodrome2.fr/ecrans-daflam-treat-me-like-your-mo
- ther-de-mohamad-abdouni/
-LOCATION:Vidéodrome 2
-URL:https://www.videodrome2.fr/ecrans-daflam-treat-me-like-your-mother-de-
- mohamad-abdouni/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:#Faire Famille - Machines à Histoires et Zelie – Les résidence
@@ -2234,10 +2207,10 @@ LOCATION:Mucem - Fort Saint-Jean / MucemLab
 URL:https://mucem.org/evenement/la-commission-denquete/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Atelier danse contemporaine - Océane Crouzer\, Cie Leïla Ka
+SUMMARY:Atelier danse contemporaine - Océane Crouzier\, Cie Leïla Ka
 DTSTART;TZID=Europe/Paris:20270109T143000
 DTEND;TZID=Europe/Paris:20270109T170000
-UID:d0f71f616e0f@marseille-agenda
+UID:6bd744d68ecd@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:https://mucem.org/evenement/atelier-danse-contemporaine-oceane
  -crouzer-cie-leila-ka/
@@ -4400,7 +4373,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Entrez libres
 DTSTART;VALUE=DATE:20270818
-DTEND;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
 UID:74994058c556@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab

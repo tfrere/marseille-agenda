@@ -11,10 +11,10 @@ DTEND;VALUE=DATE:20270426
 UID:a09713f21970@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:https://musees.marseille.fr/par-une-langue-echappee-nouveau-pa
- rcours-des-collections-modernes-et-contemporaines?museum=musee-cantini
+ rcours-des-collections-modernes-et-contemporaines
 LOCATION:[mac] Musée d'art contemporain
 URL:https://musees.marseille.fr/par-une-langue-echappee-nouveau-parcours-d
- es-collections-modernes-et-contemporaines?museum=musee-cantini
+ es-collections-modernes-et-contemporaines
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AFRICA - Louisa Babari
@@ -185,69 +185,6 @@ DESCRIPTION:Exposition de microédition Une proposition de Le Dernier Cri
  -daisuke-ichiba/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Primed : le festival de la Méditerranée en Images
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261206
-UID:7300441b9286@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
- a.com/bibliotheque-lalcazar-marseille/events/46911674_primed-le-festival-d
- e-la-mediterranee-en-images
-LOCATION:Alcazar - Bibliothèque de l'Alcazar
-URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/46911674
- _primed-le-festival-de-la-mediterranee-en-images
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:#Faire Famille - Machines à Histoires et Zelie – Les résidence
- s de la Martinerie
-DTSTART;TZID=Europe/Paris:20261130T090000
-DTEND;TZID=Europe/Paris:20261130T110000
-UID:4a9aff7b8a01@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://lafabulerie.com/agenda/faire-famille-machines-a-histoi
- res-et-zelie-les-residences-de-la-martinerie/
-LOCATION:La Fabulerie
-URL:https://lafabulerie.com/agenda/faire-famille-machines-a-histoires-et-z
- elie-les-residences-de-la-martinerie/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cycle 2 - Initiation à l'histoire générale de l'art : le Moyen 
- Âge européen et byzantin\, du Ve au XVe siècle.
-DTSTART;TZID=Europe/Paris:20261130T140000
-DTEND;TZID=Europe/Paris:20261130T153000
-UID:1ab5bc5b804f@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://mucem.org/evenement/cycle-2-initiation-a-lhistoire-gen
- erale-de-lart-le-moyen-age-europeen-et-byzantin-du-ve-au-xve-siecle/
-LOCATION:Mucem - J4 / Auditorium
-URL:https://mucem.org/evenement/cycle-2-initiation-a-lhistoire-generale-de
- -lart-le-moyen-age-europeen-et-byzantin-du-ve-au-xve-siecle/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Marché paysan
-DTSTART;TZID=Europe/Paris:20261130T160000
-DTEND;TZID=Europe/Paris:20261130T200000
-UID:a0b1ccf2a99b@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Le traditionnel marché des producteurs\, tous les lundis\, po
- ur faire ses courses Une proposition de Les Grandes Tables\nPrix : Entrée
-  libre\nhttps://www.lafriche.org/evenements/marche-paysan/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/marche-paysan/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Pédocriminalité\, des faits divers aux crimes systémiques
-DTSTART;TZID=Europe/Paris:20261130T190000
-DTEND;TZID=Europe/Paris:20261130T203000
-UID:705ca8c7ed44@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/pedocriminalite-de
- s-faits-divers-aux-crimes-systemiques/
-LOCATION:Mucem - J4 / Auditorium
-URL:https://mucem.org/evenement/pedocriminalite-des-faits-divers-aux-crime
- s-systemiques/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Carnaval des Animaux

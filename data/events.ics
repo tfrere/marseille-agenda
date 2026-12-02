@@ -187,69 +187,6 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Le Carnaval des Animaux
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-UID:d578521ab2e0@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://theatre-lacriee.com/programmation/evenements/le-carnav
- al-des-animaux
-LOCATION:Théâtre La Criée
-URL:https://theatre-lacriee.com/programmation/evenements/le-carnaval-des-a
- nimaux
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le Miracle Kirghiz – 1964-1975 | cycle cinéma
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-UID:64fc272b7a46@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:https://www.videodrome2.fr/le-miracle-kirghiz-1964-1975-cycle-
- cinema/
-LOCATION:Vidéodrome 2
-URL:https://www.videodrome2.fr/le-miracle-kirghiz-1964-1975-cycle-cinema/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visite de l'appartement témoin
-DTSTART;TZID=Europe/Paris:20261201T140000
-DTEND;TZID=Europe/Paris:20261201T153000
-UID:080a35bb855e@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/visite-des-reserve
- s-du-mucem/
-LOCATION:Mucem - Le Centre de Conservation et de Ressources
-URL:https://mucem.org/evenement/visite-des-reserves-du-mucem/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le Miracle Kirghiz – 1964-1975  | Les Montagnes blanches (Бе
- лые горы - Belyie gory)
-DTSTART;TZID=Europe/Paris:20261201T193000
-DTEND;TZID=Europe/Paris:20261201T213000
-UID:fd2e7110ed5e@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:https://www.videodrome2.fr/le-miracle-kirghiz-1964-1975-les-mo
- ntagnes-blanches-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b5-%d0%b3%d0%be%d1%80%d1%8b-b
- elyie-gory/
-LOCATION:Vidéodrome 2
-URL:https://www.videodrome2.fr/le-miracle-kirghiz-1964-1975-les-montagnes-
- blanches-%d0%b1%d0%b5%d0%bb%d1%8b%d0%b5-%d0%b3%d0%be%d1%80%d1%8b-belyie-go
- ry/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[migrant'scène] PROMIS LE CIEL d'Erige Sehiri
-DTSTART;TZID=Europe/Paris:20261201T200000
-DTEND;TZID=Europe/Paris:20261201T220000
-UID:84523bfb3f26@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:▉ en présence de militant·es de la Cimade ▉ en partenari
- at avec La Cimade\, dans le cadre de Migrant’Scène Mardi 1er décembre 
- | 20h 𝗣𝗥𝗢𝗠𝗜𝗦 𝗟𝗘 𝗖𝗜𝗘𝗟 d'Erige Sehiri Av
- ec Aïssa Maïga\, Deborah Christelle Lo\nhttps://marseillecinemalabaleine
- .cine.boutique/
-LOCATION:La Baleine - La Baleine Marseille
-URL:https://marseillecinemalabaleine.cine.boutique/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Les Petits Mercredis
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
@@ -480,6 +417,18 @@ LOCATION:L'Intermédiaire - L'INTERMEDIAIRE
 URL:https://www.instagram.com/p/DfhHw8rt8Nr/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Dakeez à Marseille
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+UID:eb47dc47bed8@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Le phénomène DAKEEZ poursuit son ascension avec une premièr
+ e tournée solo et une date au Cabaret ! Une proposition de Cabaret Aléat
+ oire\nhttps://www.lafriche.org/evenements/dakeez-marseille/
+LOCATION:Friche la Belle de Mai
+URL:https://www.lafriche.org/evenements/dakeez-marseille/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Club de lecture ado
 DTSTART;TZID=Europe/Paris:20261204T170000
 DTEND;TZID=Europe/Paris:20261204T183000
@@ -543,18 +492,6 @@ DESCRIPTION:https://www.videodrome2.fr/le-miracle-kirghiz-1964-1975-le-nav
 LOCATION:Vidéodrome 2
 URL:https://www.videodrome2.fr/le-miracle-kirghiz-1964-1975-le-navire-blan
  c-%d0%b0%d0%ba-%d0%ba%d0%b5%d0%bc%d0%b5-belyy-parokhod/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dakeez à Marseille
-DTSTART;TZID=Europe/Paris:20261204T203000
-DTEND;TZID=Europe/Paris:20261204T230000
-UID:eb47dc47bed8@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Le phénomène DAKEEZ poursuit son ascension avec une premièr
- e tournée solo et une date au Cabaret ! Une proposition de Cabaret Aléat
- oire\nhttps://www.lafriche.org/evenements/dakeez-marseille/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/dakeez-marseille/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Arch Club

@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T06:20:22+01:00",
- "today": "2026-12-05",
+ "generated_at": "2026-12-06T06:19:45+01:00",
+ "today": "2026-12-06",
  "venues": [
   {
    "id": "amis-du-monde-diplomatique",
@@ -20,7 +20,7 @@
    "lat": 43.2966941,
    "lng": 5.3610825,
    "website": null,
-   "event_count": 148
+   "event_count": 143
   },
   {
    "id": "manifesten",
@@ -40,7 +40,7 @@
    "lat": 43.3105,
    "lng": 5.3906,
    "website": "https://www.lafriche.org/agenda/",
-   "event_count": 100
+   "event_count": 96
   },
   {
    "id": "mac-musee-d-art-contemporain",
@@ -60,7 +60,7 @@
    "lat": 43.2938,
    "lng": 5.3835,
    "website": "https://lemolotov.com/agenda/",
-   "event_count": 15
+   "event_count": 14
   },
   {
    "id": "mille-babords",
@@ -120,7 +120,7 @@
    "lat": 43.2965,
    "lng": 5.378,
    "website": "https://lesvarietes-marseille.com/FR/87/evenements-cinema-varietes-marseille.html",
-   "event_count": 1
+   "event_count": 0
   },
   {
    "id": "le-gyptis",
@@ -130,7 +130,7 @@
    "lat": 43.311,
    "lng": 5.386,
    "website": "https://cinemalegyptis.org/seances-et-evenements/",
-   "event_count": 1
+   "event_count": 0
   },
   {
    "id": "la-fabulerie",
@@ -160,7 +160,7 @@
    "lat": 43.299,
    "lng": 5.3767,
    "website": "https://openagenda.com/agendas/46688663/events.json?relative[]=upcoming&limit=300",
-   "event_count": 27
+   "event_count": 22
   },
   {
    "id": "la-colorada",
@@ -200,7 +200,7 @@
    "lat": 43.3112,
    "lng": 5.3832,
    "website": "https://www.lembobineuse.biz/events/upcoming",
-   "event_count": 1
+   "event_count": 0
   },
   {
    "id": "la-cite-des-arts-de-la-rue",
@@ -220,7 +220,7 @@
    "lat": 43.2924,
    "lng": 5.368,
    "website": "https://theatre-lacriee.com/programmation/spectacles",
-   "event_count": 19
+   "event_count": 18
   },
   {
    "id": "frac-sud",
@@ -264,7 +264,7 @@
    "verifier": "accept",
    "verifier_reason": "The exhibition is explicitly announced with dates 'Du [2026-05-08T07:00:00Z] 08 mai 2026 au [2027-04-25T16:00:00Z] 25 avril 2027' and matching URL.",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
    "lat": 43.2569,
    "lng": 5.3966
   },
@@ -332,7 +332,7 @@
    "verifier": "accept",
    "verifier_reason": "The exhibition is confirmed in the source excerpt: 'Du [2026-05-16T07:00:00Z] 16 mai 2026 au [2027-01-10T17:00:00Z] 10 janvier 2027' with URL 'https://musees.marseille.fr/adrien-vescovi'.",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
    "lat": 43.2569,
    "lng": 5.3966
   },
@@ -368,7 +368,7 @@
    "verifier": "accept",
    "verifier_reason": "The post is a forward-looking announcement (\"Début le jeudi 17 sept\", \"Début des cours : Jeudi 17 septembre 2026\") and the flyer confirms the extracted slot for that very date: \"Ce jeudi 17 septembre : cours de 17h45 à 18h45\", with the regular slot \"Dès le jeudi 24 septembre : cours de 19h00 à 20h00\" applying only from the following week. The venue matches exactly (\"La Colorada — 76 rue Consolat, 13001 Marseille\"), nothing is cancelled (\"Places limitées\" is not a sell-out), and 17 September 2026 is indeed a jeudi as written.",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3005,
    "lng": 5.387
   },
@@ -402,7 +402,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms the exhibition 'Voix Publiques - Louisa Babari' at Musée d'art contemporain [mac] from 19 septembre 2026 to 03 janvier 2027.",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
    "lat": 43.2569,
    "lng": 5.3966
   },
@@ -438,7 +438,7 @@
    "verifier": "accept",
    "verifier_reason": "The caption announces a real, dated public event at the stated venue: \"A partir del sábado 26 de setiembre Les es parte de la familia de La Colorada\", \"Todos los sábados de 10h - 11h45\", \"Precio por curso de 15 euros\", \"📍 La Colorada Marsella, 76 rue Consolat, 13001 Marseille\". Publication date 2026-09-15 precedes the start date, and 26 September 2026 is indeed a Saturday, consistent with the written weekday; no contradiction or cancellation wording appears.",
    "first_seen": "2026-09-16",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3005,
    "lng": 5.387
   },
@@ -474,7 +474,7 @@
    "verifier": "accept",
    "verifier_reason": "Caption announces a new, dated workshop: \"Nuevo taller a La Colorada... CLUB DE DESSIN... Desde el 30 de setiembre, 2 veces por mes\", with \"Dos miércoles al mes / 17h - 18h45 / Precio: 15€\". 30 September 2026 is indeed a mercredi, matches the 17:00–18:45 slot, and the venue is La Colorada; no cancellation or recap language. Note only that the end_date 2027-01-31 is not stated in the post (the series length is open-ended), which does not contradict anything written.",
    "first_seen": "2026-09-17",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3005,
    "lng": 5.387
   },
@@ -508,7 +508,7 @@
    "verifier": "accept",
    "verifier_reason": "The exhibition 'Souffles terrestres' is confirmed running 'Du [2026-10-24T07:00:00Z] 24 octobre 2026 au [2026-12-13T17:00:00Z] 13 décembre 2026' with matching URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-06",
    "lat": 43.2569,
    "lng": 5.3966
   },
@@ -537,13 +537,13 @@
    "source_url": "https://www.lafriche.org/agenda/",
    "source_kind": "html",
    "evidence": [
-    "[2026-12-05] (https://www.lafriche.org/evenements/cartographie-sensible-et-memoires-recomposees/) Biennale des Imaginaires Numériques (https://www.lafriche.org/temps-forts/biennale-des-imaginaires-numeriques-3/) Saison Méditerranée (https://www.lafriche.org/temps-forts/saison-mediterranee/) Expositi",
-    "same entry listed on every day from 2026-12-05 to 2026-12-13"
+    "[2026-12-06] (https://www.lafriche.org/evenements/cartographie-sensible-et-memoires-recomposees/) Biennale des Imaginaires Numériques (https://www.lafriche.org/temps-forts/biennale-des-imaginaires-numeriques-3/) Saison Méditerranée (https://www.lafriche.org/temps-forts/saison-mediterranee/) Expositi",
+    "same entry listed on every day from 2026-12-06 to 2026-12-13"
    ],
    "verifier": "accept",
    "verifier_reason": "The event 'Cartographie sensible et mémoires recomposées' is confirmed for 2026-11-04 with hours '14h-19h' and matching URL.",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -572,13 +572,13 @@
    "source_url": "https://www.lafriche.org/agenda/",
    "source_kind": "html",
    "evidence": [
-    "[2026-12-05] (https://www.lafriche.org/evenements/ce-que-nous-voyons-nous-regarde/) Festival Les Instants Vidéo (https://www.lafriche.org/temps-forts/festival-les-instants-video-2/) Exposition (https://www.lafriche.org/agenda/?categorie=exposition) Numérique (https://www.lafriche.org/agenda/?categor",
-    "same entry listed on every day from 2026-12-05 to 2027-01-17"
+    "[2026-12-06] (https://www.lafriche.org/evenements/ce-que-nous-voyons-nous-regarde/) Festival Les Instants Vidéo (https://www.lafriche.org/temps-forts/festival-les-instants-video-2/) Exposition (https://www.lafriche.org/agenda/?categorie=exposition) Numérique (https://www.lafriche.org/agenda/?categor",
+    "same entry listed on every day from 2026-12-06 to 2027-01-17"
    ],
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms the exhibition 'Ce que nous voyons nous regarde' starting on [2026-11-04] with hours '14h-19h' at URL https://www.lafriche.org/evenements/ce-que-nous-voyons-nous-regarde/.",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -607,13 +607,13 @@
    "source_url": "https://www.lafriche.org/agenda/",
    "source_kind": "html",
    "evidence": [
-    "[2026-12-05] (https://www.lafriche.org/evenements/desobeir-a-lere-numerique/) Biennale des Imaginaires Numériques (https://www.lafriche.org/temps-forts/biennale-des-imaginaires-numeriques-3/) Saison Méditerranée (https://www.lafriche.org/temps-forts/saison-mediterranee/) Exposition (https://www.lafr",
-    "same entry listed on every day from 2026-12-05 to 2026-12-13"
+    "[2026-12-06] (https://www.lafriche.org/evenements/desobeir-a-lere-numerique/) Biennale des Imaginaires Numériques (https://www.lafriche.org/temps-forts/biennale-des-imaginaires-numeriques-3/) Saison Méditerranée (https://www.lafriche.org/temps-forts/saison-mediterranee/) Exposition (https://www.lafr",
+    "same entry listed on every day from 2026-12-06 to 2026-12-13"
    ],
    "verifier": "accept",
    "verifier_reason": "The exhibition 'Désobéir à l’ère numérique' is scheduled for 2026-11-04 from '14h-19h' at URL https://www.lafriche.org/evenements/desobeir-a-lere-numerique/.",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -642,13 +642,13 @@
    "source_url": "https://www.lafriche.org/agenda/",
    "source_kind": "html",
    "evidence": [
-    "[2026-12-05] (https://www.lafriche.org/evenements/la-vie-farpaite/) Exposition (https://www.lafriche.org/agenda/?categorie=exposition) La vie farpaite (https://www.lafriche.org/evenements/la-vie-farpaite/) Après 20 ans à la Friche, le grand atelier de LFKs est lui-même devenu une œuvre, à découvrir ",
-    "same entry listed on every day from 2026-12-05 to 2026-12-13"
+    "[2026-12-06] (https://www.lafriche.org/evenements/la-vie-farpaite/) Exposition (https://www.lafriche.org/agenda/?categorie=exposition) La vie farpaite (https://www.lafriche.org/evenements/la-vie-farpaite/) Après 20 ans à la Friche, le grand atelier de LFKs est lui-même devenu une œuvre, à découvrir ",
+    "same entry listed on every day from 2026-12-06 to 2026-12-13"
    ],
    "verifier": "accept",
    "verifier_reason": "The event 'La vie farpaite' is confirmed for 'mercredi 4 novembre' [2026-11-04] from '14h-19h' at the extracted URL.",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -684,7 +684,7 @@
    "verifier": "accept",
    "verifier_reason": "The caption announces a future event: \"À partir du dimanche 8 novembre 2026, retrouvons-nous chaque dimanche\" with \"🕑 De 14h à 16h\" and \"📍 Studio Accrorap, 2ᵉ étage de la Manufacture, La Friche la Belle de Mai\". The start date 2026-11-08 is a Sunday (matching \"dimanche 8 novembre 2026\"), is after the publication date (2026-11-06), the 14:00 time matches \"De 14h à 16h\", the venue is inside La Friche la Belle de Mai, and the post is an announcement (not a recap) with no cancellation.",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -747,627 +747,15 @@
    "source_url": "https://www.lafriche.org/agenda/",
    "source_kind": "html",
    "evidence": [
-    "[2026-12-05] (https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/) Exposition (https://www.lafriche.org/agenda/?categorie=exposition) Le Mauvais œil 89 : Daisuke Ichiba (https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/) Exposition de microédition Une proposit",
-    "same entry listed on every day from 2026-12-05 to 2027-01-25"
+    "[2026-12-06] (https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/) Exposition (https://www.lafriche.org/agenda/?categorie=exposition) Le Mauvais œil 89 : Daisuke Ichiba (https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/) Exposition de microédition Une proposit",
+    "same entry listed on every day from 2026-12-06 to 2027-01-25"
    ],
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'jeudi 26 novembre' with time '10h', matching the extracted exhibition 'Le mauvais œil 89 : Daisuke Ichiba'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
-  },
-  {
-   "uid": "077c3fca4c7c",
-   "venue_id": "friche-la-belle-de-mai",
-   "venue_name": "Friche la Belle de Mai",
-   "category": "culture",
-   "title": "Entrez libres",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-02",
-   "start_time": "14:00:00",
-   "end_date": "2026-12-05",
-   "end_time": "15:30:00",
-   "location_name": null,
-   "url": "https://www.lafriche.org/evenements/entrez-libres-7/",
-   "price": "Gratuit !",
-   "summary": "Pendant la Biennale des Imaginaires Numériques, le MédiaLab propose de découvrir un ensemble d'activités créatives en lien avec la résistance : Venez jouer en autonomie avec les codes de la vidéo surveillance, de l’IA ou des techniques L...",
-   "status": "scheduled",
-   "event_type": "Biennale des Imaginaires Numériques, Atelier /stage, Numérique",
-   "free": null,
-   "recurring": true,
-   "image": "img/077c3fca4c7c.webp",
-   "image_source": "https://www.lafriche.org/app/uploads/2025/08/ENTREZ-LIBRES-500x300.jpeg",
-   "source_url": "https://www.lafriche.org/agenda/",
-   "source_kind": "html",
-   "evidence": [
-    "[2026-12-05] (https://www.lafriche.org/evenements/entrez-libres-7/) Biennale des Imaginaires Numériques (https://www.lafriche.org/temps-forts/biennale-des-imaginaires-numeriques-3/) Atelier /stage (https://www.lafriche.org/agenda/?categorie=atelier) Numérique (https://www.lafriche.org/agenda/?catego"
-   ],
-   "verifier": "accept",
-   "verifier_reason": "The event 'Entrez libres' is confirmed for 2026-12-02 (running through 2026-12-05) from 15h30 to 17h30 with the URL https://www.lafriche.org/evenements/entrez-libres-7/.",
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
-   "lat": 43.3105,
-   "lng": 5.3906
-  },
-  {
-   "uid": "60bc31d51fe3",
-   "venue_id": "friche-la-belle-de-mai",
-   "venue_name": "Friche la Belle de Mai",
-   "category": "culture",
-   "title": "FamilyTech",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": null,
-   "end_date": null,
-   "end_time": null,
-   "location_name": null,
-   "url": "https://www.lafriche.org/evenements/familytech-10/",
-   "price": "Gratuit !",
-   "summary": "Création d'hologrammes, fabrication de vos propres fanzines, mapping video et plein d'autres surprises vous attendent ! Une proposition de CHRONIQUES",
-   "status": "scheduled",
-   "event_type": "Biennale des Imaginaires Numériques, Atelier /stage, Numérique",
-   "free": null,
-   "recurring": false,
-   "image": "img/60bc31d51fe3.webp",
-   "image_source": "https://www.lafriche.org/app/uploads/2025/12/FAMILYTECH-500x300.jpeg",
-   "source_url": "https://www.lafriche.org/agenda/",
-   "source_kind": "html",
-   "evidence": [
-    "[2026-12-05] (https://www.lafriche.org/evenements/familytech-10/) Biennale des Imaginaires Numériques (https://www.lafriche.org/temps-forts/biennale-des-imaginaires-numeriques-3/) Atelier /stage (https://www.lafriche.org/agenda/?categorie=atelier) Numérique (https://www.lafriche.org/agenda/?categori"
-   ],
-   "verifier": "accept",
-   "verifier_reason": "The event is listed for [2026-12-05] with URL https://www.lafriche.org/evenements/familytech-10/ and title 'FamilyTech'.",
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
-   "lat": 43.3105,
-   "lng": 5.3906
-  },
-  {
-   "uid": "0785c889f1d8",
-   "venue_id": "friche-la-belle-de-mai",
-   "venue_name": "Friche la Belle de Mai",
-   "category": "culture",
-   "title": "À quoi rêvent les méduses",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": null,
-   "end_date": null,
-   "end_time": null,
-   "location_name": null,
-   "url": "https://www.lafriche.org/evenements/a-quoi-revent-les-meduses/",
-   "price": null,
-   "summary": "Danse rêvée pour tout-petits dès 2 ans. Une proposition de Théâtre Massalia",
-   "status": "scheduled",
-   "event_type": "Théâtre",
-   "free": null,
-   "recurring": false,
-   "image": "img/0785c889f1d8.webp",
-   "image_source": "https://www.lafriche.org/app/uploads/2026/07/A-quoi-revent-les-Meduses-053-Vincent-Arbelet-500x300.jpg",
-   "source_url": "https://www.lafriche.org/agenda/",
-   "source_kind": "html",
-   "evidence": [
-    "[2026-12-05] (https://www.lafriche.org/evenements/a-quoi-revent-les-meduses/) Théâtre (https://www.lafriche.org/agenda/?categorie=theatre) À quoi rêvent les méduses (https://www.lafriche.org/evenements/a-quoi-revent-les-meduses/) Danse rêvée pour tout-petits dès 2 ans. Une proposition de Théâtre Mas"
-   ],
-   "verifier": "accept",
-   "verifier_reason": "The event 'À quoi rêvent les méduses' is confirmed for 'samedi 5 décembre' (2026-12-05) at the matching URL.",
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
-   "lat": 43.3105,
-   "lng": 5.3906
-  },
-  {
-   "uid": "070c754269ed",
-   "venue_id": "theatre-la-criee",
-   "venue_name": "Théâtre La Criée",
-   "category": "culture",
-   "title": "La BOUM BOOM BUM",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": null,
-   "end_date": null,
-   "end_time": null,
-   "location_name": null,
-   "url": "https://theatre-lacriee.com/programmation/evenements/la-boum-boom-bum",
-   "price": null,
-   "summary": null,
-   "status": "scheduled",
-   "event_type": null,
-   "free": null,
-   "recurring": false,
-   "image": "img/070c754269ed.webp",
-   "image_source": "https://theatre-lacriee.com/storage/2026/10/16/cover-boum-boom-bum-quentinchevrier1.jpg",
-   "source_url": "https://theatre-lacriee.com/programmation/spectacles",
-   "source_kind": "html",
-   "evidence": [
-    "Fête ! - Danse La BOUM BOOM BUM Arthur Perole Samedi 5 décembre 2026 La Criée prend des airs de fête pour une soirée unique de réouverture ! (https://theatre-lacriee.com/programmation/evenements/la-boum-boom-bum)"
-   ],
-   "verifier": "accept",
-   "verifier_reason": "The excerpt confirms 'La BOUM BOOM BUM' on '5 décembre 2026' with URL https://theatre-lacriee.com/programmation/evenements/la-boum-boom-bum.",
-   "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
-   "lat": 43.2924,
-   "lng": 5.368
-  },
-  {
-   "uid": "502fbda0bd6e",
-   "venue_id": "alcazar",
-   "venue_name": "Alcazar",
-   "category": "culture",
-   "title": "Recherch'thon 2026",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "10:00:00",
-   "end_date": "2026-12-05",
-   "end_time": "18:00:00",
-   "location_name": "Bibliothèque de l'Alcazar",
-   "url": "https://openagenda.com/bibliotheque-lalcazar-marseille/events/38338214_recherchthon-2026",
-   "price": null,
-   "summary": "Événement des bibliothèques de Marseille",
-   "status": "scheduled",
-   "event_type": null,
-   "free": null,
-   "recurring": false,
-   "image": "img/502fbda0bd6e.webp",
-   "image_source": "https://img.openagenda.com/main/c02b008e4a994e7a94daa9cbf97d9037.thumb.image.jpg",
-   "source_url": "https://openagenda.com/agendas/46688663/events.json?relative[]=upcoming&limit=300",
-   "source_kind": "json",
-   "evidence": [
-    "Recherch'thon 2026 | 2026-12-05 | 10:00"
-   ],
-   "verifier": null,
-   "verifier_reason": null,
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-05",
-   "lat": 43.299,
-   "lng": 5.3767
-  },
-  {
-   "uid": "f0ce12a79cc1",
-   "venue_id": "alcazar",
-   "venue_name": "Alcazar",
-   "category": "culture",
-   "title": "Éveil musical",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "10:00:00",
-   "end_date": "2026-12-05",
-   "end_time": "10:30:00",
-   "location_name": "Bibliothèque de l'Alcazar",
-   "url": "https://openagenda.com/bibliotheque-lalcazar-marseille/events/60187133_eveil-musical-9524766",
-   "price": null,
-   "summary": "Événement des bibliothèques de Marseille",
-   "status": "scheduled",
-   "event_type": null,
-   "free": null,
-   "recurring": false,
-   "image": "img/f0ce12a79cc1.webp",
-   "image_source": "https://img.openagenda.com/main/3d89e2072b25483fa48434fe41e4e8e9.thumb.image.jpg",
-   "source_url": "https://openagenda.com/agendas/46688663/events.json?relative[]=upcoming&limit=300",
-   "source_kind": "json",
-   "evidence": [
-    "Éveil musical | 2026-12-05 | 10:00"
-   ],
-   "verifier": null,
-   "verifier_reason": null,
-   "first_seen": "2026-09-13",
-   "last_seen": "2026-12-05",
-   "lat": 43.299,
-   "lng": 5.3767
-  },
-  {
-   "uid": "9fc511b14cef",
-   "venue_id": "alcazar",
-   "venue_name": "Alcazar",
-   "category": "culture",
-   "title": "Table ronde \"Voir Venir. Ecrire l'hospitalité\"",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "11:00:00",
-   "end_date": "2026-12-05",
-   "end_time": "13:00:00",
-   "location_name": "Bibliothèque de l'Alcazar",
-   "url": "https://openagenda.com/bibliotheque-lalcazar-marseille/events/18043497_table-ronde-voir-venir-ecrire-lhospitalite",
-   "price": null,
-   "summary": "Événement des bibliothèques de Marseille",
-   "status": "scheduled",
-   "event_type": null,
-   "free": null,
-   "recurring": false,
-   "image": "img/9fc511b14cef.webp",
-   "image_source": "https://img.openagenda.com/main/793dcf5c426d44679d8fa0d4dd39d39b.thumb.image.jpg",
-   "source_url": "https://openagenda.com/agendas/46688663/events.json?relative[]=upcoming&limit=300",
-   "source_kind": "json",
-   "evidence": [
-    "Table ronde \"Voir Venir. Ecrire l'hospitalité\" | 2026-12-05 | 11:00"
-   ],
-   "verifier": null,
-   "verifier_reason": null,
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-12-05",
-   "lat": 43.299,
-   "lng": 5.3767
-  },
-  {
-   "uid": "e2114591e495",
-   "venue_id": "les-varietes",
-   "venue_name": "Les Variétés",
-   "category": "cinema",
-   "title": "Braderie d'affiches !",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "11:00:00",
-   "end_date": null,
-   "end_time": null,
-   "location_name": "37 rue Vincent Scotto, 13001 Marseille, France",
-   "url": "https://www.facebook.com/events/4011514252489501/",
-   "price": null,
-   "summary": "Notre traditionnelle braderie d'affiches est de retour ! Samedi 5 décembre de 11h à 19h dans le hall du cinéma. Braderie au profit de l'association Al Manba. Al Manba est un collectif no border né en ",
-   "status": "scheduled",
-   "event_type": null,
-   "free": null,
-   "recurring": false,
-   "image": "img/e2114591e495.webp",
-   "image_source": "https://scontent.fhyd14-2.fna.fbcdn.net/v/t39.30808-6/903755122_1766951445379773_4351667760014428144_n.jpg?stp=dst-jpg_tt6&cstp=mx1998x1080&ctp=s960x960&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=75d36f&_nc_ohc=EKc-VugWPFoQ7kNvwHZ4J_s&_nc_oc=Adq_D787HBbmZPTrH2j1U9P0BaLxnQKgDS2pWEvGdOYD_R4TanDavqq3eLevFeLemjo&_nc_zt=23&_nc_ht=scontent.fhyd14-2.fna&_nc_gid=98RVGlLnNt9ZH6id9ZEwwg&_nc_ss=73289&oh=00_AQS-ltBkisLK6ayre8olwT0_D3BAamTr4hxVLA9kHEK1-g&oe=6AFB1FDC",
-   "source_url": "https://www.facebook.com/lesvarietesmarseille/upcoming_hosted_events",
-   "source_kind": "facebook",
-   "evidence": [
-    "Saturday 5 December 2026 from 11:00-19:00 CET"
-   ],
-   "verifier": null,
-   "verifier_reason": null,
-   "first_seen": "2026-11-12",
-   "last_seen": "2026-12-05",
-   "lat": 43.2965,
-   "lng": 5.378
-  },
-  {
-   "uid": "08c56a1131a5",
-   "venue_id": "mucem",
-   "venue_name": "Mucem",
-   "category": "culture",
-   "title": "Visite multisensorielle de l'exposition « Méditerranées »",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "11:00:00",
-   "end_date": null,
-   "end_time": "12:30:00",
-   "location_name": "J4 / Hall",
-   "url": "https://mucem.org/evenement/visite-multisensorielle-de-lexposition-mediterranees/",
-   "price": null,
-   "summary": null,
-   "status": "scheduled",
-   "event_type": null,
-   "free": false,
-   "recurring": false,
-   "image": "img/08c56a1131a5.webp",
-   "image_source": "https://mucem.org/uploads/2025/04/Mucem-credit-photo-4-06-2024-Julie-CohenDSC02257-2-768x512.jpg",
-   "source_url": "https://mucem.org/api/mainApi/posts/evenement?upcoming=1&perPage=100",
-   "source_kind": "json",
-   "evidence": [
-    "Visite multisensorielle de l'exposition « Méditerranées » | 20261205 | 11:00"
-   ],
-   "verifier": null,
-   "verifier_reason": null,
-   "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
-   "lat": 43.2966941,
-   "lng": 5.3610825
-  },
-  {
-   "uid": "40f02d785873",
-   "venue_id": "alcazar",
-   "venue_name": "Alcazar",
-   "category": "culture",
-   "title": "Atelier créatif - Broderie Noël",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "14:00:00",
-   "end_date": "2026-12-05",
-   "end_time": "16:00:00",
-   "location_name": "Bibliothèque de l'Alcazar",
-   "url": "https://openagenda.com/bibliotheque-lalcazar-marseille/events/39586095_atelier-creatif-broderie-noel",
-   "price": null,
-   "summary": "Événement des bibliothèques de Marseille",
-   "status": "scheduled",
-   "event_type": null,
-   "free": null,
-   "recurring": false,
-   "image": "img/40f02d785873.webp",
-   "image_source": "https://img.openagenda.com/main/37024952b62046fb913b348c1d2848cf.thumb.image.jpg",
-   "source_url": "https://openagenda.com/agendas/46688663/events.json?relative[]=upcoming&limit=300",
-   "source_kind": "json",
-   "evidence": [
-    "Atelier créatif - Broderie Noël | 2026-12-05 | 14:00"
-   ],
-   "verifier": null,
-   "verifier_reason": null,
-   "first_seen": "2026-10-06",
-   "last_seen": "2026-12-05",
-   "lat": 43.299,
-   "lng": 5.3767
-  },
-  {
-   "uid": "ed1592ac8a06",
-   "venue_id": "mucem",
-   "venue_name": "Mucem",
-   "category": "culture",
-   "title": "La Commission d’enquête",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "14:00:00",
-   "end_date": null,
-   "end_time": "18:00:00",
-   "location_name": "Fort Saint-Jean / MucemLab",
-   "url": "https://mucem.org/evenement/la-commission-denquete/",
-   "price": "Gratuit",
-   "summary": null,
-   "status": "scheduled",
-   "event_type": null,
-   "free": true,
-   "recurring": false,
-   "image": "img/ed1592ac8a06.webp",
-   "image_source": "https://mucem.org/uploads/2025/10/visuel-commission-denquete-1300x975_0-768x577.jpg",
-   "source_url": "https://mucem.org/api/mainApi/posts/evenement?upcoming=1&perPage=100",
-   "source_kind": "json",
-   "evidence": [
-    "La Commission d’enquête | 20261205 | 14:00"
-   ],
-   "verifier": null,
-   "verifier_reason": null,
-   "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
-   "lat": 43.2966941,
-   "lng": 5.3610825
-  },
-  {
-   "uid": "63b4dc348fda",
-   "venue_id": "mucem",
-   "venue_name": "Mucem",
-   "category": "culture",
-   "title": "Visites Flash",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "14:00:00",
-   "end_date": null,
-   "end_time": "16:00:00",
-   "location_name": "J4",
-   "url": "https://mucem.org/evenement/visites-flash/",
-   "price": "Gratuit",
-   "summary": null,
-   "status": "scheduled",
-   "event_type": null,
-   "free": true,
-   "recurring": false,
-   "image": "img/63b4dc348fda.webp",
-   "image_source": "https://mucem.org/uploads/2025/01/Site_Visite-1-768x576.jpg",
-   "source_url": "https://mucem.org/api/mainApi/posts/evenement?upcoming=1&perPage=100",
-   "source_kind": "json",
-   "evidence": [
-    "Visites Flash | 20261205 | 14:00"
-   ],
-   "verifier": null,
-   "verifier_reason": null,
-   "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "lat": 43.2966941,
-   "lng": 5.3610825
-  },
-  {
-   "uid": "ef3a68197369",
-   "venue_id": "mucem",
-   "venue_name": "Mucem",
-   "category": "culture",
-   "title": "Atelier danse contemporaine - Nawal Aït Benalla",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "14:30:00",
-   "end_date": null,
-   "end_time": "17:00:00",
-   "location_name": "J4",
-   "url": "https://mucem.org/evenement/atelier-danse-contemporaine-nawal-ait-benalla/",
-   "price": null,
-   "summary": null,
-   "status": "scheduled",
-   "event_type": null,
-   "free": false,
-   "recurring": false,
-   "image": "img/ef3a68197369.webp",
-   "image_source": "https://mucem.org/uploads/2026/08/Nawal_Ait_Benalla-©Florent-Gardin-Les-Suds_336-768x503.jpg",
-   "source_url": "https://mucem.org/api/mainApi/posts/evenement?upcoming=1&perPage=100",
-   "source_kind": "json",
-   "evidence": [
-    "Atelier danse contemporaine - Nawal Aït Benalla | 20261205 | 14:30"
-   ],
-   "verifier": null,
-   "verifier_reason": null,
-   "first_seen": "2026-09-22",
-   "last_seen": "2026-12-05",
-   "lat": 43.2966941,
-   "lng": 5.3610825
-  },
-  {
-   "uid": "70a0a9ca82e9",
-   "venue_id": "friche-la-belle-de-mai",
-   "venue_name": "Friche la Belle de Mai",
-   "category": "culture",
-   "title": "Visite flash",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "15:00:00",
-   "end_date": null,
-   "end_time": "16:00:00",
-   "location_name": null,
-   "url": "https://www.lafriche.org/evenements/visite-flash-16/",
-   "price": "Gratuit !",
-   "summary": "Des visites commentées des expositions de 30 minutes.",
-   "status": "scheduled",
-   "event_type": "Visite",
-   "free": null,
-   "recurring": false,
-   "image": "img/70a0a9ca82e9.webp",
-   "image_source": "https://www.lafriche.org/app/uploads/2026/10/FBDM_Chroniques@CarolineDutrey_241026-1317-500x300.jpg",
-   "source_url": "https://www.lafriche.org/agenda/",
-   "source_kind": "html",
-   "evidence": [
-    "[2026-12-05] (https://www.lafriche.org/evenements/visite-flash-16/) Visite (https://www.lafriche.org/agenda/?categorie=visite) Visite flash (https://www.lafriche.org/evenements/visite-flash-16/) Des visites commentées des expositions de 30 minutes. 15h / 16h / 17h Gratuit !"
-   ],
-   "verifier": "accept",
-   "verifier_reason": "The event 'Visite flash' is scheduled on [2026-12-05] at '15h / 16h / 17h' with matching URL.",
-   "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
-   "lat": 43.3105,
-   "lng": 5.3906
-  },
-  {
-   "uid": "1f991bb3febb",
-   "venue_id": "mucem",
-   "venue_name": "Mucem",
-   "category": "culture",
-   "title": "Un objet, une histoire",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "16:00:00",
-   "end_date": null,
-   "end_time": "17:00:00",
-   "location_name": "J4",
-   "url": "https://mucem.org/evenement/un-objet-une-histoire/",
-   "price": null,
-   "summary": null,
-   "status": "scheduled",
-   "event_type": null,
-   "free": false,
-   "recurring": false,
-   "image": "img/1f991bb3febb.webp",
-   "image_source": "https://mucem.org/uploads/2025/04/visites_Un-objet_-une-histoire_1300x975_0.jpg",
-   "source_url": "https://mucem.org/api/mainApi/posts/evenement?upcoming=1&perPage=100",
-   "source_kind": "json",
-   "evidence": [
-    "Un objet, une histoire | 20261205 | 16:00"
-   ],
-   "verifier": null,
-   "verifier_reason": null,
-   "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
-   "lat": 43.2966941,
-   "lng": 5.3610825
-  },
-  {
-   "uid": "3ced4afbe64a",
-   "venue_id": "le-gyptis",
-   "venue_name": "Le Gyptis",
-   "category": "cinema",
-   "title": "Naissance des pieuvres",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "18:00:00",
-   "end_date": null,
-   "end_time": null,
-   "location_name": null,
-   "url": "https://cinemalegyptis.org/films/naissance-des-pieuvres/",
-   "price": null,
-   "summary": "Ciné-debat organisé par le ciné-club du Planning Familial 13",
-   "status": "scheduled",
-   "event_type": null,
-   "free": null,
-   "recurring": false,
-   "image": "img/3ced4afbe64a.webp",
-   "image_source": "https://cinemalegyptis.org/app/uploads/sites/2/2026/11/PV.jpg",
-   "source_url": "https://cinemalegyptis.org/seances-et-evenements/",
-   "source_kind": "html",
-   "evidence": [
-    "[2026-12-05] (https://cinemalegyptis.org/films/naissance-des-pieuvres/) Séance (https://cinemalegyptis.org/seances-et-evenement/?type=seance) Rencontre (https://cinemalegyptis.org/seances-et-evenement/?categorie=rencontre) 18h Naissance des pieuvres (https://cinemalegyptis.org/films/naissance-des-pi"
-   ],
-   "verifier": "accept",
-   "verifier_reason": "The film screening 'Naissance des pieuvres' is scheduled for 2026-12-05 at 18h with matching URL and details.",
-   "first_seen": "2026-11-16",
-   "last_seen": "2026-12-05",
-   "lat": 43.311,
-   "lng": 5.386
-  },
-  {
-   "uid": "e3764755a142",
-   "venue_id": "le-molotov",
-   "venue_name": "Le Molotov",
-   "category": "bars",
-   "title": "SETH GUEKO + Boucher + L’Amir’Al",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "20:00:00",
-   "end_date": null,
-   "end_time": null,
-   "location_name": "@ Le Molotov",
-   "url": "https://lemolotov.com/events/seth-gueko/",
-   "price": "28€",
-   "summary": null,
-   "status": "scheduled",
-   "event_type": null,
-   "free": null,
-   "recurring": false,
-   "image": null,
-   "image_source": null,
-   "source_url": "https://lemolotov.com/agenda/",
-   "source_kind": "html",
-   "evidence": [
-    "5 Déc 2026 @ Le Molotov / 20:00 Entrée : 28€ Prévente: 25€ SETH GUEKO + Boucher + L’Amir’Al Rap (https://lemolotov.com/events/tags/rap/) (https://lemolotov.com/events/seth-gueko/)"
-   ],
-   "verifier": "accept",
-   "verifier_reason": "The excerpt confirms '5 Déc 2026 @ Le Molotov / 20:00' with event 'SETH GUEKO + Boucher + L’Amir’Al' and matching URL.",
-   "first_seen": "2026-11-14",
-   "last_seen": "2026-12-05",
-   "lat": 43.2938,
-   "lng": 5.3835
-  },
-  {
-   "uid": "3c304e9b2816",
-   "venue_id": "l-embobineuse",
-   "venue_name": "L'Embobineuse",
-   "category": "culture",
-   "title": "From Houston with love",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-05",
-   "start_time": "21:00:00",
-   "end_date": null,
-   "end_time": null,
-   "location_name": null,
-   "url": "https://www.lembobineuse.biz/events/2026/12/05/johnnascus-and-friends",
-   "price": null,
-   "summary": null,
-   "status": "scheduled",
-   "event_type": null,
-   "free": null,
-   "recurring": false,
-   "image": "img/3c304e9b2816.webp",
-   "image_source": "https://static.lembobineuse.biz/embo/uploads/media/thumbs/events_abstracts_xs/img/events/2026/11/3VvXJ6srs4NwBiiBnJ5Ee6.3C8ai5.png",
-   "source_url": "https://www.lembobineuse.biz/events/upcoming",
-   "source_kind": "html",
-   "evidence": [
-    "[2026-12-05T21:00:00+01:00] 5 Décembre 2026 21h 9 € From Houston with love (https://www.lembobineuse.biz/events/2026/12/05/johnnascus-and-friends)"
-   ],
-   "verifier": "accept",
-   "verifier_reason": "Matches excerpt '[2026-12-05T21:00:00+01:00] 5 Décembre 2026 21h' with title 'From Houston with love'.",
-   "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
-   "lat": 43.3112,
-   "lng": 5.3832
   },
   {
    "uid": "26e96bb368bb",
@@ -1399,7 +787,7 @@
    "verifier": "accept",
    "verifier_reason": "Listed under [2026-12-06] with matching URL and title 'Terre ludique'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -1433,7 +821,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1467,7 +855,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1502,7 +890,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Labo des désirs' on 'lundi 7 décembre' [2026-12-07] from '10h-20h' at URL 'https://www.lafriche.org/evenements/labo-des-desirs-3/'.",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -1536,7 +924,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1570,7 +958,7 @@
    "verifier": "accept",
    "verifier_reason": "Under 'lundi 7 décembre' [2026-12-07], the agenda lists 'Marché paysan' with hours '16h-20h' and URL 'https://www.lafriche.org/evenements/marche-paysan/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -1604,7 +992,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1638,7 +1026,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Un moment suspendu' is scheduled for '8 - 11 décembre 2026' at Théâtre de La Criée.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -1672,7 +1060,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1706,7 +1094,7 @@
    "verifier": "accept",
    "verifier_reason": "The event is explicitly listed for '8 Déc 2026 @ Le Molotov / 20:00' with matching title and URL.",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -1740,7 +1128,7 @@
    "verifier": "accept",
    "verifier_reason": "The event is confirmed by the excerpt: \"mardi 8 décembre 2026 de 20h00 à 21h00\" with matching title and URL.",
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -1774,7 +1162,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Les Petits Mercredis' is listed for '[2026-12-09]' with matching URL and description.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -1808,7 +1196,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms \"Rhapsody in blue\" on \"9 décembre 2026\" with matching URL.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -1842,7 +1230,7 @@
    "verifier": "accept",
    "verifier_reason": "The festival is clearly listed with date 'du mercredi 9 décembre 2026 au dimanche 13 décembre 2026' and matching URL.",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -1876,7 +1264,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1910,7 +1298,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -1945,7 +1333,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Entrez libres' is scheduled for 2026-12-09 from '15h30-17h30' with matching URL 'https://www.lafriche.org/evenements/entrez-libres-7/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -1979,7 +1367,7 @@
    "verifier": "accept",
    "verifier_reason": "Matches listing '[2026-12-09] Visite flash' with times '16h / 17h' and URL 'https://www.lafriche.org/evenements/visite-flash-16/'.",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -2013,7 +1401,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2047,7 +1435,7 @@
    "verifier": "accept",
    "verifier_reason": "The event is listed under [2026-12-09] at '19h30' with matching URL and details.",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -2081,7 +1469,7 @@
    "verifier": "accept",
    "verifier_reason": "The event is confirmed by the excerpt: 'mercredi 9 décembre 2026 de 20h00 à 23h55' matching all extracted parameters.",
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -2115,7 +1503,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2149,7 +1537,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2183,7 +1571,7 @@
    "verifier": "accept",
    "verifier_reason": "Excerpt confirms 'Festival Trans Gaze | Ecotransféminismes [lsf]' on 'jeudi 10 décembre 2026 de 18h00 à 19h00' at the given URL.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -2217,7 +1605,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms '10 Déc 2026 @ Le Molotov / 20:00' with title 'METAL NIGHT: BREEDING CHAOS + KVÅRK + Clone Shop + Angel Guts' and matching URL.",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -2251,7 +1639,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'jeudi 10 décembre 2026 de 21h30 à 22h40' with the matching URL and title.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -2285,7 +1673,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Festival Trans Gaze | Atelier de Labo-fiction au Centre LGBTQIA+' on 'vendredi 11 décembre 2026 de 12h00 à 17h00'.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -2319,7 +1707,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Festival Trans Gaze | Carte blanche au South Asian Gang [lsf]' on 'vendredi 11 décembre 2026 de 17h00 à 18h00' at Videodrome 2.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -2353,7 +1741,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'vendredi 11 décembre 2026 de 19h30 à 20h30' for 'Festival Trans Gaze | Carte blanche au festival 9issassna [lsf]' with the exact URL.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -2387,7 +1775,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly confirms '11 Déc 2026 @ Le Molotov / 20:00' for 'TÄRA' with URL 'https://lemolotov.com/events/tara/'.",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -2421,7 +1809,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Festival Trans Gaze | Porn et performance sonore de Rrrrrose Azerty' on 'vendredi 11 décembre 2026 de 22h00 à 23h30' with matching URL.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -2455,7 +1843,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Club Infiné Invite Nathan Fake Live + Guests' on [2026-12-11] from '23h-05h' with matching URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -2489,7 +1877,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'En apparence' is listed under [2026-12-12] with matching title and URL ('https://www.lafriche.org/evenements/en-apparence/').",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -2523,7 +1911,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Les Résistantes' scheduled for '12 - 13 décembre 2026' with matching URL.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -2557,7 +1945,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2591,7 +1979,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2625,7 +2013,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2660,7 +2048,7 @@
    "verifier": "accept",
    "verifier_reason": "Confirmed in excerpt: \"Ateliers & Médiation #Faire... 12/12/2026 - 11h\" with matching URL.",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2953,
    "lng": 5.3815
   },
@@ -2694,7 +2082,7 @@
    "verifier": "accept",
    "verifier_reason": "Confirmed by excerpt: \"Festival Trans Gaze | Atelier d’écriture au Centre LBGTQIA+\" scheduled for \"samedi 12 décembre 2026 de 13h00 à 17h00\".",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -2728,7 +2116,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2762,7 +2150,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2796,7 +2184,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2830,7 +2218,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Visite flash' is confirmed for 2026-12-12 at 15h ('15h / 16h / 17h') at the matching URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -2864,7 +2252,7 @@
    "verifier": "accept",
    "verifier_reason": "Event 'NumériTech' is confirmed for 2026-12-12 with times '15h30-17h30' at URL https://www.lafriche.org/evenements/numeritech-9/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -2898,7 +2286,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2932,7 +2320,7 @@
    "verifier": "accept",
    "verifier_reason": "The event is confirmed by the excerpt: 'Festival Trans Gaze | No Ordinary Man + Cherchez le garçon [lsf]' on 'samedi 12 décembre 2026 de 16h00 à 17h45'.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -2966,7 +2354,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-27",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -3000,7 +2388,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms under 'Prochaines causeries' that 'Le samedi 12 décembre 2026 à 17 heures' will feature 'Hiver 95-96 un mouvement social et étudiant à Toulouse'.",
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3003,
    "lng": 5.3852
   },
@@ -3034,7 +2422,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.383
   },
@@ -3068,7 +2456,7 @@
    "verifier": "accept",
    "verifier_reason": "The event is confirmed by the excerpt: 'samedi 12 décembre 2026 de 19h00 à 20h00' with matching title and URL.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -3102,7 +2490,7 @@
    "verifier": "accept",
    "verifier_reason": "Matches excerpt 'samedi 12 décembre 2026 de 21h30 à 23h15' for the film screening at Videodrome 2.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -3136,7 +2524,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3170,7 +2558,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Le Rigoloto de Marsatac' on [2026-12-13] from '14h30-19h' with matching URL and details.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -3204,7 +2592,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.383
   },
@@ -3238,7 +2626,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms the event on 'dimanche 13 décembre 2026 de 18h30 à 20h30' with the matching URL.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2937,
    "lng": 5.3826
   },
@@ -3272,7 +2660,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3340,7 +2728,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Marché paysan de Noël' on 'lundi 14 décembre' [2026-12-14] from '16h-20h' at the specified URL.",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -3374,7 +2762,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3408,7 +2796,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3442,7 +2830,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Le mardi 15 décembre à 18 h 30' with the matching URL and details in the 2026 context.",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2994164,
    "lng": 5.3858632
   },
@@ -3476,7 +2864,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'mardi 15 décembre' [2026-12-15] from '19h-20h' for 'Tomber sans bruit' at URL https://www.lafriche.org/evenements/tomber-sans-bruit/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -3510,7 +2898,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Les Petits Mercredis' on 'mercredi 16 décembre' ([2026-12-16]) at the matching URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -3544,7 +2932,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly confirms 'Le Château des Carpathes' on '16 - 19 décembre 2026' with matching URL.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -3578,7 +2966,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3612,7 +3000,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -3646,7 +3034,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -3680,7 +3068,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3715,7 +3103,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Entrez libres' on 2026-12-16 from 15h30-17h30 with URL https://www.lafriche.org/evenements/entrez-libres-7/ and status 'Gratuit !'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -3749,7 +3137,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Visite flash' is scheduled on [2026-12-16] at '16h / 17h' with the corresponding URL.",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -3783,7 +3171,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -3817,7 +3205,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'LOS FASTIDIOS' is confirmed for '16 Déc 2026 @ Le Molotov / 20:00' with matching URL.",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -3851,7 +3239,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3885,7 +3273,7 @@
    "verifier": "accept",
    "verifier_reason": "Excerpt confirms '[2026-12-17]', '19h30', and URL for 'Ce soir je mange avec… Les grandes Tables !'.",
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -3919,7 +3307,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly lists '17 Déc 2026 @ Le Molotov / 20:00' with the matching title and URL.",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -3953,7 +3341,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms \"Un moment suspendu\" on \"18 - 19 décembre 2026\" with the matching URL.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -3987,7 +3375,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -4021,7 +3409,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms the date [2026-12-18], time '23h30-04h30', title, and URL for the event at Friche la Belle de Mai.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -4055,7 +3443,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms the workshop 'FamilyTech' scheduled on 2026-12-19 ('15h30-17h30', 'Gratuit !') at URL https://www.lafriche.org/evenements/familytech-10/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -4089,7 +3477,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly lists 'Dame Neige' on '19 décembre 2026' with matching URL.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -4123,7 +3511,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4157,7 +3545,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4192,7 +3580,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4226,7 +3614,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4260,7 +3648,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -4294,7 +3682,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Visite flash' is confirmed for [2026-12-19] starting at 15h ('15h / 16h / 17h') at the extracted URL.",
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -4328,7 +3716,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms \"Ateliers & Médiation #Faire...\" on \"19/12/2026 - 16h\" with the matching URL.",
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2953,
    "lng": 5.3815
   },
@@ -4362,7 +3750,7 @@
    "verifier": "accept",
    "verifier_reason": "The event '2L' is confirmed for 19 Déc 2026 at 19:00 at Le Dodu with matching URL.",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -4396,7 +3784,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Dj Schnake : All Night Long' on [2026-12-19] from '23h30-04h30' at the given URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -4430,7 +3818,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Terre ludique' is listed for 'dimanche 20 décembre' [2026-12-20] at URL 'https://www.lafriche.org/evenements/terre-ludique/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -4464,7 +3852,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4498,7 +3886,7 @@
    "verifier": "accept",
    "verifier_reason": "Listed under 'lundi 21 décembre' [2026-12-21] at '16h-20h' with URL https://www.lafriche.org/evenements/marche-paysan/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -4533,7 +3921,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Entrez libres' is confirmed for 'mercredi 23 décembre' from '15h30-17h30' with matching URL and details.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -4567,7 +3955,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Visite flash' is confirmed for 2026-12-23 at '16h / 17h' with URL 'https://www.lafriche.org/evenements/visite-flash-16/'.",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -4601,7 +3989,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Visite flash' is scheduled on [2026-12-26] with sessions at '15h / 16h / 17h' and matches the URL https://www.lafriche.org/evenements/visite-flash-16/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -4635,7 +4023,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4669,7 +4057,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4703,7 +4091,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4737,7 +4125,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4771,7 +4159,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Marché paysan' is scheduled on 'lundi 28 décembre' from '16h-20h' with URL 'https://www.lafriche.org/evenements/marche-paysan/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -4805,7 +4193,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4840,7 +4228,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Entrez libres' is scheduled on 'mercredi 30 décembre' [2026-12-30] from '15h30-17h30' at the given URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -4874,7 +4262,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Visite flash' on [2026-12-30] at '16h / 17h' with matching URL and description.",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -4908,7 +4296,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4942,7 +4330,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4976,7 +4364,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5010,7 +4398,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'dimanche 3 janvier' [2027-01-03] for 'Terre ludique' at https://www.lafriche.org/evenements/terre-ludique/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -5044,7 +4432,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5078,7 +4466,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5112,7 +4500,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5146,7 +4534,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'L'Ecole des femmes' running '5 - 24 janvier 2027' with the corresponding URL.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -5180,7 +4568,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5215,7 +4603,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms \"Entrez libres\" on \"mercredi 6 janvier\" [2027-01-06] from \"15h30-17h30\" with the matching URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -5249,7 +4637,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Visite flash' on [2027-01-06] (followed by 'jeudi 7 janvier') from '16h / 17h' at the extracted URL.",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -5283,7 +4671,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'FamilyTech' is scheduled under [2027-01-09] with matching URL and details ('Création d'hologrammes...').",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -5317,7 +4705,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Le Cryptozoologue' is scheduled on 2027-01-09 with matching URL and description ('Dans ce spectacle déambulatoire...').",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -5351,7 +4739,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5385,7 +4773,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5419,7 +4807,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5453,7 +4841,7 @@
    "verifier": "accept",
    "verifier_reason": "The event is scheduled for 2027-01-09 with 'Visite flash' tours at '15h / 16h / 17h' at https://www.lafriche.org/evenements/visite-flash-16/.",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -5487,7 +4875,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt clearly lists 'UP TOWN MUSIC BAND #25' on '10 Jan 2027' at '18:30' at '@ Le Molotov'.",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -5521,7 +4909,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly confirms 'Le Chant des Oiseaux' on '11 janvier 2027' with the corresponding URL.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -5555,7 +4943,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5589,7 +4977,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5623,7 +5011,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5658,7 +5046,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'mercredi 13 janvier' [2027-01-13] with time '15h30-17h30' for 'Entrez libres'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -5692,7 +5080,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Visite flash' is confirmed for 2027-01-13 with matching URL and times '16h / 17h' and 'Gratuit !'.",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -5726,7 +5114,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5760,7 +5148,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5794,7 +5182,7 @@
    "verifier": "accept",
    "verifier_reason": "The event is confirmed for 2027-01-16 starting at 15h with slots at '15h / 16h / 17h' ('Visite flash', 'Gratuit !').",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -5828,7 +5216,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'NumériTech' is listed under machine date [2027-01-16] with time '15h30-17h30', URL 'https://www.lafriche.org/evenements/numeritech-9/', and price 'Gratuit !'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -5862,7 +5250,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5896,7 +5284,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Terre ludique' is confirmed for dimanche 17 janvier 2027 ('[2027-01-17] dimanche 17 janvier') with URL 'https://www.lafriche.org/evenements/terre-ludique/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -5930,7 +5318,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5964,7 +5352,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5998,7 +5386,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6032,7 +5420,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6066,7 +5454,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Gorfou-Tornade' is confirmed for '20 - 27 janvier 2027' with matching URL.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -6100,7 +5488,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6135,43 +5523,9 @@
    "verifier": "accept",
    "verifier_reason": "Matches 'mercredi 20 janvier' [2027-01-20], '15h30-17h30', and URL 'https://www.lafriche.org/evenements/entrez-libres-7/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
-  },
-  {
-   "uid": "e52c30c8206b",
-   "venue_id": "alcazar",
-   "venue_name": "Alcazar",
-   "category": "culture",
-   "title": "Ateliers numériques Parentalité",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2027-01-22",
-   "start_time": "18:00:00",
-   "end_date": "2027-01-22",
-   "end_time": "20:30:00",
-   "location_name": "Bibliothèque de l'Alcazar",
-   "url": "https://openagenda.com/bibliotheque-lalcazar-marseille/events/89092047_ateliers-numeriques-parentalite",
-   "price": null,
-   "summary": "Événement des bibliothèques de Marseille",
-   "status": "scheduled",
-   "event_type": null,
-   "free": null,
-   "recurring": false,
-   "image": "img/e52c30c8206b.webp",
-   "image_source": "https://img.openagenda.com/main/8372ede930e74512a1ac63bcfb6895eb.thumb.image.jpg",
-   "source_url": "https://openagenda.com/agendas/46688663/events.json?relative[]=upcoming&limit=300",
-   "source_kind": "json",
-   "evidence": [
-    "Ateliers numériques Parentalité | 2027-01-22 | 18:00"
-   ],
-   "verifier": null,
-   "verifier_reason": null,
-   "first_seen": "2026-11-20",
-   "last_seen": "2026-12-03",
-   "lat": 43.299,
-   "lng": 5.3767
   },
   {
    "uid": "42a424f6abb2",
@@ -6203,7 +5557,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms the concert '55ASKY + 1ère partie' on 2027-01-22 (followed by 'samedi 23 janvier' for the next day) from '19h30-22h30'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -6237,7 +5591,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'FamilyTech' is scheduled for 2027-01-23 at the matching URL, confirmed by '[2027-01-23]' and 'dimanche 24 janvier'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -6271,7 +5625,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Jouer le jeu' is scheduled for 'samedi 23 janvier' ([2027-01-23]) with matching URL and details.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -6305,7 +5659,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6339,7 +5693,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6373,7 +5727,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6407,7 +5761,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6441,7 +5795,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly lists 'Le samedi 23 janvier 2027 à 17 heures L’écoféminisme' under 'Prochaines causeries'.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3003,
    "lng": 5.3852
   },
@@ -6475,7 +5829,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6509,7 +5863,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6543,7 +5897,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6577,7 +5931,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'L'hors-présence ou Chimères du pays de Morsan' running '27 - 30 janvier 2027' with URL 'https://theatre-lacriee.com/programmation/evenements/lhors-presence'.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -6611,7 +5965,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6645,7 +5999,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6680,7 +6034,7 @@
    "verifier": "accept",
    "verifier_reason": "Event 'Entrez libres' is confirmed for 'mercredi 27 janvier' (2027-01-27) at '15h30-17h30' at https://www.lafriche.org/evenements/entrez-libres-7/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -6715,7 +6069,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'En liesse' is listed under machine date [2027-01-28] matching the subsequent 'vendredi 29 janvier' header with url https://www.lafriche.org/evenements/en-liesse/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -6749,7 +6103,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Gorfou-Tornade' on '29 - 30 janvier 2027' with URL 'https://theatre-lacriee.com/programmation/evenements/gorfou-tornade-astronef'.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -6783,7 +6137,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2953,
    "lng": 5.3815
   },
@@ -6817,7 +6171,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Sam Quealy' is scheduled for [2027-01-29] from '19h-22h30' at the given URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -6851,7 +6205,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'FamilyTech' is confirmed for 2027-01-30 by the excerpt marker '[2027-01-30]' and matching URL 'https://www.lafriche.org/evenements/familytech-10/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -6885,7 +6239,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6919,7 +6273,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6953,7 +6307,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6987,7 +6341,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms '31 Jan 2027 @ Le Molotov / 20:30' for 'PÆRISH + mirabelle' with URL https://lemolotov.com/events/paerish/.",
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -7021,7 +6375,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7055,7 +6409,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7089,7 +6443,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7123,7 +6477,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Fusées' runs '3 - 6 février 2027' at https://theatre-lacriee.com/programmation/evenements/fusees.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -7158,7 +6512,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'mercredi 3 février' [2027-02-03], '15h30-17h30', title 'Entrez libres', and URL https://www.lafriche.org/evenements/entrez-libres-7/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -7192,7 +6546,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'La Peau des autres' is scheduled for '5 - 6 février 2027' with matching URL.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -7226,7 +6580,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7260,7 +6614,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7294,7 +6648,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7328,7 +6682,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms '6 Fév 2027 @ Le Molotov / 20:30' for 'JOZEF VAN WISSEM' with URL 'https://lemolotov.com/events/jozef-van-wissem-2/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -7362,7 +6716,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7396,7 +6750,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly lists '7 Fév 2027 @ Le Dodu / 19:30' for 'THE OCEAN + A.A. Williams' at 'https://lemolotov.com/events/the-ocean-a-a-williams/'.",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -7430,7 +6784,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7464,7 +6818,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7498,7 +6852,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7532,7 +6886,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Comme un vertige...' is confirmed for 10 - 13 février 2027 with matching URL and scheduled status.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -7567,7 +6921,7 @@
    "verifier": "accept",
    "verifier_reason": "Matches excerpt for 'mercredi 10 février' at '15h30-17h30' with URL 'https://www.lafriche.org/evenements/entrez-libres-7/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -7601,7 +6955,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Traversée' is confirmed for 2027-02-12 (supported by the following heading 'samedi 13 février' for 2027-02-13) at https://www.lafriche.org/evenements/traversee/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -7635,7 +6989,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Hyperboles' scheduled for '12 - 14 février 2027' at the corresponding URL.",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -7669,7 +7023,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Traversée' is listed for '[2027-02-13]' (confirmed by following heading 'mercredi 17 février' for 2027-02-17) at URL 'https://www.lafriche.org/evenements/traversee/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -7703,7 +7057,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -7737,7 +7091,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7771,7 +7125,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7805,7 +7159,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -7839,7 +7193,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly lists 'Le samedi 13 février 2027 à 17 heures' for 'Le paria et le colon : une autre histoire de l’antisémitisme' under 'Prochaines causeries'.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3003,
    "lng": 5.3852
   },
@@ -7873,7 +7227,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7907,7 +7261,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7941,7 +7295,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7976,7 +7330,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Entrez libres' on 'mercredi 17 février' [2027-02-17] from '15h30-17h30' at URL https://www.lafriche.org/evenements/entrez-libres-7/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -8010,7 +7364,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Les temps incertains' from '18 - 20 février 2027' at 'https://theatre-lacriee.com/programmation/evenements/les-temps-incertains'.",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -8044,7 +7398,7 @@
    "verifier": "accept",
    "verifier_reason": "The play 'Marie Stuart' is confirmed for '18 - 20 février 2027' with matching URL and upcoming status.",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -8078,7 +7432,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Lewis OfMan au Grand Cab' is scheduled for 2027-02-18 from '19h30-22h30', matching the URL and details in the excerpt.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -8113,7 +7467,7 @@
    "verifier": "accept",
    "verifier_reason": "The event is confirmed by the excerpt showing 'samedi 20 février' [2027-02-20] with '3 pM – 3 petits Moments' and matching URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -8148,7 +7502,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8182,7 +7536,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8216,7 +7570,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8250,7 +7604,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8284,7 +7638,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8319,7 +7673,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Entrez libres' on 'mercredi 24 février' [2027-02-24] at '15h30-17h30' with matching URL and details.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -8354,7 +7708,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8388,7 +7742,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8422,7 +7776,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8457,7 +7811,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8492,7 +7846,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8526,7 +7880,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8560,7 +7914,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8594,7 +7948,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8629,7 +7983,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Entrez libres' is scheduled on 'mercredi 3 mars' [2027-03-03] at '15h30-17h30' with matching URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -8663,7 +8017,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8697,7 +8051,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8731,7 +8085,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8765,7 +8119,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8799,7 +8153,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8833,7 +8187,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'MØL * WARM UP HEADBANG FESTIVAL*' is explicitly scheduled for '9 Mar 2027' at '20:00' at '@ Le Molotov' with matching URL.",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -8867,7 +8221,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'La Rive' is scheduled for '10 - 19 mars 2027' with the corresponding URL confirmed in the excerpt.",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -8902,7 +8256,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms \"mercredi 10 mars\" [2027-03-10] with time \"15h30-17h30\" for \"Entrez libres\" at https://www.lafriche.org/evenements/entrez-libres-7/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -8936,7 +8290,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8970,7 +8324,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9004,7 +8358,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9038,7 +8392,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9072,7 +8426,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt clearly lists '14 Mar 2027 @ Le Molotov / 18:30' for 'UP TOWN MUSIC BAND #26' at 5€.",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -9106,7 +8460,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9141,7 +8495,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Entrez libres' on 'mercredi 17 mars' at '15h30-17h30' with URL 'https://www.lafriche.org/evenements/entrez-libres-7/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -9175,7 +8529,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'What we talk about when we talk about skateboarding' is scheduled for 2027-03-19 at 19h as confirmed by the excerpt.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -9209,7 +8563,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'What we talk about when we talk about skateboarding' is scheduled for '[2027-03-20]' at '17h' with matching URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -9243,7 +8597,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9277,7 +8631,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9311,7 +8665,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9345,7 +8699,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9379,7 +8733,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9413,7 +8767,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Albatros' is confirmed for 'mercredi 24 mars' (2027-03-24) at the URL https://www.lafriche.org/evenements/albatros/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -9447,7 +8801,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9482,7 +8836,7 @@
    "verifier": "accept",
    "verifier_reason": "Excerpt confirms 'Entrez libres' on 'mercredi 24 mars' ([2027-03-24]) from '15h30-17h30' at the given URL with free admission ('Gratuit !').",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -9516,7 +8870,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9550,7 +8904,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9584,7 +8938,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9618,7 +8972,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9653,7 +9007,7 @@
    "verifier": "accept",
    "verifier_reason": "Matches 'mercredi 31 mars' [2027-03-31] with time '15h30-17h30' and URL 'https://www.lafriche.org/evenements/entrez-libres-7/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -9687,7 +9041,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms the event 'Sens la foudre sous ma peau' scheduled under '[2027-04-02]' (preceding 'samedi 3 avril' [2027-04-03]) at Théâtre Massalia.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -9721,7 +9075,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9755,7 +9109,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Sens la foudre sous ma peau' is confirmed for date [2027-04-03] at Théâtre Massalia with the matching URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -9789,7 +9143,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9823,7 +9177,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9857,7 +9211,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9892,7 +9246,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Entrez libres' on 'mercredi 7 avril' ([2027-04-07]) at '15h30-17h30' with matching URL https://www.lafriche.org/evenements/entrez-libres-7/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -9926,7 +9280,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9960,7 +9314,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9995,7 +9349,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Entrez libres' is listed on 'mercredi 14 avril' [2027-04-14] with time slot '15h30-17h30' and URL 'https://www.lafriche.org/evenements/entrez-libres-7/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -10029,7 +9383,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Les séparables' is scheduled for 2027-04-17 (confirmed by the subsequent 'mercredi 21 avril' anchor for 2027-04-21) at Friche la Belle de Mai.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -10063,7 +9417,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10097,7 +9451,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10132,7 +9486,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10167,7 +9521,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Entrez libres' on 'mercredi 21 avril' at '15h30-17h30' with the matching URL and folded multiday run.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -10201,7 +9555,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10235,7 +9589,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10269,7 +9623,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10303,7 +9657,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10337,7 +9691,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly lists '25 Avr 2027 @ Le Molotov / 20:00' for 'LONE ASSEMBLY + Alice Kean' at URL 'https://lemolotov.com/events/lone-assembly-alice-kean/'.",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -10371,7 +9725,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10406,7 +9760,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Entrez libres' is listed under 'mercredi 28 avril' [2027-04-28] with timeslot '15h30-17h30' and URL matching https://www.lafriche.org/evenements/entrez-libres-7/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -10440,7 +9794,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10474,7 +9828,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10508,7 +9862,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10542,7 +9896,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10576,7 +9930,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10611,7 +9965,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Entrez libres' on 'mercredi 5 mai' (mai 2027) from '15h30-17h30' at the given URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -10645,7 +9999,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10679,7 +10033,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10713,7 +10067,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10747,7 +10101,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10781,7 +10135,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly confirms '9 Mai 2027 @ Le Molotov / 18:30' for 'UP TOWN MUSIC BAND #27' at 'https://lemolotov.com/events/up-town-music-band-27/'.",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -10815,7 +10169,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10850,7 +10204,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Entrez libres' on 'mercredi 12 mai' [2027-05-12] at '15h30-17h30' with URL 'https://www.lafriche.org/evenements/entrez-libres-7/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -10884,7 +10238,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10918,7 +10272,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10952,7 +10306,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10987,7 +10341,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Entrez libres' is scheduled on 'mercredi 19 mai' (2027) from '15h30-17h30' with matching URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11021,7 +10375,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'samedi 22 mai' with machine date '[2027-05-22]' and URL 'https://www.lafriche.org/evenements/la-fabuleuse-histoire-de-basarkus/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11055,7 +10409,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -11090,7 +10444,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Entrez libres' on 'mercredi 26 mai' [2027-05-26] at '15h30-17h30' with URL 'https://www.lafriche.org/evenements/entrez-libres-7/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11124,7 +10478,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -11159,7 +10513,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'mercredi 2 juin' [2027-06-02] from '15h30-17h30' for 'Entrez libres' at the extracted URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11193,7 +10547,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -11227,7 +10581,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -11262,7 +10616,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'mercredi 9 juin' [2027-06-09] with times '15h30-17h30' for 'Entrez libres'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11296,7 +10650,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -11331,7 +10685,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Entrez libres' is confirmed for mercredi 16 juin [2027-06-16] at '15h30-17h30' with matching URL and details.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11365,7 +10719,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -11400,7 +10754,7 @@
    "verifier": "accept",
    "verifier_reason": "Matches 'mercredi 23 juin' with machine tag [2027-06-23], time '15h30-17h30', and URL 'https://www.lafriche.org/evenements/entrez-libres-7/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11434,7 +10788,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -11469,7 +10823,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'mercredi 30 juin' [2027-06-30] with hours '15h30-17h30' for 'Entrez libres'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11503,7 +10857,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -11537,7 +10891,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -11572,7 +10926,7 @@
    "verifier": "accept",
    "verifier_reason": "Confirmed in excerpt for '[2027-07-07] mercredi 7 juillet' with time '15h30-17h30' and URL 'https://www.lafriche.org/evenements/entrez-libres-7/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11607,7 +10961,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Entrez libres' on 'mercredi 14 juillet' at '15h30-17h30' with URL 'https://www.lafriche.org/evenements/entrez-libres-7/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11642,7 +10996,7 @@
    "verifier": "accept",
    "verifier_reason": "Matches 'mercredi 21 juillet' with time '15h30-17h30' and URL https://www.lafriche.org/evenements/entrez-libres-7/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11677,7 +11031,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Entrez libres' is confirmed for mercredi 28 juillet [2027-07-28] with hours '15h30-17h30' and URL https://www.lafriche.org/evenements/entrez-libres-7/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11711,7 +11065,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -11746,7 +11100,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Entrez libres' is confirmed for 'mercredi 4 août' [2027-08-04] at '15h30-17h30' with URL https://www.lafriche.org/evenements/entrez-libres-7/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11781,7 +11135,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Entrez libres' on 'mercredi 11 août' [2027-08-11] with time '15h30-17h30'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11816,7 +11170,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'mercredi 18 août' [2027-08-18] with times '15h30-17h30' for 'Entrez libres' at URL https://www.lafriche.org/evenements/entrez-libres-7/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -11850,7 +11204,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -11884,7 +11238,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -11918,7 +11272,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -11952,7 +11306,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -11986,7 +11340,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-06",
    "lat": 43.2966941,
    "lng": 5.3610825
   }

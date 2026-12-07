@@ -33,9 +33,11 @@ DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20270111
 UID:e0d08c10845b@marseille-agenda
 CATEGORIES:culture
-DESCRIPTION:https://musees.marseille.fr/adrien-vescovi
+DESCRIPTION:https://musees.marseille.fr/adrien-vescovi?museum=centre-de-la
+ -vieille-charite
 LOCATION:[mac] Musée d'art contemporain
-URL:https://musees.marseille.fr/adrien-vescovi
+URL:https://musees.marseille.fr/adrien-vescovi?museum=centre-de-la-vieille
+ -charite
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CHANTS Afro cubanos
@@ -91,9 +93,11 @@ DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261214
 UID:aa4d4ed7bbb1@marseille-agenda
 CATEGORIES:culture
-DESCRIPTION:https://musees.marseille.fr/souffles-terrestres
+DESCRIPTION:https://musees.marseille.fr/souffles-terrestres?museum=centre-
+ de-la-vieille-charite
 LOCATION:[mac] Musée d'art contemporain
-URL:https://musees.marseille.fr/souffles-terrestres
+URL:https://musees.marseille.fr/souffles-terrestres?museum=centre-de-la-vi
+ eille-charite
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cartographie sensible et mémoires recomposées
@@ -185,40 +189,6 @@ DESCRIPTION:Exposition de microédition Une proposition de Le Dernier Cri
  -daisuke-ichiba/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Terre ludique
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-UID:26e96bb368bb@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Jeux d’adresse\, jeux coopératifs\, jeux de construction\, 
- jouets et jeux traditionnels d’ici et d’ailleurs... Une proposition de
-  l'association Terre Ludique\nPrix : Gratuit !\nhttps://www.lafriche.org/e
- venements/terre-ludique/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/terre-ludique/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Dimanche entrée libre
-DTSTART;TZID=Europe/Paris:20261206T100000
-DTEND;TZID=Europe/Paris:20261206T180000
-UID:050c89846a3c@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/dimanche-entree-li
- bre/
-LOCATION:Mucem - J4
-URL:https://mucem.org/evenement/dimanche-entree-libre/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visites Flash
-DTSTART;TZID=Europe/Paris:20261206T140000
-DTEND;TZID=Europe/Paris:20261206T160000
-UID:bc8f8161e7a8@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/visites-flash/
-LOCATION:Mucem - J4
-URL:https://mucem.org/evenement/visites-flash/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Labo des désirs
@@ -870,18 +840,6 @@ DESCRIPTION:https://mucem.org/evenement/cycle-2-initiation-a-lhistoire-gen
 LOCATION:Mucem - J4 / Auditorium
 URL:https://mucem.org/evenement/cycle-2-initiation-a-lhistoire-generale-de
  -lart-le-moyen-age-europeen-et-byzantin-du-ve-au-xve-siecle/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Marché paysan
-DTSTART;TZID=Europe/Paris:20261214T160000
-DTEND;TZID=Europe/Paris:20261214T200000
-UID:f0fcdb187774@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Le traditionnel marché des producteurs\, tous les lundis\, po
- ur faire ses courses Une proposition de Les Grandes Tables\nPrix : Entrée
-  libre\nhttps://www.lafriche.org/evenements/marche-paysan/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/marche-paysan/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Marché paysan de Noël

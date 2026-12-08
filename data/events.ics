@@ -33,11 +33,9 @@ DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20270111
 UID:e0d08c10845b@marseille-agenda
 CATEGORIES:culture
-DESCRIPTION:https://musees.marseille.fr/adrien-vescovi?museum=centre-de-la
- -vieille-charite
+DESCRIPTION:https://musees.marseille.fr/adrien-vescovi
 LOCATION:[mac] Musée d'art contemporain
-URL:https://musees.marseille.fr/adrien-vescovi?museum=centre-de-la-vieille
- -charite
+URL:https://musees.marseille.fr/adrien-vescovi
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CHANTS Afro cubanos
@@ -93,11 +91,9 @@ DTSTART;VALUE=DATE:20261024
 DTEND;VALUE=DATE:20261214
 UID:aa4d4ed7bbb1@marseille-agenda
 CATEGORIES:culture
-DESCRIPTION:https://musees.marseille.fr/souffles-terrestres?museum=centre-
- de-la-vieille-charite
+DESCRIPTION:https://musees.marseille.fr/souffles-terrestres
 LOCATION:[mac] Musée d'art contemporain
-URL:https://musees.marseille.fr/souffles-terrestres?museum=centre-de-la-vi
- eille-charite
+URL:https://musees.marseille.fr/souffles-terrestres
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cartographie sensible et mémoires recomposées
@@ -202,43 +198,6 @@ DESCRIPTION:Projet participatif et convivial de création et programmation
  w.lafriche.org/evenements/labo-des-desirs-3/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/labo-des-desirs-3/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cycle 2 - Initiation à l'histoire générale de l'art : le Moyen 
- Âge européen et byzantin\, du Ve au XVe siècle.
-DTSTART;TZID=Europe/Paris:20261207T140000
-DTEND;TZID=Europe/Paris:20261207T153000
-UID:9595377e3ef1@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://mucem.org/evenement/cycle-2-initiation-a-lhistoire-gen
- erale-de-lart-le-moyen-age-europeen-et-byzantin-du-ve-au-xve-siecle/
-LOCATION:Mucem - J4 / Auditorium
-URL:https://mucem.org/evenement/cycle-2-initiation-a-lhistoire-generale-de
- -lart-le-moyen-age-europeen-et-byzantin-du-ve-au-xve-siecle/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Marché paysan
-DTSTART;TZID=Europe/Paris:20261207T160000
-DTEND;TZID=Europe/Paris:20261207T200000
-UID:5c1b482def64@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Le traditionnel marché des producteurs\, tous les lundis\, po
- ur faire ses courses Une proposition de Les Grandes Tables\nPrix : Entrée
-  libre\nhttps://www.lafriche.org/evenements/marche-paysan/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/marche-paysan/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Traite et servitude humaine\, un mal indéracinable ?
-DTSTART;TZID=Europe/Paris:20261207T190000
-DTEND;TZID=Europe/Paris:20261207T203000
-UID:a872af389455@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/traite-et-servitud
- e-humaine-un-mal-inderacinable/
-LOCATION:Mucem - J4 / Auditorium
-URL:https://mucem.org/evenement/traite-et-servitude-humaine-un-mal-inderac
- inable/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Un moment suspendu

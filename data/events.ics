@@ -212,39 +212,6 @@ URL:https://theatre-lacriee.com/programmation/evenements/un-moment-suspend
  u-criee-2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Atelier d'écriture
-DTSTART;TZID=Europe/Paris:20261208T100000
-DTEND;TZID=Europe/Paris:20261208T120000
-UID:967a4484e737@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/atelier-decriture/
-LOCATION:Mucem - Le Centre de Conservation et de Ressources
-URL:https://mucem.org/evenement/atelier-decriture/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:THIS WILL DESTROY YOU + Cahill//Costello + Bord du Monde
-DTSTART;TZID=Europe/Paris:20261208T200000
-DTEND;TZID=Europe/Paris:20261208T220000
-UID:7ceffca0fdcf@marseille-agenda
-CATEGORIES:bars
-DESCRIPTION:Prix : 22€\nhttps://lemolotov.com/events/this-will-destroy-y
- ou-cahill-costello/
-LOCATION:Le Molotov - @ Le Molotov
-URL:https://lemolotov.com/events/this-will-destroy-you-cahill-costello/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Imaginaires Documentaires | Les Petites victoires
-DTSTART;TZID=Europe/Paris:20261208T200000
-DTEND;TZID=Europe/Paris:20261208T220000
-UID:290d68052a77@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:https://www.videodrome2.fr/imaginaires-documentaires-les-petit
- es-victoires/
-LOCATION:Vidéodrome 2
-URL:https://www.videodrome2.fr/imaginaires-documentaires-les-petites-victo
- ires/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Les Petits Mercredis
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210

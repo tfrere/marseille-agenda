@@ -212,43 +212,6 @@ URL:https://theatre-lacriee.com/programmation/evenements/un-moment-suspend
  u-criee-2
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Les Petits Mercredis
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-UID:61c6206001f8@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Impression\, tissage\, pliage... avec l'artiste Manon Garcia d
- el Barrio\, les enfants explorent chez les dinosaures\, plongent dans les 
- fonds marins\, voyagent dans l'espace\, le futur et même l'imaginaire ! U
- ne proposition de la Friche\nhttps://www.lafriche.org/evenements/les-petit
- s-mercredis-13/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/les-petits-mercredis-13/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Rhapsody in blue
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-UID:feae4a24a127@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://theatre-lacriee.com/programmation/evenements/rhapsody-
- in-blue
-LOCATION:Théâtre La Criée
-URL:https://theatre-lacriee.com/programmation/evenements/rhapsody-in-blue
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Festival Trans Gaze : regards et perspectives trans | 3e édition
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-UID:17b0f03c247c@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:https://www.videodrome2.fr/festival-trans-gaze-regards-et-pers
- pectives-trans-3e-edition/
-LOCATION:Vidéodrome 2
-URL:https://www.videodrome2.fr/festival-trans-gaze-regards-et-perspectives
- -trans-3e-edition/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Projection : CCN Ballet national de Marseille direction (LA)HORDE
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261220
@@ -259,19 +222,6 @@ DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/projection-ccn-bal
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/projection-ccn-ballet-national-de-marseill
  e-direction-lahorde/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Aide aux devoirs
-DTSTART;TZID=Europe/Paris:20261209T143000
-DTEND;TZID=Europe/Paris:20261209T173000
-UID:38cd9ae45e21@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
- a.com/bibliotheque-lalcazar-marseille/events/85885623_aide-aux-devoirs-910
- 3464
-LOCATION:Alcazar - Bibliothèque de l'Alcazar
-URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/85885623
- _aide-aux-devoirs-9103464
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Entrez libres
@@ -288,61 +238,9 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Visite flash
-DTSTART;TZID=Europe/Paris:20261209T160000
-DTEND;TZID=Europe/Paris:20261209T170000
-UID:39c6b8fde73f@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Des visites commentées des expositions de 30 minutes.\nPrix :
-  Gratuit !\nhttps://www.lafriche.org/evenements/visite-flash-16/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/visite-flash-16/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Projection Escales INA - Kamal Jumblatt
-DTSTART;TZID=Europe/Paris:20261209T170000
-DTEND;TZID=Europe/Paris:20261209T180000
-UID:bc3984af8cfe@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
- a.com/bibliotheque-lalcazar-marseille/events/2212213_projection-escales-in
- a-kamal-jumblatt
-LOCATION:Alcazar - Bibliothèque de l'Alcazar
-URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/2212213_
- projection-escales-ina-kamal-jumblatt
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ce soir je mange avec… Jérôme Raffaeli et Kevin Yau
-DTSTART;TZID=Europe/Paris:20261209T193000
-DTEND;TZID=Europe/Paris:20261209T213000
-UID:fa5b9538acb0@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Avant-dernier repas de cette série culinaire qui part à la r
- encontre des cuisiniers et cuisinières dont les recettes font vivre un h
- éritage chargé d'histoires\, de gestes et de souvenirs ! Une proposition
-  de Les Grandes Tables\nhttps://www.lafriche.org/evenements/ce-soir-je-man
- ge-avec-jerome-raffaeli-et-kevin-yau/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/ce-soir-je-mange-avec-jerome-raffa
- eli-et-kevin-yau/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Festival Trans Gaze | Soirée d’ouverture : L’EJ c’est le S
-  x Trans Gaze au Café Julien
-DTSTART;TZID=Europe/Paris:20261209T200000
-DTEND;TZID=Europe/Paris:20261209T220000
-UID:bb73adf00305@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:https://www.videodrome2.fr/festival-trans-gaze-soiree-douvertu
- re-lej-cest-le-s-x-trans-gaze-au-cafe-julien/
-LOCATION:Vidéodrome 2
-URL:https://www.videodrome2.fr/festival-trans-gaze-soiree-douverture-lej-c
- est-le-s-x-trans-gaze-au-cafe-julien/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Mémoires minoritaires en Méditerranée : traces\, silences\, rep
  résentations
-DTSTART;TZID=Europe/Paris:20261210T150000
+DTSTART;TZID=Europe/Paris:20261210T160000
 DTEND;TZID=Europe/Paris:20261210T190000
 UID:f05928dce2d5@marseille-agenda
 CATEGORIES:culture

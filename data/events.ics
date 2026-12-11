@@ -238,69 +238,6 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Mémoires minoritaires en Méditerranée : traces\, silences\, rep
- résentations
-DTSTART;TZID=Europe/Paris:20261210T160000
-DTEND;TZID=Europe/Paris:20261210T190000
-UID:f05928dce2d5@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
- a.com/bibliotheque-lalcazar-marseille/events/81390229_memoires-minoritaire
- s-en-mediterranee-traces-silences-representations
-LOCATION:Alcazar - Bibliothèque de l'Alcazar
-URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/81390229
- _memoires-minoritaires-en-mediterranee-traces-silences-representations
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:CINE PHILO - Blade Runner
-DTSTART;TZID=Europe/Paris:20261210T180000
-DTEND;TZID=Europe/Paris:20261210T210000
-UID:05ddc6763574@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
- a.com/bibliotheque-lalcazar-marseille/events/57713605_cine-philo-blade-run
- ner
-LOCATION:Alcazar - Bibliothèque de l'Alcazar
-URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/57713605
- _cine-philo-blade-runner
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Festival Trans Gaze | Ecotransféminismes [LSF]
-DTSTART;TZID=Europe/Paris:20261210T180000
-DTEND;TZID=Europe/Paris:20261210T200000
-UID:6b4d79adadbc@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:https://www.videodrome2.fr/festival-trans-gaze-ecotransfeminis
- mes/
-LOCATION:Vidéodrome 2
-URL:https://www.videodrome2.fr/festival-trans-gaze-ecotransfeminismes/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:METAL NIGHT: BREEDING CHAOS + KVÅRK + Clone Shop + Angel Guts
-DTSTART;TZID=Europe/Paris:20261210T200000
-DTEND;TZID=Europe/Paris:20261210T220000
-UID:b046ef738fd9@marseille-agenda
-CATEGORIES:bars
-DESCRIPTION:Prix : 10€\nhttps://lemolotov.com/events/metal-night-breedin
- g-chaos-kvark-clone-shop-angel-guts/
-LOCATION:Le Molotov - @ Le Molotov
-URL:https://lemolotov.com/events/metal-night-breeding-chaos-kvark-clone-sh
- op-angel-guts/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Festival Trans Gaze | Duas Vezes João Liberada [Two Times João 
- Liberada]
-DTSTART;TZID=Europe/Paris:20261210T213000
-DTEND;TZID=Europe/Paris:20261210T233000
-UID:563640ca2f63@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:https://www.videodrome2.fr/festival-trans-gaze-duas-vezes-joao
- -liberada-two-times-joao-liberada/
-LOCATION:Vidéodrome 2
-URL:https://www.videodrome2.fr/festival-trans-gaze-duas-vezes-joao-liberad
- a-two-times-joao-liberada/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Festival Trans Gaze | Atelier de Labo-fiction au Centre LGBTQIA+
 DTSTART;TZID=Europe/Paris:20261211T130000
 DTEND;TZID=Europe/Paris:20261211T150000
@@ -699,6 +636,18 @@ CATEGORIES:culture
 DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/atelier-decriture/
 LOCATION:Mucem - Le Centre de Conservation et de Ressources
 URL:https://mucem.org/evenement/atelier-decriture/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:La dicterie de Noël*
+DTSTART;TZID=Europe/Paris:20261215T113000
+DTEND;TZID=Europe/Paris:20261215T140000
+UID:8f9bc9281915@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/56971464_la-dicterie-de-noel
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/56971464
+ _la-dicterie-de-noel
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Café-Diplo à Marseille
@@ -1492,6 +1441,19 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/visite-flash-16/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:RENCONTRE : Adrienne RICH : la maternité obligatoire
+DTSTART;TZID=Europe/Paris:20270115T180000
+DTEND;TZID=Europe/Paris:20270115T203000
+UID:9a435add9c13@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/65659791_rencontre-adrien-ric
+ h-la-maternite-obligatoire
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/65659791
+ _rencontre-adrien-rich-la-maternite-obligatoire
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La Commission d’enquête
 DTSTART;TZID=Europe/Paris:20270116T140000
 DTEND;TZID=Europe/Paris:20270116T180000
@@ -1644,6 +1606,88 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Marathon de la lecture
+DTSTART;TZID=Europe/Paris:20270120T170000
+DTEND;TZID=Europe/Paris:20270120T190000
+UID:f0219c10f13c@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/30320014_marathon-de-la-lectu
+ re-7306637
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/30320014
+ _marathon-de-la-lecture-7306637
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marseille\, de l'ombre à la lumière: souvenirs d'enfance sous l'
+ occupation
+DTSTART;TZID=Europe/Paris:20270121T173000
+DTEND;TZID=Europe/Paris:20270121T190000
+UID:373b0a655f54@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/22460856_marseille-de-lombre-
+ a-la-lumiere-souvenirs-denfance-sous-loccupation
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/22460856
+ _marseille-de-lombre-a-la-lumiere-souvenirs-denfance-sous-loccupation
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RENCONTRE AVEC VINCIANE DESPRET
+DTSTART;TZID=Europe/Paris:20270121T180000
+DTEND;TZID=Europe/Paris:20270121T213000
+UID:3b653e3754a8@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/97830432_rencontre-avec-vinci
+ ane-despret
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/97830432
+ _rencontre-avec-vinciane-despret
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MARSĪLIYĀ — NIYŪ YŪRK : Marseille\, ville de transit entre M
+ éditerranée orientale\, Afrique du Nord et Amériques.
+DTSTART;TZID=Europe/Paris:20270122T163000
+DTEND;TZID=Europe/Paris:20270122T183000
+UID:f225c10bbf43@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/62400553_option-marsiliya-niy
+ u-yurk-marseille-ville-de-transit-entre-mediterranee-orientale-afrique-du-
+ nord-et-ameriques
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/62400553
+ _option-marsiliya-niyu-yurk-marseille-ville-de-transit-entre-mediterranee-
+ orientale-afrique-du-nord-et-ameriques
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ateliers numériques Parentalité
+DTSTART;TZID=Europe/Paris:20270122T170000
+DTEND;TZID=Europe/Paris:20270122T203000
+UID:e52c30c8206b@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/89092047_ateliers-numeriques-
+ parentalite
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/89092047
+ _ateliers-numeriques-parentalite
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Boum littéraire Prix Vendredi
+DTSTART;TZID=Europe/Paris:20270122T173000
+DTEND;TZID=Europe/Paris:20270122T203000
+UID:fac3eb03f512@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/2878890_boum-litteraire-prix-
+ vendredi
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/2878890_
+ boum-litteraire-prix-vendredi
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:55ASKY + 1ère partie
 DTSTART;TZID=Europe/Paris:20270122T193000
 DTEND;TZID=Europe/Paris:20270122T223000
@@ -1692,6 +1736,18 @@ CATEGORIES:culture
 DESCRIPTION:https://mucem.org/evenement/rever-la-mediterranee/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/rever-la-mediterranee/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Visites guidées en LSF de «Manger les images»
+DTSTART;TZID=Europe/Paris:20270123T110000
+DTEND;TZID=Europe/Paris:20270123T123000
+UID:5ce950f3bc5a@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:https://mucem.org/evenement/visites-guidees-en-lsf-de-manger-l
+ es-images/
+LOCATION:Mucem - J4
+URL:https://mucem.org/evenement/visites-guidees-en-lsf-de-manger-les-image
+ s/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Commission d’enquête
@@ -1895,6 +1951,18 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/familytech-10/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Visite multisensorielle de l'exposition « Manger les images »
+DTSTART;TZID=Europe/Paris:20270130T110000
+DTEND;TZID=Europe/Paris:20270130T123000
+UID:2553976e9187@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:https://mucem.org/evenement/visite-multisensorielle-de-lexposi
+ tion-manger-les-images/
+LOCATION:Mucem - J4 / Salle d'exposition - R+2
+URL:https://mucem.org/evenement/visite-multisensorielle-de-lexposition-man
+ ger-les-images/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La Commission d’enquête
 DTSTART;TZID=Europe/Paris:20270130T140000
 DTEND;TZID=Europe/Paris:20270130T180000
@@ -1983,6 +2051,19 @@ LOCATION:Théâtre La Criée
 URL:https://theatre-lacriee.com/programmation/evenements/fusees
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Collages pas sages
+DTSTART;TZID=Europe/Paris:20270203T100000
+DTEND;TZID=Europe/Paris:20270203T123000
+UID:392e89a9cbfc@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/69379895_lieux-pas-communs-fa
+ ire-surgir-collages-photo
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/69379895
+ _lieux-pas-communs-faire-surgir-collages-photo
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Entrez libres
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270207
@@ -2007,6 +2088,45 @@ DESCRIPTION:https://theatre-lacriee.com/programmation/evenements/la-peau-d
 LOCATION:Théâtre La Criée
 URL:https://theatre-lacriee.com/programmation/evenements/la-peau-des-autre
  s
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sur les traces de la littérature grecque contemporaine
+DTSTART;TZID=Europe/Paris:20270205T173000
+DTEND;TZID=Europe/Paris:20270205T190000
+UID:1d4dd776150e@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/33162729_sur-les-traces-de-la
+ -litterature-grecque-contemporaine
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/33162729
+ _sur-les-traces-de-la-litterature-grecque-contemporaine
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Café lecture - Grèce antique
+DTSTART;TZID=Europe/Paris:20270206T103000
+DTEND;TZID=Europe/Paris:20270206T120000
+UID:1a90421445df@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/23652639_cafe-lecture-grece-a
+ ntique
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/23652639
+ _cafe-lecture-grece-antique
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Café-philo - le Bonheur
+DTSTART;TZID=Europe/Paris:20270206T140000
+DTEND;TZID=Europe/Paris:20270206T153000
+UID:6e4188b6a4d8@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/16113996_cafe-philo-le-bonheu
+ r-5488176
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/16113996
+ _cafe-philo-le-bonheur-5488176
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Commission d’enquête
@@ -2108,6 +2228,20 @@ LOCATION:Mucem - J4 / Auditorium
 URL:https://mucem.org/evenement/peut-on-encore-defendre-la-democratie/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Initiation à la langue grecque : faites vos premiers pas en grec 
+ moderne
+DTSTART;TZID=Europe/Paris:20270209T173000
+DTEND;TZID=Europe/Paris:20270209T190000
+UID:7c442786359a@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/68106878_initiation-a-la-lang
+ ue-grecque
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/68106878
+ _initiation-a-la-langue-grecque
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Comme un vertige...
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270214
@@ -2117,6 +2251,45 @@ DESCRIPTION:https://theatre-lacriee.com/programmation/evenements/comme-un-
  vertige
 LOCATION:Théâtre La Criée
 URL:https://theatre-lacriee.com/programmation/evenements/comme-un-vertige
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bruits des lieux
+DTSTART;TZID=Europe/Paris:20270210T100000
+DTEND;TZID=Europe/Paris:20270210T123000
+UID:eb00fbcbf72b@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/50991587_lieux-pas-communs-ra
+ conter-en-sons
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/50991587
+ _lieux-pas-communs-raconter-en-sons
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Atelier d'écriture et de découverte de l'alphabet Grec
+DTSTART;TZID=Europe/Paris:20270210T140000
+DTEND;TZID=Europe/Paris:20270210T170000
+UID:c458c315d63c@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/20605113_atelier-decriture-et
+ -de-decouverte-de-lalphabet-grec
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/20605113
+ _atelier-decriture-et-de-decouverte-de-lalphabet-grec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aide aux devoirs
+DTSTART;TZID=Europe/Paris:20270210T143000
+DTEND;TZID=Europe/Paris:20270210T173000
+UID:c35be6a7cb03@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/39997649_aide-aux-devoirs-619
+ 6136
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/39997649
+ _aide-aux-devoirs-6196136
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Entrez libres
@@ -2131,6 +2304,22 @@ DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab
  afriche.org/evenements/entrez-libres-7/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:CONFERENCE La Grèce antique par les monnaies\, plongée dans les 
+ collections du Cabinet des Monnaies et Médailles de Marseille
+DTSTART;TZID=Europe/Paris:20270210T170000
+DTEND;TZID=Europe/Paris:20270210T190000
+UID:959bcd65e8d4@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/48847660_conference-la-grece-
+ antique-par-les-monnaies-plongee-dans-les-collections-du-cabinet-des-monna
+ ies-et-medailles-de-marseille
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/48847660
+ _conference-la-grece-antique-par-les-monnaies-plongee-dans-les-collections
+ -du-cabinet-des-monnaies-et-medailles-de-marseille
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Traversée
@@ -2155,6 +2344,20 @@ LOCATION:Théâtre La Criée
 URL:https://theatre-lacriee.com/programmation/evenements/hyperboles
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:La Grèce des dieux\, temples\, architectures et sculptures grecqu
+ es
+DTSTART;TZID=Europe/Paris:20270212T160000
+DTEND;TZID=Europe/Paris:20270212T173000
+UID:0d732714e072@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/92315033_dieux-temples-archit
+ ectures-et-sculptures-grecques
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/92315033
+ _dieux-temples-architectures-et-sculptures-grecques
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Traversée
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
@@ -2177,6 +2380,18 @@ DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
 LOCATION:Alcazar - Bibliothèque de l'Alcazar
 URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/19183713
  _atelier-de-traduction-grec
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Visite multisensorielle de l'exposition « Manger les images »
+DTSTART;TZID=Europe/Paris:20270213T110000
+DTEND;TZID=Europe/Paris:20270213T123000
+UID:f6609aa4b0ff@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:https://mucem.org/evenement/visite-multisensorielle-de-lexposi
+ tion-manger-les-images/
+LOCATION:Mucem - J4 / Salle d'exposition - R+2
+URL:https://mucem.org/evenement/visite-multisensorielle-de-lexposition-man
+ ger-les-images/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Commission d’enquête
@@ -2261,6 +2476,19 @@ LOCATION:Mucem - J4 / Auditorium
 URL:https://mucem.org/evenement/comment-nourrir-sans-mourir/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Aide aux devoirs
+DTSTART;TZID=Europe/Paris:20270217T143000
+DTEND;TZID=Europe/Paris:20270217T173000
+UID:38def416d35e@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/64476105_aide-aux-devoirs-391
+ 2026
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/64476105
+ _aide-aux-devoirs-3912026
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Entrez libres
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270221
@@ -2331,6 +2559,18 @@ CATEGORIES:culture
 DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/ma-mini-ferme/
 LOCATION:Mucem - J4 / Forum
 URL:https://mucem.org/evenement/ma-mini-ferme/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lieux pas communs
+DTSTART;TZID=Europe/Paris:20270220T140000
+DTEND;TZID=Europe/Paris:20270220T170000
+UID:81c8727e5d20@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/14435291_lieux-pas-communs
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/14435291
+ _lieux-pas-communs
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Baby PaySans
@@ -2436,6 +2676,18 @@ CATEGORIES:culture
 DESCRIPTION:https://mucem.org/evenement/baby-paysans/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/baby-paysans/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Visites guidées en LSF de «Manger les images»
+DTSTART;TZID=Europe/Paris:20270227T110000
+DTEND;TZID=Europe/Paris:20270227T123000
+UID:e991f6231896@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:https://mucem.org/evenement/visites-guidees-en-lsf-de-manger-l
+ es-images/
+LOCATION:Mucem - J4
+URL:https://mucem.org/evenement/visites-guidees-en-lsf-de-manger-les-image
+ s/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Commission d’enquête
@@ -2778,6 +3030,18 @@ URL:https://mucem.org/evenement/sous-nos-yeux-deux-siecles-darchives-photo
  graphiques/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Visites guidées en LSF de «Manger les images»
+DTSTART;TZID=Europe/Paris:20270327T110000
+DTEND;TZID=Europe/Paris:20270327T123000
+UID:6a5b40126d7c@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:https://mucem.org/evenement/visites-guidees-en-lsf-de-manger-l
+ es-images/
+LOCATION:Mucem - J4
+URL:https://mucem.org/evenement/visites-guidees-en-lsf-de-manger-les-image
+ s/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Graines d’histoires
 DTSTART;TZID=Europe/Paris:20270327T160000
 DTEND;TZID=Europe/Paris:20270327T170000
@@ -2864,6 +3128,18 @@ CATEGORIES:culture
 DESCRIPTION:https://mucem.org/evenement/baby-paysans/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/baby-paysans/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Visite multisensorielle de l'exposition « Manger les images »
+DTSTART;TZID=Europe/Paris:20270403T110000
+DTEND;TZID=Europe/Paris:20270403T123000
+UID:5b7287403b86@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:https://mucem.org/evenement/visite-multisensorielle-de-lexposi
+ tion-manger-les-images/
+LOCATION:Mucem - J4 / Salle d'exposition - R+2
+URL:https://mucem.org/evenement/visite-multisensorielle-de-lexposition-man
+ ger-les-images/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dimanche entrée libre
@@ -2960,6 +3236,16 @@ CATEGORIES:culture
 DESCRIPTION:https://mucem.org/evenement/baby-populaire/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/baby-populaire/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Visites guidées en LSF de «PaySans»
+DTSTART;TZID=Europe/Paris:20270417T110000
+DTEND;TZID=Europe/Paris:20270417T123000
+UID:eee9356fb391@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:https://mucem.org/evenement/visites-guidees-en-lsf-de-paysans/
+LOCATION:Mucem - J4
+URL:https://mucem.org/evenement/visites-guidees-en-lsf-de-paysans/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Champ libre !
@@ -3228,6 +3514,18 @@ LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/baby-populaire/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Visite multisensorielle de l'exposition «PaySans»
+DTSTART;TZID=Europe/Paris:20270515T110000
+DTEND;TZID=Europe/Paris:20270515T123000
+UID:3488001040cf@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:https://mucem.org/evenement/visite-multisensorielle-de-lexposi
+ tion-paysans/
+LOCATION:Mucem - J4 / Salle d'exposition - RDC
+URL:https://mucem.org/evenement/visite-multisensorielle-de-lexposition-pay
+ sans/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Un objet\, une histoire
 DTSTART;TZID=Europe/Paris:20270516T160000
 DTEND;TZID=Europe/Paris:20270516T170000
@@ -3296,6 +3594,16 @@ DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab
  afriche.org/evenements/entrez-libres-7/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Visites guidées en LSF de «PaySans»
+DTSTART;TZID=Europe/Paris:20270529T110000
+DTEND;TZID=Europe/Paris:20270529T123000
+UID:d7a56a015dcb@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:https://mucem.org/evenement/visites-guidees-en-lsf-de-paysans/
+LOCATION:Mucem - J4
+URL:https://mucem.org/evenement/visites-guidees-en-lsf-de-paysans/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Graines d’histoires
@@ -3391,6 +3699,16 @@ LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/baby-populaire/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Visites guidées en LSF de «PaySans»
+DTSTART;TZID=Europe/Paris:20270619T110000
+DTEND;TZID=Europe/Paris:20270619T123000
+UID:7eb85717fb1f@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:https://mucem.org/evenement/visites-guidees-en-lsf-de-paysans/
+LOCATION:Mucem - J4
+URL:https://mucem.org/evenement/visites-guidees-en-lsf-de-paysans/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Entrez libres
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270627
@@ -3413,6 +3731,18 @@ CATEGORIES:culture
 DESCRIPTION:https://mucem.org/evenement/baby-paysans/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/baby-paysans/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Visite multisensorielle de l'exposition «PaySans»
+DTSTART;TZID=Europe/Paris:20270626T110000
+DTEND;TZID=Europe/Paris:20270626T123000
+UID:4af82b53f5fb@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:https://mucem.org/evenement/visite-multisensorielle-de-lexposi
+ tion-paysans/
+LOCATION:Mucem - J4 / Salle d'exposition - RDC
+URL:https://mucem.org/evenement/visite-multisensorielle-de-lexposition-pay
+ sans/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Entrez libres

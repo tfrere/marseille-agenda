@@ -33,9 +33,11 @@ DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20270111
 UID:e0d08c10845b@marseille-agenda
 CATEGORIES:culture
-DESCRIPTION:https://musees.marseille.fr/adrien-vescovi
+DESCRIPTION:https://musees.marseille.fr/adrien-vescovi?museum=centre-de-la
+ -vieille-charite
 LOCATION:[mac] Musée d'art contemporain
-URL:https://musees.marseille.fr/adrien-vescovi
+URL:https://musees.marseille.fr/adrien-vescovi?museum=centre-de-la-vieille
+ -charite
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CHANTS Afro cubanos
@@ -76,31 +78,6 @@ LOCATION:La Colorada
 URL:https://www.instagram.com/p/DdW7GkytFy7/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Souffles terrestres
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261214
-UID:aa4d4ed7bbb1@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://musees.marseille.fr/souffles-terrestres
-LOCATION:[mac] Musée d'art contemporain
-URL:https://musees.marseille.fr/souffles-terrestres
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cartographie sensible et mémoires recomposées
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261214
-UID:0a9a100cea51@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Les œuvres présentées dans cette exposition proposent des c
- ontre-récits face aux logiques d’effacement culturel\, politique ou col
- onial\, tout en révélant la fragilité des représentations contemporain
- es. Une proposition de CHRONIQUES\nhttps://www.lafriche.org/evenements/car
- tographie-sensible-et-memoires-recomposees/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/cartographie-sensible-et-memoires-
- recomposees/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ce que nous voyons nous regarde
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20270118
@@ -113,33 +90,6 @@ DESCRIPTION:Une exposition collective de 16 installations en provenance de
  s-nous-regarde/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/ce-que-nous-voyons-nous-regarde/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Désobéir à l’ère numérique
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261214
-UID:bb464e2d5c5d@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Les artistes de cette exposition investissent les failles des 
- systèmes numériques contemporains pour en révéler les mécanismes invi
- sibles\, devenant ainsi matériaux à détourner\, perturber ou infiltrer.
-  Une proposition de CHRONIQUES\nhttps://www.lafriche.org/evenements/desobe
- ir-a-lere-numerique/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/desobeir-a-lere-numerique/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La vie farpaite
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261214
-UID:1548239e3401@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Après 20 ans à la Friche\, le grand atelier de LFKs est lui-
- même devenu une œuvre\, à découvrir dans les Cathédrales. Une proposi
- tion de LFKs-La Fabriks\nPrix : Gratuit !\nhttps://www.lafriche.org/evenem
- ents/la-vie-farpaite/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/la-vie-farpaite/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ateliers de danse Dabké palestinienne
@@ -189,17 +139,6 @@ URL:https://mucem.org/evenement/projection-ccn-ballet-national-de-marseill
  e-direction-lahorde/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Les Résistantes
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261214
-UID:e0b761eb9988@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://theatre-lacriee.com/programmation/evenements/les-resis
- tantes
-LOCATION:Théâtre La Criée
-URL:https://theatre-lacriee.com/programmation/evenements/les-resistantes
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Ateliers & Médiation #Faire Famille – Machines à Histoires et 
  Zelie – Les résidences de la Martinerie
 DTSTART;VALUE=DATE:20261212
@@ -211,56 +150,6 @@ DESCRIPTION:https://lafabulerie.com/agenda/ateliers-mediation-faire-famill
 LOCATION:La Fabulerie
 URL:https://lafabulerie.com/agenda/ateliers-mediation-faire-famille-machin
  es-a-histoires-et-zelie-les-residences-de-la-martinerie/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visites Flash
-DTSTART;TZID=Europe/Paris:20261213T140000
-DTEND;TZID=Europe/Paris:20261213T160000
-UID:f411d32efa06@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/visites-flash/
-LOCATION:Mucem - J4
-URL:https://mucem.org/evenement/visites-flash/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le Rigoloto de Marsatac
-DTSTART;TZID=Europe/Paris:20261213T143000
-DTEND;TZID=Europe/Paris:20261213T190000
-UID:55c87000ae30@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Un grand loto de Noël avec de nombreux lots à gagner ! Une p
- roposition de Marsatac\nPrix : Gratuit !\nhttps://www.lafriche.org/eveneme
- nts/le-rigoloto-de-marsatac/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/le-rigoloto-de-marsatac/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Braderie de Noël : Affiches et DVD à La Baleine !
-DTSTART;TZID=Europe/Paris:20261213T150000
-DTEND;TZID=Europe/Paris:20261213T170000
-UID:4aa9560d1b08@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:Le 13 décembre\, pour chiner ou pour offrir\, La Baleine s’
- affiche ! -------- Dimanche 13 décembre de 15h à 19h -------- La Baleine
-  vide ses greniers et vous propose ses affiches et stock de DVD du dist\nh
- ttps://www.facebook.com/events/1445571474368966/
-LOCATION:La Baleine - La Baleine Marseille
-URL:https://www.facebook.com/events/1445571474368966/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Festival Trans Gaze | Plateau radio 2 : Corps contraints avec Har
- riet de G + Projection de Rasureitor: Peluquería disidente [LSF]
-DTSTART;TZID=Europe/Paris:20261213T183000
-DTEND;TZID=Europe/Paris:20261213T203000
-UID:8b086f1d6ce5@marseille-agenda
-CATEGORIES:cinema
-DESCRIPTION:https://www.videodrome2.fr/festival-trans-gaze-plateau-radio-2
- -corps-contraints-avec-harriet-de-g-projection-de-rasureitor-peluqueria-di
- sidente-lsf/
-LOCATION:Vidéodrome 2
-URL:https://www.videodrome2.fr/festival-trans-gaze-plateau-radio-2-corps-c
- ontraints-avec-harriet-de-g-projection-de-rasureitor-peluqueria-disidente-
- lsf/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cycle 2 - Initiation à l'histoire générale de l'art : le Moyen 

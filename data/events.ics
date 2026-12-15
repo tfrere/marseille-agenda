@@ -139,57 +139,6 @@ URL:https://mucem.org/evenement/projection-ccn-ballet-national-de-marseill
  e-direction-lahorde/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Ateliers & Médiation #Faire Famille – Machines à Histoires et 
- Zelie – Les résidences de la Martinerie
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261215
-UID:6ea630f18103@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://lafabulerie.com/agenda/ateliers-mediation-faire-famill
- e-machines-a-histoires-et-zelie-les-residences-de-la-martinerie/
-LOCATION:La Fabulerie
-URL:https://lafabulerie.com/agenda/ateliers-mediation-faire-famille-machin
- es-a-histoires-et-zelie-les-residences-de-la-martinerie/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Cycle 2 - Initiation à l'histoire générale de l'art : le Moyen 
- Âge européen et byzantin\, du Ve au XVe siècle.
-DTSTART;TZID=Europe/Paris:20261214T140000
-DTEND;TZID=Europe/Paris:20261214T153000
-UID:8c0eaef8cae0@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://mucem.org/evenement/cycle-2-initiation-a-lhistoire-gen
- erale-de-lart-le-moyen-age-europeen-et-byzantin-du-ve-au-xve-siecle/
-LOCATION:Mucem - J4 / Auditorium
-URL:https://mucem.org/evenement/cycle-2-initiation-a-lhistoire-generale-de
- -lart-le-moyen-age-europeen-et-byzantin-du-ve-au-xve-siecle/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Marché paysan de Noël
-DTSTART;TZID=Europe/Paris:20261214T160000
-DTEND;TZID=Europe/Paris:20261214T200000
-UID:532ffa46a8c9@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:L'habituel Marché Paysan des lundis soir se pare pour les fê
- tes de ses plus beaux produits ! Pour l’occasion\, les carrioles food tr
- uck sont de sortie avec vins & chocolats chauds\, douceurs salées et sucr
- ées. Une proposition de Les Grande...\nPrix : Entrée libre\nhttps://www.
- lafriche.org/evenements/marche-paysan-de-noel-2/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/marche-paysan-de-noel-2/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:IA\, on n’arrête (pas) le progrès
-DTSTART;TZID=Europe/Paris:20261214T190000
-DTEND;TZID=Europe/Paris:20261214T203000
-UID:8161e8a3d915@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/ia-on-narrete-pas-
- le-progres/
-LOCATION:Mucem - J4 / Auditorium
-URL:https://mucem.org/evenement/ia-on-narrete-pas-le-progres/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Atelier d'écriture
 DTSTART;TZID=Europe/Paris:20261215T100000
 DTEND;TZID=Europe/Paris:20261215T120000
@@ -812,6 +761,16 @@ URL:https://theatre-lacriee.com/programmation/evenements/lecole-des-femmes
  -2627
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Atelier d'écriture
+DTSTART;TZID=Europe/Paris:20270105T100000
+DTEND;TZID=Europe/Paris:20270105T120000
+UID:2954dc7ac2ce@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/atelier-decriture/
+LOCATION:Mucem - Le Centre de Conservation et de Ressources
+URL:https://mucem.org/evenement/atelier-decriture/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Aide aux devoirs
 DTSTART;TZID=Europe/Paris:20270106T143000
 DTEND;TZID=Europe/Paris:20270106T173000
@@ -1003,6 +962,16 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/visite-flash-16/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Atelier d'écriture
+DTSTART;TZID=Europe/Paris:20270115T100000
+DTEND;TZID=Europe/Paris:20270115T120000
+UID:e5c58bbb4863@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/atelier-decriture/
+LOCATION:Mucem - Le Centre de Conservation et de Ressources
+URL:https://mucem.org/evenement/atelier-decriture/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:RENCONTRE : Adrienne RICH : la maternité obligatoire
 DTSTART;TZID=Europe/Paris:20270115T180000
 DTEND;TZID=Europe/Paris:20270115T203000
@@ -1128,6 +1097,16 @@ DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/addictions-a-qui-p
  rofite-la-defonce/
 LOCATION:Mucem - J4 / Auditorium
 URL:https://mucem.org/evenement/addictions-a-qui-profite-la-defonce/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Atelier d'écriture
+DTSTART;TZID=Europe/Paris:20270119T100000
+DTEND;TZID=Europe/Paris:20270119T120000
+UID:1b5bcd862819@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/atelier-decriture/
+LOCATION:Mucem - Le Centre de Conservation et de Ressources
+URL:https://mucem.org/evenement/atelier-decriture/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gorfou-Tornade
@@ -1462,6 +1441,16 @@ URL:https://theatre-lacriee.com/programmation/evenements/gorfou-tornade-as
  tronef
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Atelier d'écriture
+DTSTART;TZID=Europe/Paris:20270129T100000
+DTEND;TZID=Europe/Paris:20270129T120000
+UID:ff73f4ce4db1@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/atelier-decriture/
+LOCATION:Mucem - Le Centre de Conservation et de Ressources
+URL:https://mucem.org/evenement/atelier-decriture/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Move On Up Présente : COLD SWEAT! Hip-Hop Jam & Party 2027
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270201
@@ -1642,6 +1631,16 @@ URL:https://theatre-lacriee.com/programmation/evenements/la-peau-des-autre
  s
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Atelier d'écriture
+DTSTART;TZID=Europe/Paris:20270205T100000
+DTEND;TZID=Europe/Paris:20270205T120000
+UID:6f40f8b5247b@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/atelier-decriture/
+LOCATION:Mucem - Le Centre de Conservation et de Ressources
+URL:https://mucem.org/evenement/atelier-decriture/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sur les traces de la littérature grecque contemporaine
 DTSTART;TZID=Europe/Paris:20270205T173000
 DTEND;TZID=Europe/Paris:20270205T190000
@@ -1818,6 +1817,17 @@ URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/50991587
  _lieux-pas-communs-raconter-en-sons
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Manger les images : nouveaux horizons
+DTSTART;TZID=Europe/Paris:20270210T100000
+DTEND;TZID=Europe/Paris:20270210T180000
+UID:cd0d5dd17418@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/manger-les-images-
+ nouveaux-horizons/
+LOCATION:Mucem - Fort Saint-Jean / MucemLab
+URL:https://mucem.org/evenement/manger-les-images-nouveaux-horizons/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Atelier d'écriture et de découverte de l'alphabet Grec
 DTSTART;TZID=Europe/Paris:20270210T140000
 DTEND;TZID=Europe/Paris:20270210T170000
@@ -1872,6 +1882,27 @@ LOCATION:Alcazar - Bibliothèque de l'Alcazar
 URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/48847660
  _conference-la-grece-antique-par-les-monnaies-plongee-dans-les-collections
  -du-cabinet-des-monnaies-et-medailles-de-marseille
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Manger les images : nouveaux horizons
+DTSTART;TZID=Europe/Paris:20270211T090000
+DTEND;TZID=Europe/Paris:20270211T130000
+UID:d2da67f98211@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/manger-les-images-
+ nouveaux-horizons/
+LOCATION:Mucem - Fort Saint-Jean / MucemLab
+URL:https://mucem.org/evenement/manger-les-images-nouveaux-horizons/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Atelier d'écriture
+DTSTART;TZID=Europe/Paris:20270211T100000
+DTEND;TZID=Europe/Paris:20270211T120000
+UID:f591f81a4f3e@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/atelier-decriture/
+LOCATION:Mucem - Le Centre de Conservation et de Ressources
+URL:https://mucem.org/evenement/atelier-decriture/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Traversée
@@ -2026,6 +2057,16 @@ DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/comment-nourrir-sa
  ns-mourir/
 LOCATION:Mucem - J4 / Auditorium
 URL:https://mucem.org/evenement/comment-nourrir-sans-mourir/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Atelier d'écriture
+DTSTART;TZID=Europe/Paris:20270216T100000
+DTEND;TZID=Europe/Paris:20270216T120000
+UID:14ce5aac54ca@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/atelier-decriture/
+LOCATION:Mucem - Le Centre de Conservation et de Ressources
+URL:https://mucem.org/evenement/atelier-decriture/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Aide aux devoirs
@@ -3430,8 +3471,8 @@ URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Entrez libres
-DTSTART;TZID=Europe/Paris:20270818T153000
-DTEND;TZID=Europe/Paris:20270818T173000
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270821
 UID:74994058c556@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab

@@ -33,11 +33,9 @@ DTSTART;VALUE=DATE:20260516
 DTEND;VALUE=DATE:20270111
 UID:e0d08c10845b@marseille-agenda
 CATEGORIES:culture
-DESCRIPTION:https://musees.marseille.fr/adrien-vescovi?museum=centre-de-la
- -vieille-charite
+DESCRIPTION:https://musees.marseille.fr/adrien-vescovi
 LOCATION:[mac] Musée d'art contemporain
-URL:https://musees.marseille.fr/adrien-vescovi?museum=centre-de-la-vieille
- -charite
+URL:https://musees.marseille.fr/adrien-vescovi
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CHANTS Afro cubanos
@@ -137,56 +135,6 @@ DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/projection-ccn-bal
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/projection-ccn-ballet-national-de-marseill
  e-direction-lahorde/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Atelier d'écriture
-DTSTART;TZID=Europe/Paris:20261215T100000
-DTEND;TZID=Europe/Paris:20261215T120000
-UID:00c92a8eeb39@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/atelier-decriture/
-LOCATION:Mucem - Le Centre de Conservation et de Ressources
-URL:https://mucem.org/evenement/atelier-decriture/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:La dicterie de Noël*
-DTSTART;TZID=Europe/Paris:20261215T113000
-DTEND;TZID=Europe/Paris:20261215T140000
-UID:8f9bc9281915@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
- a.com/bibliotheque-lalcazar-marseille/events/56971464_la-dicterie-de-noel
-LOCATION:Alcazar - Bibliothèque de l'Alcazar
-URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/56971464
- _la-dicterie-de-noel
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Café-Diplo à Marseille
-DTSTART;TZID=Europe/Paris:20261215T183000
-DTEND;TZID=Europe/Paris:20261215T203000
-UID:4cbcedee8af3@marseille-agenda
-CATEGORIES:milite
-DESCRIPTION:Le mardi 15 décembre à 18 h 30\, au Grand Bar du Chapitre\, 
- 4\, rue Consolat\, Marseille 1er\, café-Diplo autour du dossier « Une r
- évolte lycéenne\, et bien plus »\, paru dans le Monde diplomatique de n
- ovembre. La jeunesse de France se rebelle\,...\nhttps://www.amis.monde-dip
- lomatique.fr/Cafe-Diplo-a-Marseille-9916.html
-LOCATION:Amis du Monde diplomatique - Marseille
-URL:https://www.amis.monde-diplomatique.fr/Cafe-Diplo-a-Marseille-9916.htm
- l
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tomber sans bruit
-DTSTART;TZID=Europe/Paris:20261215T190000
-DTEND;TZID=Europe/Paris:20261215T200000
-UID:22308b39e7aa@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Réalisé à partir d’archives sonores et visuelles\, Tomber
-  Sans Bruit s’inspire librement du drame industriel et social d’un gra
- nd groupe français\, leader de l’habillement : Vivarte. Une proposition
-  de GMEM\nhttps://www.lafriche.org/evenements/tomber-sans-bruit/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/tomber-sans-bruit/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les Petits Mercredis
@@ -319,6 +267,20 @@ DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/rencontre-national
  e-des-ethnopoles-2026/
 LOCATION:Mucem - Fort Saint-Jean / MucemLab
 URL:https://mucem.org/evenement/rencontre-nationale-des-ethnopoles-2026/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Audition d'une classe de violon du Conservatoire Pierre Barbizet M
+ arseille
+DTSTART;TZID=Europe/Paris:20261217T170000
+DTEND;TZID=Europe/Paris:20261217T200000
+UID:750fae7b1a10@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/39809120_audition-dune-classe
+ -de-violon-du-conservatoire-pierre-barbizet-marseille
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/39809120
+ _audition-dune-classe-de-violon-du-conservatoire-pierre-barbizet-marseille
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ce soir je mange avec… Les grandes Tables !
@@ -962,6 +924,29 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/visite-flash-16/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Séance de courts métrages
+DTSTART;TZID=Europe/Paris:20270114T140000
+DTEND;TZID=Europe/Paris:20270114T160000
+UID:62cf80001bd4@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/seance-de-courts-m
+ etrages-5/
+LOCATION:Mucem - J4
+URL:https://mucem.org/evenement/seance-de-courts-metrages-5/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jusqu’ou porte le regard | Ate onde a vista alcança
+DTSTART;TZID=Europe/Paris:20270114T193000
+DTEND;TZID=Europe/Paris:20270114T213000
+UID:ace8d39500bd@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/jusquou-porte-le-r
+ egard-ate-onde-a-vista-alcanca/
+LOCATION:Mucem - J4
+URL:https://mucem.org/evenement/jusquou-porte-le-regard-ate-onde-a-vista-a
+ lcanca/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Atelier d'écriture
 DTSTART;TZID=Europe/Paris:20270115T100000
 DTEND;TZID=Europe/Paris:20270115T120000
@@ -970,6 +955,27 @@ CATEGORIES:culture
 DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/atelier-decriture/
 LOCATION:Mucem - Le Centre de Conservation et de Ressources
 URL:https://mucem.org/evenement/atelier-decriture/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:I\, Poppy | Hun\, Amal
+DTSTART;TZID=Europe/Paris:20270115T140000
+DTEND;TZID=Europe/Paris:20270115T160000
+UID:0e96f05405b4@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/i-poppy-hun-amal/
+LOCATION:Mucem - J4
+URL:https://mucem.org/evenement/i-poppy-hun-amal/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Les Héritiers | The Inheritors
+DTSTART;TZID=Europe/Paris:20270115T163000
+DTEND;TZID=Europe/Paris:20270115T183000
+UID:3d06a36c0c19@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/les-heritiers-the-
+ inheritors/
+LOCATION:Mucem - J4
+URL:https://mucem.org/evenement/les-heritiers-the-inheritors/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RENCONTRE : Adrienne RICH : la maternité obligatoire
@@ -983,6 +989,17 @@ DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
 LOCATION:Alcazar - Bibliothèque de l'Alcazar
 URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/65659791
  _rencontre-adrien-rich-la-maternite-obligatoire
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Elephants & Squirrels
+DTSTART;TZID=Europe/Paris:20270115T193000
+DTEND;TZID=Europe/Paris:20270115T220000
+UID:0cd89628a643@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/elephants-squirrel
+ s/
+LOCATION:Mucem - J4
+URL:https://mucem.org/evenement/elephants-squirrels/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Commission d’enquête
@@ -1227,6 +1244,19 @@ DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
 LOCATION:Alcazar - Bibliothèque de l'Alcazar
 URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/2878890_
  boum-litteraire-prix-vendredi
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nuits de la lecture
+DTSTART;TZID=Europe/Paris:20270122T180000
+DTEND;TZID=Europe/Paris:20270122T200000
+UID:5b18ddb62213@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/28566536_nuits-de-la-lecture-
+ 5939249
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/28566536
+ _nuits-de-la-lecture-5939249
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:55ASKY + 1ère partie
@@ -3472,7 +3502,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Entrez libres
 DTSTART;VALUE=DATE:20270818
-DTEND;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
 UID:74994058c556@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab

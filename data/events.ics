@@ -137,20 +137,6 @@ URL:https://mucem.org/evenement/projection-ccn-ballet-national-de-marseill
  e-direction-lahorde/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Les Petits Mercredis
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-UID:9bb1513beb8a@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Impression\, tissage\, pliage... avec l'artiste Manon Garcia d
- el Barrio\, les enfants explorent chez les dinosaures\, plongent dans les 
- fonds marins\, voyagent dans l'espace\, le futur et même l'imaginaire ! U
- ne proposition de la Friche\nhttps://www.lafriche.org/evenements/les-petit
- s-mercredis-13/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/les-petits-mercredis-13/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Le Château des Carpathes
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261220
@@ -161,53 +147,6 @@ DESCRIPTION:https://theatre-lacriee.com/programmation/evenements/le-chatea
 LOCATION:Théâtre La Criée
 URL:https://theatre-lacriee.com/programmation/evenements/le-chateau-des-ca
  rpathes
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Faire autrement l’ethnologie
-DTSTART;TZID=Europe/Paris:20261216T090000
-DTEND;TZID=Europe/Paris:20261216T173000
-UID:0f6565a13877@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/rencontre-national
- e-des-ethnopoles-2026/
-LOCATION:Mucem - Fort Saint-Jean / MucemLab
-URL:https://mucem.org/evenement/rencontre-nationale-des-ethnopoles-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Éveil musical
-DTSTART;TZID=Europe/Paris:20261216T100000
-DTEND;TZID=Europe/Paris:20261216T110000
-UID:693633ecffc7@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
- a.com/bibliotheque-lalcazar-marseille/events/45582784_eveil-musical-375425
- 1
-LOCATION:Alcazar - Bibliothèque de l'Alcazar
-URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/45582784
- _eveil-musical-3754251
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Aide aux devoirs
-DTSTART;TZID=Europe/Paris:20261216T143000
-DTEND;TZID=Europe/Paris:20261216T173000
-UID:cbf1b513d9ea@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
- a.com/bibliotheque-lalcazar-marseille/events/62076185_aide-aux-devoirs-268
- 2869
-LOCATION:Alcazar - Bibliothèque de l'Alcazar
-URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/62076185
- _aide-aux-devoirs-2682869
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le bal des gourmands
-DTSTART;TZID=Europe/Paris:20261216T150000
-DTEND;TZID=Europe/Paris:20261216T163000
-UID:f653f68c3bbb@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://mucem.org/evenement/le-bal-des-gourmands/
-LOCATION:Mucem - J4
-URL:https://mucem.org/evenement/le-bal-des-gourmands/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Entrez libres
@@ -222,40 +161,6 @@ DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab
  afriche.org/evenements/entrez-libres-7/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visite flash
-DTSTART;TZID=Europe/Paris:20261216T160000
-DTEND;TZID=Europe/Paris:20261216T170000
-UID:b76e557178b6@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Des visites commentées des expositions de 30 minutes.\nPrix :
-  Gratuit !\nhttps://www.lafriche.org/evenements/visite-flash-16/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/visite-flash-16/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:On n'attend pas - des soirées photographiques avec Arina Essipowi
- tsch et Juliette Liautaud
-DTSTART;TZID=Europe/Paris:20261216T190000
-DTEND;TZID=Europe/Paris:20261216T210000
-UID:f634b99328ac@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
- a.com/bibliotheque-lalcazar-marseille/events/61522880_on-nattend-pas
-LOCATION:Alcazar - Bibliothèque de l'Alcazar
-URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/61522880
- _on-nattend-pas
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:LOS FASTIDIOS
-DTSTART;TZID=Europe/Paris:20261216T200000
-DTEND;TZID=Europe/Paris:20261216T220000
-UID:d00f61896c14@marseille-agenda
-CATEGORIES:bars
-DESCRIPTION:Prix : 15€\nhttps://lemolotov.com/events/los-fastidios-3/
-LOCATION:Le Molotov - @ Le Molotov
-URL:https://lemolotov.com/events/los-fastidios-3/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Faire autrement l’ethnologie
@@ -529,17 +434,6 @@ URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Visite flash
-DTSTART;TZID=Europe/Paris:20261223T160000
-DTEND;TZID=Europe/Paris:20261223T170000
-UID:6910a09a0e5d@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Des visites commentées des expositions de 30 minutes.\nPrix :
-  Gratuit !\nhttps://www.lafriche.org/evenements/visite-flash-16/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/visite-flash-16/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visite flash
 DTSTART;TZID=Europe/Paris:20261226T150000
 DTEND;TZID=Europe/Paris:20261226T160000
 UID:936a982806a2@marseille-agenda
@@ -624,17 +518,6 @@ DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab
  afriche.org/evenements/entrez-libres-7/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visite flash
-DTSTART;TZID=Europe/Paris:20261230T160000
-DTEND;TZID=Europe/Paris:20261230T170000
-UID:923578184f64@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Des visites commentées des expositions de 30 minutes.\nPrix :
-  Gratuit !\nhttps://www.lafriche.org/evenements/visite-flash-16/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/visite-flash-16/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le banquet des images
@@ -758,17 +641,6 @@ DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab
  afriche.org/evenements/entrez-libres-7/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visite flash
-DTSTART;TZID=Europe/Paris:20270106T160000
-DTEND;TZID=Europe/Paris:20270106T170000
-UID:3c7272f3fea6@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Des visites commentées des expositions de 30 minutes.\nPrix :
-  Gratuit !\nhttps://www.lafriche.org/evenements/visite-flash-16/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/visite-flash-16/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FamilyTech
@@ -913,17 +785,6 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Visite flash
-DTSTART;TZID=Europe/Paris:20270113T160000
-DTEND;TZID=Europe/Paris:20270113T170000
-UID:77d0787cbadc@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Des visites commentées des expositions de 30 minutes.\nPrix :
-  Gratuit !\nhttps://www.lafriche.org/evenements/visite-flash-16/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/visite-flash-16/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Séance de courts métrages
 DTSTART;TZID=Europe/Paris:20270114T140000
 DTEND;TZID=Europe/Paris:20270114T160000
@@ -933,6 +794,19 @@ DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/seance-de-courts-m
  etrages-5/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/seance-de-courts-metrages-5/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Et les poissons volent au-dessus de nos têtes | Wal asmak tatir f
+ awka rou’ousina
+DTSTART;TZID=Europe/Paris:20270114T163000
+DTEND;TZID=Europe/Paris:20270114T183000
+UID:f40f78471d5f@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/et-les-poissons-vo
+ lent-au-dessus-de-nos-tetes-wal-asmak-tatir-fawka-rouousina/
+LOCATION:Mucem - J4
+URL:https://mucem.org/evenement/et-les-poissons-volent-au-dessus-de-nos-te
+ tes-wal-asmak-tatir-fawka-rouousina/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Jusqu’ou porte le regard | Ate onde a vista alcança
@@ -1321,6 +1195,17 @@ URL:https://mucem.org/evenement/visites-guidees-en-lsf-de-manger-les-image
  s/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Moon
+DTSTART;TZID=Europe/Paris:20270123T113000
+DTEND;TZID=Europe/Paris:20270123T160000
+UID:f51fd99bd216@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/moon-cabinet-de-cu
+ riosites-lunaires/
+LOCATION:Mucem - J4 / Hall
+URL:https://mucem.org/evenement/moon-cabinet-de-curiosites-lunaires/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La Commission d’enquête
 DTSTART;TZID=Europe/Paris:20270123T140000
 DTEND;TZID=Europe/Paris:20270123T180000
@@ -1330,6 +1215,16 @@ DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/la-commission-denq
  uete/
 LOCATION:Mucem - Fort Saint-Jean / MucemLab
 URL:https://mucem.org/evenement/la-commission-denquete/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RoZéo
+DTSTART;TZID=Europe/Paris:20270123T140000
+DTEND;TZID=Europe/Paris:20270123T142000
+UID:4bf0414c9460@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/rozeo/
+LOCATION:Mucem - Fort Saint-Jean / Place d'Armes
+URL:https://mucem.org/evenement/rozeo/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Atelier Tarentelles
@@ -1344,7 +1239,7 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Bleue Volute
 DTSTART;TZID=Europe/Paris:20270123T150000
-DTEND;TZID=Europe/Paris:20270123T160000
+DTEND;TZID=Europe/Paris:20270123T154000
 UID:2814d2ee8312@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/bleue-volute/
@@ -1359,6 +1254,37 @@ UID:feec8f483b73@marseille-agenda
 CATEGORIES:milite
 DESCRIPTION:
 LOCATION:CIRA Marseille
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Moon
+DTSTART;TZID=Europe/Paris:20270124T113000
+DTEND;TZID=Europe/Paris:20270124T160000
+UID:fc8a6e265fa3@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/moon-cabinet-de-cu
+ riosites-lunaires/
+LOCATION:Mucem - J4 / Hall
+URL:https://mucem.org/evenement/moon-cabinet-de-curiosites-lunaires/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RoZéo
+DTSTART;TZID=Europe/Paris:20270124T140000
+DTEND;TZID=Europe/Paris:20270124T142000
+UID:3c9dbeeef784@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/rozeo/
+LOCATION:Mucem - Fort Saint-Jean / Place d'Armes
+URL:https://mucem.org/evenement/rozeo/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bleue Volute
+DTSTART;TZID=Europe/Paris:20270124T150000
+DTEND;TZID=Europe/Paris:20270124T154000
+UID:08edd2fe7af0@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/bleue-volute/
+LOCATION:Mucem - J4 / Esplanade
+URL:https://mucem.org/evenement/bleue-volute/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Cycle 3 - Watteau\, un peintre à la mode
@@ -1647,6 +1573,18 @@ DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab
  afriche.org/evenements/entrez-libres-7/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Le banquet LXIX Agalmophages de Fabien Vallos
+DTSTART;TZID=Europe/Paris:20270204T183000
+DTEND;TZID=Europe/Paris:20270204T213000
+UID:0d2715bd284b@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:https://mucem.org/evenement/le-banquet-lxix-agalmophages-de-fa
+ bien-vallos/
+LOCATION:Mucem - J4
+URL:https://mucem.org/evenement/le-banquet-lxix-agalmophages-de-fabien-val
+ los/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Peau des autres

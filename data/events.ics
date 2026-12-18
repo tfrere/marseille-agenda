@@ -11,10 +11,10 @@ DTEND;VALUE=DATE:20270426
 UID:a09713f21970@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:https://musees.marseille.fr/par-une-langue-echappee-nouveau-pa
- rcours-des-collections-modernes-et-contemporaines
+ rcours-des-collections-modernes-et-contemporaines?museum=musee-cantini
 LOCATION:[mac] Musée d'art contemporain
 URL:https://musees.marseille.fr/par-une-langue-echappee-nouveau-parcours-d
- es-collections-modernes-et-contemporaines
+ es-collections-modernes-et-contemporaines?museum=musee-cantini
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AFRICA - Louisa Babari
@@ -161,57 +161,6 @@ DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab
  afriche.org/evenements/entrez-libres-7/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Faire autrement l’ethnologie
-DTSTART;TZID=Europe/Paris:20261217T090000
-DTEND;TZID=Europe/Paris:20261217T170000
-UID:14778232f593@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/rencontre-national
- e-des-ethnopoles-2026/
-LOCATION:Mucem - Fort Saint-Jean / MucemLab
-URL:https://mucem.org/evenement/rencontre-nationale-des-ethnopoles-2026/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Audition d'une classe de violon du Conservatoire Pierre Barbizet M
- arseille
-DTSTART;TZID=Europe/Paris:20261217T170000
-DTEND;TZID=Europe/Paris:20261217T200000
-UID:750fae7b1a10@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
- a.com/bibliotheque-lalcazar-marseille/events/39809120_audition-dune-classe
- -de-violon-du-conservatoire-pierre-barbizet-marseille
-LOCATION:Alcazar - Bibliothèque de l'Alcazar
-URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/39809120
- _audition-dune-classe-de-violon-du-conservatoire-pierre-barbizet-marseille
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ce soir je mange avec… Les grandes Tables !
-DTSTART;TZID=Europe/Paris:20261217T193000
-DTEND;TZID=Europe/Paris:20261217T213000
-UID:5b90be15e20e@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Dernier épisode de cette série culinaire\, qui pendant tout 
- l'automne est parti à la rencontre des cuisiniers et cuisinières dont le
- s recettes font vivre un héritage chargé d'histoires\, de gestes et de s
- ouvenirs ! Une proposition de Les G...\nhttps://www.lafriche.org/evenement
- s/ce-soir-je-mange-avec-les-grandes-tables/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/ce-soir-je-mange-avec-les-grandes-
- tables/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:WHEN VENUS WEEPS + Lifeboats + Guests
-DTSTART;TZID=Europe/Paris:20261217T200000
-DTEND;TZID=Europe/Paris:20261217T220000
-UID:5998692a8f0f@marseille-agenda
-CATEGORIES:bars
-DESCRIPTION:Prix : 13€\nhttps://lemolotov.com/events/when-venus-weeps-li
- feboats-guests/
-LOCATION:Le Molotov - @ Le Molotov
-URL:https://lemolotov.com/events/when-venus-weeps-lifeboats-guests/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Un moment suspendu
@@ -616,6 +565,18 @@ LOCATION:Mucem - Le Centre de Conservation et de Ressources
 URL:https://mucem.org/evenement/atelier-decriture/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:C'est ton expo
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270228
+UID:013fab339524@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/1459510_cest-ton-expo-3571471
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/1459510_
+ cest-ton-expo-3571471
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Aide aux devoirs
 DTSTART;TZID=Europe/Paris:20270106T143000
 DTEND;TZID=Europe/Paris:20270106T173000
@@ -641,6 +602,18 @@ DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab
  afriche.org/evenements/entrez-libres-7/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hommage à Jean Zay - projection et conférence
+DTSTART;TZID=Europe/Paris:20270107T170000
+DTEND;TZID=Europe/Paris:20270107T210000
+UID:1c0cb1d111e9@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/4319282_hommage-a-jean-za
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/4319282_
+ hommage-a-jean-za
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FamilyTech
@@ -677,6 +650,20 @@ CATEGORIES:culture
 DESCRIPTION:https://mucem.org/evenement/baby-populaire/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/baby-populaire/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Projection + discussion : l'Objet du délit\, un film d'Agnès Jao
+ ui (2026\, 2h13mn)
+DTSTART;TZID=Europe/Paris:20270109T140000
+DTEND;TZID=Europe/Paris:20270109T180000
+UID:53fa71313f76@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/6568378_cine-et-sciences-soci
+ ales
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/6568378_
+ cine-et-sciences-sociales
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Commission d’enquête
@@ -758,6 +745,32 @@ LOCATION:Mucem - J4 / Auditorium
 URL:https://mucem.org/evenement/queer-attitude-amour-gloire-et-combat/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Masterclass de cinéma sur le thème de l'engagement
+DTSTART;TZID=Europe/Paris:20270112T140000
+DTEND;TZID=Europe/Paris:20270112T170000
+UID:992cf09ff7ec@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/64898895_masterclass-ouverte-
+ a-tous-sur-le-theme-de-lengagement
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/64898895
+ _masterclass-ouverte-a-tous-sur-le-theme-de-lengagement
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Randonnée en bibliothèque avec Raísa Inocêncio
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270127
+UID:279ccb9514b4@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/68567245_randonnee-en-bibliot
+ heque-avec-raisa-inocencio
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/68567245
+ _randonnee-en-bibliotheque-avec-raisa-inocencio
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Aide aux devoirs
 DTSTART;TZID=Europe/Paris:20270113T143000
 DTEND;TZID=Europe/Paris:20270113T173000
@@ -783,6 +796,21 @@ DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab
  afriche.org/evenements/entrez-libres-7/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Projection Escales INA - Les publicitaires de demain\, suivi de Se
+ xe et publicité
+DTSTART;TZID=Europe/Paris:20270113T170000
+DTEND;TZID=Europe/Paris:20270113T180000
+UID:6f95bc83c796@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/17763690_projection-escales-i
+ na-les-publicitaires-de-demain-suivi-de-sexe-et-publicite
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/17763690
+ _projection-escales-ina-les-publicitaires-de-demain-suivi-de-sexe-et-publi
+ cite
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Séance de courts métrages
@@ -931,6 +959,31 @@ LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/un-objet-une-histoire/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Les métaux et la vie
+DTSTART;TZID=Europe/Paris:20270116T170000
+DTEND;TZID=Europe/Paris:20270116T193000
+UID:e6c0fe4ed387@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/80059485_les-metaux-et-la-vie
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/80059485
+ _les-metaux-et-la-vie
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Marseille à 51°C
+DTSTART;TZID=Europe/Paris:20270116T170000
+DTEND;TZID=Europe/Paris:20270116T190000
+UID:d448ab8ad975@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/39339551_marseille-a-51c-7350
+ 471
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/39339551
+ _marseille-a-51c-7350471
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Terre ludique
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
@@ -1038,6 +1091,19 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Les Mercredis de l'Imaginaire - spécial Fantasy
+DTSTART;TZID=Europe/Paris:20270120T170000
+DTEND;TZID=Europe/Paris:20270120T190000
+UID:8138f80a9aa7@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/80179895_les-mercredis-de-lim
+ aginaire-special-fantasy
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/80179895
+ _les-mercredis-de-limaginaire-special-fantasy
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Marathon de la lecture
 DTSTART;TZID=Europe/Paris:20270120T170000
 DTEND;TZID=Europe/Paris:20270120T190000
@@ -1051,11 +1117,11 @@ URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/30320014
  _marathon-de-la-lecture-7306637
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Marseille\, de l'ombre à la lumière: souvenirs d'enfance sous l'
- occupation
+SUMMARY:Nuits de la lecture: Marseille\, de l'ombre à la lumière: souven
+ irs d'enfance sous l'occupation
 DTSTART;TZID=Europe/Paris:20270121T173000
 DTEND;TZID=Europe/Paris:20270121T190000
-UID:373b0a655f54@marseille-agenda
+UID:e58820120e75@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
  a.com/bibliotheque-lalcazar-marseille/events/22460856_marseille-de-lombre-
@@ -1173,6 +1239,19 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/jouer-le-jeu/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Présentation des fonds patrimoniaux de l'Alcazar
+DTSTART;TZID=Europe/Paris:20270123T100000
+DTEND;TZID=Europe/Paris:20270123T120000
+UID:4059a4cbadb0@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/84765364_presentation-des-fon
+ ds-patrimoniaux-de-lalcazar-7428826
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/84765364
+ _presentation-des-fonds-patrimoniaux-de-lalcazar-7428826
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Rêver la Méditerranée
 DTSTART;TZID=Europe/Paris:20270123T100000
 DTEND;TZID=Europe/Paris:20270123T113000
@@ -1206,6 +1285,19 @@ LOCATION:Mucem - J4 / Hall
 URL:https://mucem.org/evenement/moon-cabinet-de-curiosites-lunaires/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:CINE PHILO - Le Dictateur
+DTSTART;TZID=Europe/Paris:20270123T140000
+DTEND;TZID=Europe/Paris:20270123T170000
+UID:084516ec94d5@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/8641721_cine-philo-le-dictate
+ ur
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/8641721_
+ cine-philo-le-dictateur
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La Commission d’enquête
 DTSTART;TZID=Europe/Paris:20270123T140000
 DTEND;TZID=Europe/Paris:20270123T180000
@@ -1217,7 +1309,7 @@ LOCATION:Mucem - Fort Saint-Jean / MucemLab
 URL:https://mucem.org/evenement/la-commission-denquete/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:RoZéo
+SUMMARY:RoZéO
 DTSTART;TZID=Europe/Paris:20270123T140000
 DTEND;TZID=Europe/Paris:20270123T142000
 UID:4bf0414c9460@marseille-agenda
@@ -1267,7 +1359,7 @@ LOCATION:Mucem - J4 / Hall
 URL:https://mucem.org/evenement/moon-cabinet-de-curiosites-lunaires/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:RoZéo
+SUMMARY:RoZéO
 DTSTART;TZID=Europe/Paris:20270124T140000
 DTEND;TZID=Europe/Paris:20270124T142000
 UID:3c9dbeeef784@marseille-agenda
@@ -1501,6 +1593,19 @@ LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/un-objet-une-histoire/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Les Chemins du visible - Le Maroc inventé par la photographie
+DTSTART;TZID=Europe/Paris:20270130T180000
+DTEND;TZID=Europe/Paris:20270130T190000
+UID:5efeb8f23d49@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/22004698_les-chemins-du-visib
+ le-le-maroc-invente-par-la-photographie
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/22004698
+ _les-chemins-du-visible-le-maroc-invente-par-la-photographie
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Cycle 3 - Watteau\, un peintre à la mode
 DTSTART;TZID=Europe/Paris:20270201T110000
 DTEND;TZID=Europe/Paris:20270201T123000
@@ -1538,6 +1643,19 @@ URL:https://mucem.org/evenement/le-masculinisme-une-menace-a-prendre-au-se
  rieux/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Marcher vers soi - Géographie intime et braconnage féministe
+DTSTART;TZID=Europe/Paris:20270202T173000
+DTEND;TZID=Europe/Paris:20270202T193000
+UID:2a2da224e164@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/67500023_marcher-vers-soi-geo
+ graphie-intime-et-braconnage-feministe
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/67500023
+ _marcher-vers-soi-geographie-intime-et-braconnage-feministe
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Fusées
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270207
@@ -1561,6 +1679,19 @@ URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/69379895
  _lieux-pas-communs-faire-surgir-collages-photo
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Aide aux devoirs
+DTSTART;TZID=Europe/Paris:20270203T143000
+DTEND;TZID=Europe/Paris:20270203T173000
+UID:5d8dedce427e@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/29329858_aide-aux-devoirs-932
+ 5542
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/29329858
+ _aide-aux-devoirs-9325542
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Entrez libres
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270207
@@ -1573,6 +1704,22 @@ DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab
  afriche.org/evenements/entrez-libres-7/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Présentation de panneaux et de vitrines d'ouvrages des fonds patr
+ imoniaux dans le cadre de la semaine de la Grèce à l'Alcazar.
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270214
+UID:2eb2b80b9b77@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/14374317_presentation-de-pann
+ eaux-et-de-vitrines-douvrages-des-fonds-patrimoniaux-dans-le-cadre-de-la-s
+ emaine-de-la-grece-a-lalcazar
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/14374317
+ _presentation-de-panneaux-et-de-vitrines-douvrages-des-fonds-patrimoniaux-
+ dans-le-cadre-de-la-semaine-de-la-grece-a-lalcazar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le banquet LXIX Agalmophages de Fabien Vallos
@@ -1620,6 +1767,19 @@ DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
 LOCATION:Alcazar - Bibliothèque de l'Alcazar
 URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/33162729
  _sur-les-traces-de-la-litterature-grecque-contemporaine
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Nouvel an lunaire asiatique
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270221
+UID:6a173766f267@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/16652073_nouvel-an-lunaire-as
+ iatique-4618377
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/16652073
+ _nouvel-an-lunaire-asiatique-4618377
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Café lecture - Grèce antique
@@ -1677,6 +1837,18 @@ CATEGORIES:culture
 DESCRIPTION:https://mucem.org/evenement/rever-la-mediterranee/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/rever-la-mediterranee/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Don't Rush
+DTSTART;TZID=Europe/Paris:20270206T180000
+DTEND;TZID=Europe/Paris:20270206T190000
+UID:abaf87a4ef01@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/47654518_dont-rush
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/47654518
+ _dont-rush
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:JOZEF VAN WISSEM
@@ -1772,6 +1944,22 @@ LOCATION:Théâtre La Criée
 URL:https://theatre-lacriee.com/programmation/evenements/comme-un-vertige
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:BIAC - Comment accompagner les nouvelles générations d’artiste
+ s et d’auteur.ices de cirque contemporain aujourd’hui ?
+DTSTART;TZID=Europe/Paris:20270210T100000
+DTEND;TZID=Europe/Paris:20270210T120000
+UID:e603df1ae93f@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/2432589_biac-comment-accompag
+ ner-les-nouvelles-generations-dartistes-et-dauteurices-de-cirque-contempor
+ ain-aujourdhui
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/2432589_
+ biac-comment-accompagner-les-nouvelles-generations-dartistes-et-dauteurice
+ s-de-cirque-contemporain-aujourdhui
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Bruits des lieux
 DTSTART;TZID=Europe/Paris:20270210T100000
 DTEND;TZID=Europe/Paris:20270210T123000
@@ -1820,6 +2008,19 @@ DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
 LOCATION:Alcazar - Bibliothèque de l'Alcazar
 URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/39997649
  _aide-aux-devoirs-6196136
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:BIAC - « Vers un éphémère durable »
+DTSTART;TZID=Europe/Paris:20270210T153000
+DTEND;TZID=Europe/Paris:20270210T170000
+UID:bf3c83e7fd44@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/7357130_biac-vers-un-ephemere
+ -durable
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/7357130_
+ biac-vers-un-ephemere-durable
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Entrez libres
@@ -1873,6 +2074,19 @@ LOCATION:Mucem - Le Centre de Conservation et de Ressources
 URL:https://mucem.org/evenement/atelier-decriture/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Journée mondiale de la langue grecque
+DTSTART;TZID=Europe/Paris:20270211T140000
+DTEND;TZID=Europe/Paris:20270211T190000
+UID:8c08fa56cc8f@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/44488195_journee-mondiale-de-
+ la-langue-grecque
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/44488195
+ _journee-mondiale-de-la-langue-grecque
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Traversée
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
@@ -1895,6 +2109,19 @@ LOCATION:Théâtre La Criée
 URL:https://theatre-lacriee.com/programmation/evenements/hyperboles
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Présentations de projets de création cirque à 360°
+DTSTART;TZID=Europe/Paris:20270212T100000
+DTEND;TZID=Europe/Paris:20270212T130000
+UID:e8fd48f8991f@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/65422349_presentations-de-pro
+ jets-de-creation-cirque-a-360
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/65422349
+ _presentations-de-projets-de-creation-cirque-a-360
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:La Grèce des dieux\, temples\, architectures et sculptures grecqu
  es
 DTSTART;TZID=Europe/Paris:20270212T160000
@@ -1907,6 +2134,22 @@ DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
 LOCATION:Alcazar - Bibliothèque de l'Alcazar
 URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/92315033
  _dieux-temples-architectures-et-sculptures-grecques
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:RENCONTRE avec Catherine Mory autour de son livre "L'incroyable hi
+ stoire de la mythologie grecque" (éditions Les Arènes\, 2026)
+DTSTART;TZID=Europe/Paris:20270212T170000
+DTEND;TZID=Europe/Paris:20270212T193000
+UID:8c0846c1ad23@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/65610806_rencontre-avec-cathe
+ rine-mory-autour-de-son-livre-lincroyable-histoire-de-la-mythologie-grecqu
+ e-editions-les-arenes-2026
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/65610806
+ _rencontre-avec-catherine-mory-autour-de-son-livre-lincroyable-histoire-de
+ -la-mythologie-grecque-editions-les-arenes-2026
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Traversée
@@ -1956,6 +2199,19 @@ LOCATION:Mucem - Fort Saint-Jean / MucemLab
 URL:https://mucem.org/evenement/la-commission-denquete/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Chorale de l'union Hellénique
+DTSTART;TZID=Europe/Paris:20270213T143000
+DTEND;TZID=Europe/Paris:20270213T163000
+UID:673ba1886ace@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/38296789_chorale-de-lunion-he
+ llenique
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/38296789
+ _chorale-de-lunion-hellenique
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Atelier turbo bal trad
 DTSTART;TZID=Europe/Paris:20270213T143000
 DTEND;TZID=Europe/Paris:20270213T170000
@@ -1964,6 +2220,19 @@ CATEGORIES:culture
 DESCRIPTION:https://mucem.org/evenement/atelier-turbo-bal-trad/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/atelier-turbo-bal-trad/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Atelier du parler marseillais Spécial St Valentin
+DTSTART;TZID=Europe/Paris:20270213T170000
+DTEND;TZID=Europe/Paris:20270213T190000
+UID:9998a46367e3@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/81361397_atelier-du-parler-ma
+ rseillais-6976309
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/81361397
+ _atelier-du-parler-marseillais-6976309
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:On ne laisse pas Bébé dans un coin : Dirty Dancing\, un film fé
@@ -2037,6 +2306,33 @@ LOCATION:Mucem - Le Centre de Conservation et de Ressources
 URL:https://mucem.org/evenement/atelier-decriture/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Randonnée en bibliothèque avec Corentin Garrido
+DTSTART;TZID=Europe/Paris:20270216T173000
+DTEND;TZID=Europe/Paris:20270216T190000
+UID:220a2f82acef@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/88587258_randonnee-en-bibliot
+ heque-avec-corentin-garrido
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/88587258
+ _randonnee-en-bibliotheque-avec-corentin-garrido
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Les frontières africaines au Sahara et au-delà - Créativité po
+ litique\, mobilités et concepts voyageurs -
+DTSTART;TZID=Europe/Paris:20270216T180000
+DTEND;TZID=Europe/Paris:20270216T200000
+UID:deb77646373d@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/20734547_les-sciences-sociale
+ s-vue-dafrique
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/20734547
+ _les-sciences-sociales-vue-dafrique
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Aide aux devoirs
 DTSTART;TZID=Europe/Paris:20270217T143000
 DTEND;TZID=Europe/Paris:20270217T173000
@@ -2062,6 +2358,18 @@ DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab
  afriche.org/evenements/entrez-libres-7/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Projection Escales INA - Au pays des publicitaires
+DTSTART;TZID=Europe/Paris:20270217T170000
+DTEND;TZID=Europe/Paris:20270217T180000
+UID:938715888a3d@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/44472933_escales-ina-163795
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/44472933
+ _escales-ina-163795
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Les temps incertains
@@ -2112,6 +2420,19 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/3-pm-3-petits-moments/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Proxémie
+DTSTART;TZID=Europe/Paris:20270220T100000
+DTEND;TZID=Europe/Paris:20270220T190000
+UID:ccacf3866f21@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/3690500_proxemie-rencontre-in
+ formelle-autour-du-barnum-hall-dentree
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/3690500_
+ proxemie-rencontre-informelle-autour-du-barnum-hall-dentree
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Ma mini-ferme
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270308
@@ -2120,6 +2441,48 @@ CATEGORIES:culture
 DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/ma-mini-ferme/
 LOCATION:Mucem - J4 / Forum
 URL:https://mucem.org/evenement/ma-mini-ferme/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FLIP/FLAP Battle d'audiodescription de photos
+DTSTART;TZID=Europe/Paris:20270220T103000
+DTEND;TZID=Europe/Paris:20270220T120000
+UID:9d77f8315b4a@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/83340469_flipflap-battle-daud
+ iodescription-de-photos
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/83340469
+ _flipflap-battle-daudiodescription-de-photos
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Traversée photo littéraire
+DTSTART;TZID=Europe/Paris:20270220T103000
+DTEND;TZID=Europe/Paris:20270220T154500
+UID:257d6506dd28@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/28663394_traversee-photo-litt
+ eraire
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/28663394
+ _traversee-photo-litteraire
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:En regard - Déambulation. - Laissez-vous surprendre ! Suivez une 
+ photographe et un auteur dans une déambulation à travers l’Alcazar.
+DTSTART;TZID=Europe/Paris:20270220T120000
+DTEND;TZID=Europe/Paris:20270220T160000
+UID:de0bedaaab93@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/60056412_en-regard-deambulati
+ on-laissez-vous-surprendre-suivez-une-photographe-et-un-auteur-dans-une-de
+ ambulation-a-travers-lalcazar
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/60056412
+ _en-regard-deambulation-laissez-vous-surprendre-suivez-une-photographe-et-
+ un-auteur-dans-une-deambulation-a-travers-lalcazar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lieux pas communs
@@ -2132,6 +2495,31 @@ DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
 LOCATION:Alcazar - Bibliothèque de l'Alcazar
 URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/14435291
  _lieux-pas-communs
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Photomot
+DTSTART;TZID=Europe/Paris:20270220T163000
+DTEND;TZID=Europe/Paris:20270220T173000
+UID:7f3f86682eb1@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/81919721_photomot
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/81919721
+ _photomot
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Concert de clôture de Lecture Par Nature 2027
+DTSTART;TZID=Europe/Paris:20270220T180000
+DTEND;TZID=Europe/Paris:20270220T190000
+UID:2c42bfadcf10@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/17734407_concert-de-cloture-d
+ e-lecture-par-nature-2027
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/17734407
+ _concert-de-cloture-de-lecture-par-nature-2027
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Baby PaySans
@@ -2229,6 +2617,19 @@ LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/graines-dhistoires/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Présentation des fonds patrimoniaux de l'Alcazar
+DTSTART;TZID=Europe/Paris:20270227T100000
+DTEND;TZID=Europe/Paris:20270227T120000
+UID:e88a856b87b5@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/42263411_presentation-des-fon
+ ds-patrimoniaux-de-lalcazar-8511637
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/42263411
+ _presentation-des-fonds-patrimoniaux-de-lalcazar-8511637
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Baby PaySans
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270306
@@ -2249,6 +2650,18 @@ DESCRIPTION:https://mucem.org/evenement/visites-guidees-en-lsf-de-manger-l
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/visites-guidees-en-lsf-de-manger-les-image
  s/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cigalon
+DTSTART;TZID=Europe/Paris:20270227T140000
+DTEND;TZID=Europe/Paris:20270227T163000
+UID:33e3828bfed2@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
+ a.com/bibliotheque-lalcazar-marseille/events/71860778_cigalon-7475565
+LOCATION:Alcazar - Bibliothèque de l'Alcazar
+URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/71860778
+ _cigalon-7475565
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La Commission d’enquête

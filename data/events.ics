@@ -11,10 +11,10 @@ DTEND;VALUE=DATE:20270426
 UID:a09713f21970@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:https://musees.marseille.fr/par-une-langue-echappee-nouveau-pa
- rcours-des-collections-modernes-et-contemporaines?museum=musee-cantini
+ rcours-des-collections-modernes-et-contemporaines
 LOCATION:[mac] Musée d'art contemporain
 URL:https://musees.marseille.fr/par-une-langue-echappee-nouveau-parcours-d
- es-collections-modernes-et-contemporaines?museum=musee-cantini
+ es-collections-modernes-et-contemporaines
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AFRICA - Louisa Babari
@@ -173,33 +173,6 @@ DESCRIPTION:https://theatre-lacriee.com/programmation/evenements/un-moment
 LOCATION:Théâtre La Criée
 URL:https://theatre-lacriee.com/programmation/evenements/un-moment-suspend
  u-astronef
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Club de lecture ado
-DTSTART;TZID=Europe/Paris:20261218T170000
-DTEND;TZID=Europe/Paris:20261218T183000
-UID:71c5835afeaf@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
- a.com/bibliotheque-lalcazar-marseille/events/90083088_club-de-lecture-ado-
- 1702690
-LOCATION:Alcazar - Bibliothèque de l'Alcazar
-URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/90083088
- _club-de-lecture-ado-1702690
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Mad Rey B2b Mezigue : All Night Long
-DTSTART;TZID=Europe/Paris:20261218T233000
-DTEND;TZID=Europe/Paris:20261218T043000
-UID:f714778e2fbb@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:EXTRA réunit Mad Rey et Mézigue en b2b pour une nuit entre h
- ouse\, grooves percussifs\, textures électroniques et instincts club au P
- etit Cab. Une proposition de Bi:Pole\nhttps://www.lafriche.org/evenements/
- mad-rey-b2b-mezigue-all-night-long/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/mad-rey-b2b-mezigue-all-night-long
- /
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:FamilyTech
@@ -813,10 +786,10 @@ URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/17763690
  cite
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Séance de courts métrages
+SUMMARY:Séance de courts métrages - Festival Jean Rouch 2027
 DTSTART;TZID=Europe/Paris:20270114T140000
 DTEND;TZID=Europe/Paris:20270114T160000
-UID:62cf80001bd4@marseille-agenda
+UID:3782b96f08f2@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/seance-de-courts-m
  etrages-5/
@@ -1706,11 +1679,11 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Présentation de panneaux et de vitrines d'ouvrages des fonds patr
- imoniaux dans le cadre de la semaine de la Grèce à l'Alcazar.
+SUMMARY:Présentation d'ouvrages des fonds patrimoniaux dans le cadre de l
+ a semaine de la Grèce à l'Alcazar.
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270214
-UID:2eb2b80b9b77@marseille-agenda
+UID:25b993d560af@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
  a.com/bibliotheque-lalcazar-marseille/events/14374317_presentation-de-pann

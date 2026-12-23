@@ -83,9 +83,8 @@ UID:3cc575126532@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Une exposition collective de 16 installations en provenance de
   8 pays de méditerranée qui invitent à reconnaître\, derrière chaque 
- image\, une présence humaine\, politique\, irréductible. Une proposition
-  de Instants Vidéo\nhttps://www.lafriche.org/evenements/ce-que-nous-voyon
- s-nous-regarde/
+ image\, une présence humaine\, politique\, irréductible.\nhttps://www.la
+ friche.org/evenements/ce-que-nous-voyons-nous-regarde/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/ce-que-nous-voyons-nous-regarde/
 END:VEVENT
@@ -115,12 +114,11 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Le Mauvais œil 89 : Daisuke Ichiba
 DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270124
 UID:dc5faad7179b@marseille-agenda
 CATEGORIES:culture
-DESCRIPTION:Exposition de microédition Une proposition de Le Dernier Cri
- \nPrix : Gratuit !\nhttps://www.lafriche.org/evenements/le-mauvais-oeil-89
- -daisuke-ichiba/
+DESCRIPTION:Exposition de microédition\nPrix : Gratuit !\nhttps://www.laf
+ riche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/
 END:VEVENT
@@ -206,8 +204,8 @@ DTEND;TZID=Europe/Paris:20261228T200000
 UID:57be34ea747e@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Le traditionnel marché des producteurs\, tous les lundis\, po
- ur faire ses courses Une proposition de Les Grandes Tables\nPrix : Entrée
-  libre\nhttps://www.lafriche.org/evenements/marche-paysan/
+ ur faire ses courses\nPrix : Entrée libre\nhttps://www.lafriche.org/evene
+ ments/marche-paysan/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/marche-paysan/
 END:VEVENT
@@ -266,19 +264,6 @@ LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/le-gouter-des-images/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Terre ludique
-DTSTART;VALUE=DATE:20270103
-DTEND;VALUE=DATE:20270104
-UID:fadf4b751d24@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Jeux d’adresse\, jeux coopératifs\, jeux de construction\, 
- jouets et jeux traditionnels d’ici et d’ailleurs... Une proposition de
-  l'association Terre Ludique\nPrix : Gratuit !\nhttps://www.lafriche.org/e
- venements/terre-ludique/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/terre-ludique/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Dimanche entrée libre
 DTSTART;TZID=Europe/Paris:20270103T100000
 DTEND;TZID=Europe/Paris:20270103T180000
@@ -288,6 +273,18 @@ DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/dimanche-entree-li
  bre/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/dimanche-entree-libre/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Terre ludique
+DTSTART;TZID=Europe/Paris:20270103T143000
+DTEND;TZID=Europe/Paris:20270103T163000
+UID:fadf4b751d24@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Jeux d’adresse\, jeux coopératifs\, jeux de construction\, 
+ jouets et jeux traditionnels d’ici et d’ailleurs...\nPrix : Gratuit !
+ \nhttps://www.lafriche.org/evenements/terre-ludique/
+LOCATION:Friche la Belle de Mai
+URL:https://www.lafriche.org/evenements/terre-ludique/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Gâteaux d’art
@@ -372,7 +369,7 @@ URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Hommage à Jean Zay - projection et conférence
-DTSTART;TZID=Europe/Paris:20270107T170000
+DTSTART;TZID=Europe/Paris:20270107T173000
 DTEND;TZID=Europe/Paris:20270107T210000
 UID:1c0cb1d111e9@marseille-agenda
 CATEGORIES:culture
@@ -381,32 +378,6 @@ DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
 LOCATION:Alcazar - Bibliothèque de l'Alcazar
 URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/4319282_
  hommage-a-jean-za
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FamilyTech
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-UID:c60109ec7f15@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Création d'hologrammes\, fabrication de vos propres fanzines
- \, mapping video et plein d'autres surprises vous attendent ! Une proposit
- ion de CHRONIQUES\nPrix : Gratuit !\nhttps://www.lafriche.org/evenements/f
- amilytech-10/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/familytech-10/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Le Cryptozoologue
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
-UID:057a402a588a@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Dans ce spectacle déambulatoire\, chacun\, chacune est invit
- é·e à expérimenter et à prendre soin de ces êtres hybrides entre vé
- gétal et numérique. Une proposition de Théâtre Massalia\nhttps://www.l
- afriche.org/evenements/le-cryptozoologue/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/le-cryptozoologue/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Baby populaire
@@ -456,6 +427,19 @@ URL:https://mucem.org/evenement/atelier-danse-contemporaine-oceane-crouzer
  -cie-leila-ka/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Le Cryptozoologue
+DTSTART;TZID=Europe/Paris:20270109T150000
+DTEND;TZID=Europe/Paris:20270109T163000
+UID:057a402a588a@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Dans ce spectacle déambulatoire\, chacun\, chacune est invit
+ é·e à expérimenter et à prendre soin de ces êtres hybrides entre vé
+ gétal et numérique.\nhttps://www.lafriche.org/evenements/le-cryptozoolog
+ ue/
+LOCATION:Friche la Belle de Mai
+URL:https://www.lafriche.org/evenements/le-cryptozoologue/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Visite flash
 DTSTART;TZID=Europe/Paris:20270109T150000
 DTEND;TZID=Europe/Paris:20270109T160000
@@ -465,6 +449,18 @@ DESCRIPTION:Des visites commentées des expositions de 30 minutes.\nPrix :
   Gratuit !\nhttps://www.lafriche.org/evenements/visite-flash-16/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/visite-flash-16/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FamilyTech
+DTSTART;TZID=Europe/Paris:20270109T153000
+DTEND;TZID=Europe/Paris:20270109T173000
+UID:c60109ec7f15@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Création d'hologrammes\, fabrication de vos propres fanzines
+ \, mapping video et plein d'autres surprises vous attendent !\nPrix : Grat
+ uit !\nhttps://www.lafriche.org/evenements/familytech-10/
+LOCATION:Friche la Belle de Mai
+URL:https://www.lafriche.org/evenements/familytech-10/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:UP TOWN MUSIC BAND #25
@@ -710,8 +706,8 @@ UID:f9cf7da3f4d5@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:À partir de la pratique des jeux vidéo\, des ateliers pour e
  xplorer de manière créative les nouvelles technologies pour mieux les co
- mprendre et les réinventer. Une proposition de CHRONIQUES\nPrix : Gratuit
-  !\nhttps://www.lafriche.org/evenements/numeritech-9/
+ mprendre et les réinventer.\nPrix : Gratuit !\nhttps://www.lafriche.org/e
+ venements/numeritech-9/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/numeritech-9/
 END:VEVENT
@@ -752,14 +748,13 @@ URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/39339551
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Terre ludique
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
+DTSTART;TZID=Europe/Paris:20270117T143000
+DTEND;TZID=Europe/Paris:20270117T163000
 UID:cca028a7c279@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Jeux d’adresse\, jeux coopératifs\, jeux de construction\, 
- jouets et jeux traditionnels d’ici et d’ailleurs... Une proposition de
-  l'association Terre Ludique\nPrix : Gratuit !\nhttps://www.lafriche.org/e
- venements/terre-ludique/
+ jouets et jeux traditionnels d’ici et d’ailleurs...\nPrix : Gratuit !
+ \nhttps://www.lafriche.org/evenements/terre-ludique/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/terre-ludique/
 END:VEVENT
@@ -972,38 +967,10 @@ DTEND;TZID=Europe/Paris:20270122T223000
 UID:42a424f6abb2@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:EXTRA invite 55ASKY au Petit Cab pour un headline show de 70 m
- inutes entre hyperpop\, digicore\, rap et électro alternative. Une propos
- ition de EXTRA\nhttps://www.lafriche.org/evenements/55asky-1ere-partie-pet
- it-cab/
+ inutes entre hyperpop\, digicore\, rap et électro alternative.\nhttps://w
+ ww.lafriche.org/evenements/55asky-1ere-partie-petit-cab/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/55asky-1ere-partie-petit-cab/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FamilyTech
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-UID:5f514d2e9cdd@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Création d'hologrammes\, fabrication de vos propres fanzines
- \, mapping video et plein d'autres surprises vous attendent ! Une proposit
- ion de CHRONIQUES\nPrix : Gratuit !\nhttps://www.lafriche.org/evenements/f
- amilytech-10/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/familytech-10/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Jouer le jeu
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-UID:e82acb9af5ce@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Dans un dialogue entre un enfant et un adulte\, un jeu s’inv
- ente pour retarder le moment de partir. L’enfant en imagine les règles 
- petit à petit. L’objectif est juste de s’amuser encore\, de convoquer
-  la danse\, le chant\, le plaisir d’être...\nhttps://www.lafriche.org/e
- venements/jouer-le-jeu/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/jouer-le-jeu/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Présentation des fonds patrimoniaux de l'Alcazar
@@ -1027,6 +994,20 @@ CATEGORIES:culture
 DESCRIPTION:https://mucem.org/evenement/rever-la-mediterranee/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/rever-la-mediterranee/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jouer le jeu
+DTSTART;TZID=Europe/Paris:20270123T110000
+DTEND;TZID=Europe/Paris:20270123T114000
+UID:e82acb9af5ce@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Dans un dialogue entre un enfant et un adulte\, un jeu s’inv
+ ente pour retarder le moment de partir. L’enfant en imagine les règles 
+ petit à petit. L’objectif est juste de s’amuser encore\, de convoquer
+  la danse\, le chant\, le plaisir d’être...\nhttps://www.lafriche.org/e
+ venements/jouer-le-jeu/
+LOCATION:Friche la Belle de Mai
+URL:https://www.lafriche.org/evenements/jouer-le-jeu/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Visites guidées en LSF de «Manger les images»
@@ -1104,6 +1085,18 @@ CATEGORIES:culture
 DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/bleue-volute/
 LOCATION:Mucem - J4 / Esplanade
 URL:https://mucem.org/evenement/bleue-volute/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FamilyTech
+DTSTART;TZID=Europe/Paris:20270123T153000
+DTEND;TZID=Europe/Paris:20270123T173000
+UID:5f514d2e9cdd@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Création d'hologrammes\, fabrication de vos propres fanzines
+ \, mapping video et plein d'autres surprises vous attendent !\nPrix : Grat
+ uit !\nhttps://www.lafriche.org/evenements/familytech-10/
+LOCATION:Friche la Belle de Mai
+URL:https://www.lafriche.org/evenements/familytech-10/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:écoféminisme
@@ -2276,10 +2269,11 @@ URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/81919721
  _photomot
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Concert de clôture de Lecture Par Nature 2027
+SUMMARY:Concert - Loghofète\, ou le prénom perdu - Lecture Par Nature 10
+ ème édition
 DTSTART;TZID=Europe/Paris:20270220T180000
 DTEND;TZID=Europe/Paris:20270220T190000
-UID:2c42bfadcf10@marseille-agenda
+UID:5bcc18d9b693@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
  a.com/bibliotheque-lalcazar-marseille/events/17734407_concert-de-cloture-d

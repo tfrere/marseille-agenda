@@ -75,7 +75,7 @@
     "generator_model": "anthropic/claude-sonnet-5",
     "version": 1
    },
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "last_error": null,
    "last_event_count": 0,
    "content_hash": "8ed22d2e279a8099",
@@ -259,7 +259,7 @@
     "generator_model": "anthropic/claude-sonnet-5",
     "version": 1
    },
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "last_error": null,
    "last_event_count": 155,
    "content_hash": "8e56ed6af5cc8efa",
@@ -359,10 +359,10 @@
     "generator_model": "manual",
     "version": 2
    },
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "last_error": null,
    "last_event_count": 18,
-   "content_hash": "d5df0a706c4845e4",
+   "content_hash": "474924e737314654",
    "consecutive_failures": 0,
    "regenerations": 0,
    "next_generation": null,
@@ -448,11 +448,11 @@
     "generator_model": "induction",
     "version": 1
    },
-   "last_ok": "2026-12-24",
-   "last_error": "fetch: timed out",
+   "last_ok": "2026-12-26",
+   "last_error": null,
    "last_event_count": 2,
-   "content_hash": "772971bcda1bdbf5",
-   "consecutive_failures": 1,
+   "content_hash": "96d27880cba5f3cd",
+   "consecutive_failures": 0,
    "regenerations": 0,
    "next_generation": null,
    "load_more": null
@@ -534,7 +534,7 @@
     "generator_model": "anthropic/claude-sonnet-5",
     "version": 1
    },
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "last_error": null,
    "last_event_count": 7,
    "content_hash": "ba04ac5bdf62a8e2",
@@ -689,7 +689,7 @@
     "generator_model": "anthropic/claude-sonnet-5",
     "version": 1
    },
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "last_error": null,
    "last_event_count": 2,
    "content_hash": "2a8daa4ec5113b03",
@@ -914,7 +914,7 @@
     "generator_model": "anthropic/claude-sonnet-5",
     "version": 1
    },
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "last_error": null,
    "last_event_count": 0,
    "content_hash": "c37cf7422da035d7",
@@ -1079,7 +1079,7 @@
     "generator_model": "induction",
     "version": 1
    },
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "last_error": null,
    "last_event_count": 0,
    "content_hash": "d80f9f6c6f1d44bf",
@@ -1188,10 +1188,10 @@
     "generator_model": "anthropic/claude-sonnet-5",
     "version": 1
    },
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "last_error": null,
    "last_event_count": 65,
-   "content_hash": "dc43c2abb75d3307",
+   "content_hash": "98a9a46ac675bd9a",
    "consecutive_failures": 0,
    "regenerations": 0,
    "next_generation": null,
@@ -1393,7 +1393,7 @@
     "generator_model": "induction",
     "version": 1
    },
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "last_error": null,
    "last_event_count": 0,
    "content_hash": "e82e52a77eeb20cd",
@@ -1472,7 +1472,7 @@
     "generator_model": "induction",
     "version": 1
    },
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "last_error": null,
    "last_event_count": 12,
    "content_hash": "b99c23bf6cc3b301",
@@ -1544,7 +1544,7 @@
     "generator_model": "induction",
     "version": 1
    },
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "last_error": null,
    "last_event_count": 0,
    "content_hash": "2b383553d8404b3b",

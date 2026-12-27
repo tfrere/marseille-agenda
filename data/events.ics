@@ -133,31 +133,6 @@ LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/visites-flash/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Entrez libres
-DTSTART;VALUE=DATE:20261223
-DTEND;VALUE=DATE:20261227
-UID:ef8475769735@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Pendant la Biennale des Imaginaires Numériques\, le MédiaLab
-  propose de découvrir un ensemble d'activités créatives en lien avec la
-  résistance : Venez jouer en autonomie avec les codes de la vidéo survei
- llance\, de l’IA ou des techniques L...\nPrix : Gratuit !\nhttps://www.l
- afriche.org/evenements/entrez-libres-7/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/entrez-libres-7/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Visite flash
-DTSTART;TZID=Europe/Paris:20261226T150000
-DTEND;TZID=Europe/Paris:20261226T160000
-UID:936a982806a2@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Des visites commentées des expositions de 30 minutes.\nPrix :
-  Gratuit !\nhttps://www.lafriche.org/evenements/visite-flash-16/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/visite-flash-16/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Le goûter à histoires
 DTSTART;TZID=Europe/Paris:20261227T150000
 DTEND;TZID=Europe/Paris:20261227T154500
@@ -1231,8 +1206,8 @@ DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270131
 UID:7bc22a322a71@marseille-agenda
 CATEGORIES:culture
-DESCRIPTION:Duo de cirque sur rolla bolla dès 10 ans Une proposition de T
- héâtre Massalia\nhttps://www.lafriche.org/evenements/en-liesse/
+DESCRIPTION:Duo de cirque sur rolla bolla dès 10 ans\nhttps://www.lafrich
+ e.org/evenements/en-liesse/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/en-liesse/
 END:VEVENT
@@ -1290,24 +1265,10 @@ DTEND;TZID=Europe/Paris:20270129T223000
 UID:15b78200b91c@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Sam Quealy débarque au Petit Cab pour une performance explosi
- ve mêlant disco\, pop alternative\, danse\, mode et théâtralité punk. 
- Une proposition de EXTRA\nhttps://www.lafriche.org/evenements/sam-quealy-p
- etit-cab/
+ ve mêlant disco\, pop alternative\, danse\, mode et théâtralité punk.
+ \nhttps://www.lafriche.org/evenements/sam-quealy-petit-cab/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/sam-quealy-petit-cab/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:FamilyTech
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-UID:75f4e8e37a56@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Création d'hologrammes\, fabrication de vos propres fanzines
- \, mapping video et plein d'autres surprises vous attendent ! Une proposit
- ion de CHRONIQUES\nPrix : Gratuit !\nhttps://www.lafriche.org/evenements/f
- amilytech-10/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/familytech-10/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Visite multisensorielle de l'exposition « Manger les images »
@@ -1341,6 +1302,18 @@ CATEGORIES:culture
 DESCRIPTION:https://mucem.org/evenement/atelier-hip-hop/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/atelier-hip-hop/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FamilyTech
+DTSTART;TZID=Europe/Paris:20270130T153000
+DTEND;TZID=Europe/Paris:20270130T173000
+UID:75f4e8e37a56@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Création d'hologrammes\, fabrication de vos propres fanzines
+ \, mapping video et plein d'autres surprises vous attendent !\nPrix : Grat
+ uit !\nhttps://www.lafriche.org/evenements/familytech-10/
+LOCATION:Friche la Belle de Mai
+URL:https://www.lafriche.org/evenements/familytech-10/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Un objet\, une histoire
@@ -1847,17 +1820,6 @@ URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/44488195
  _journee-mondiale-de-la-langue-grecque
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Traversée
-DTSTART;VALUE=DATE:20270212
-DTEND;VALUE=DATE:20270213
-UID:346d9a483869@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Théâtre poétique et engagé dès 9 ans Une proposition de T
- héâtre Massalia\nhttps://www.lafriche.org/evenements/traversee/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/traversee/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Hyperboles
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270215
@@ -1913,12 +1875,12 @@ URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/65610806
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Traversée
-DTSTART;VALUE=DATE:20270213
-DTEND;VALUE=DATE:20270214
-UID:f5ff56e72397@marseille-agenda
+DTSTART;TZID=Europe/Paris:20270212T190000
+DTEND;TZID=Europe/Paris:20270212T210000
+UID:346d9a483869@marseille-agenda
 CATEGORIES:culture
-DESCRIPTION:Théâtre poétique et engagé dès 9 ans Une proposition de T
- héâtre Massalia\nhttps://www.lafriche.org/evenements/traversee/
+DESCRIPTION:Théâtre poétique et engagé dès 9 ans\nhttps://www.lafrich
+ e.org/evenements/traversee/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/traversee/
 END:VEVENT
@@ -2019,6 +1981,17 @@ DESCRIPTION:https://editionsacratie.com/le-paria-et-le-colon-une-autre-his
 LOCATION:CIRA Marseille
 URL:https://editionsacratie.com/le-paria-et-le-colon-une-autre-histoire-de
  -lantisemitisme/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Traversée
+DTSTART;TZID=Europe/Paris:20270213T190000
+DTEND;TZID=Europe/Paris:20270213T210000
+UID:f5ff56e72397@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Théâtre poétique et engagé dès 9 ans\nhttps://www.lafrich
+ e.org/evenements/traversee/
+LOCATION:Friche la Belle de Mai
+URL:https://www.lafriche.org/evenements/traversee/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Baby populaire
@@ -2162,22 +2135,10 @@ UID:e468acbf129f@marseille-agenda
 CATEGORIES:culture
 DESCRIPTION:Lewis OfMan revient en France en février 2027 avec son live 
  électrisant\, entre électro-pop solaire\, groove disco et énergie conta
- gieuse\, porté par son nouvel album 50KWTS. Une proposition de EXTRA\nhtt
- ps://www.lafriche.org/evenements/lewis-ofman-grand-cab/
+ gieuse\, porté par son nouvel album 50KWTS.\nhttps://www.lafriche.org/eve
+ nements/lewis-ofman-grand-cab/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/lewis-ofman-grand-cab/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:3 pM – 3 petits Moments
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270224
-UID:508ac6576366@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Duo danse et musique pour les bébés dès 6 mois Une proposit
- ion de Théâtre Massalia\nhttps://www.lafriche.org/evenements/3-pm-3-peti
- ts-moments/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/3-pm-3-petits-moments/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Proxémie
@@ -2191,6 +2152,17 @@ DESCRIPTION:Événement des bibliothèques de Marseille\nhttps://openagend
 LOCATION:Alcazar - Bibliothèque de l'Alcazar
 URL:https://openagenda.com/bibliotheque-lalcazar-marseille/events/3690500_
  proxemie-rencontre-informelle-autour-du-barnum-hall-dentree
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:3 pM – 3 petits Moments
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270224
+UID:508ac6576366@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Duo danse et musique pour les bébés dès 6 mois\nhttps://www
+ .lafriche.org/evenements/3-pm-3-petits-moments/
+LOCATION:Friche la Belle de Mai
+URL:https://www.lafriche.org/evenements/3-pm-3-petits-moments/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Ma mini-ferme
@@ -2638,26 +2610,12 @@ URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:What we talk about when we talk about skateboarding
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
+DTSTART;TZID=Europe/Paris:20270319T190000
+DTEND;TZID=Europe/Paris:20270319T210000
 UID:9244a093bb61@marseille-agenda
 CATEGORIES:culture
-DESCRIPTION:Spectacle en tricks dansés dès 10 ans Une proposition de Th
- éâtre Massalia\nhttps://www.lafriche.org/evenements/what-we-talk-about-w
- hen-we-talk-about-skateboarding/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/what-we-talk-about-when-we-talk-ab
- out-skateboarding/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:What we talk about when we talk about skateboarding
-DTSTART;VALUE=DATE:20270320
-DTEND;VALUE=DATE:20270321
-UID:63b38460c136@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Spectacle en tricks dansés dès 10 ans Une proposition de Th
- éâtre Massalia\nhttps://www.lafriche.org/evenements/what-we-talk-about-w
- hen-we-talk-about-skateboarding/
+DESCRIPTION:Spectacle en tricks dansés dès 10 ans\nhttps://www.lafriche.
+ org/evenements/what-we-talk-about-when-we-talk-about-skateboarding/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/what-we-talk-about-when-we-talk-ab
  out-skateboarding/
@@ -2681,6 +2639,18 @@ CATEGORIES:culture
 DESCRIPTION:https://mucem.org/evenement/un-courant-dair-over-the-sky/
 LOCATION:Mucem - J4 / Auditorium
 URL:https://mucem.org/evenement/un-courant-dair-over-the-sky/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:What we talk about when we talk about skateboarding
+DTSTART;TZID=Europe/Paris:20270320T170000
+DTEND;TZID=Europe/Paris:20270320T190000
+UID:63b38460c136@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Spectacle en tricks dansés dès 10 ans\nhttps://www.lafriche.
+ org/evenements/what-we-talk-about-when-we-talk-about-skateboarding/
+LOCATION:Friche la Belle de Mai
+URL:https://www.lafriche.org/evenements/what-we-talk-about-when-we-talk-ab
+ out-skateboarding/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Baby PaySans
@@ -2716,17 +2686,6 @@ URL:https://mucem.org/evenement/cycle-5-peinture-et-sculpture-freres-ennem
  is-ou-liens-intimes-xixe-xxe-siecles/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Albatros
-DTSTART;VALUE=DATE:20270324
-DTEND;VALUE=DATE:20270325
-UID:d8177284104d@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Récit en caravane dès 7 ans Une proposition de Théâtre Mas
- salia\nhttps://www.lafriche.org/evenements/albatros/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/albatros/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Sous nos yeux. Deux siècles d'archives photographiques
 DTSTART;TZID=Europe/Paris:20270324T100000
 DTEND;TZID=Europe/Paris:20270324T180000
@@ -2737,6 +2696,17 @@ DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/sous-nos-yeux-deux
 LOCATION:Mucem - J4 / Auditorium
 URL:https://mucem.org/evenement/sous-nos-yeux-deux-siecles-darchives-photo
  graphiques/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Albatros
+DTSTART;TZID=Europe/Paris:20270324T140000
+DTEND;TZID=Europe/Paris:20270324T151500
+UID:d8177284104d@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Récit en caravane dès 7 ans\nhttps://www.lafriche.org/evenem
+ ents/albatros/
+LOCATION:Friche la Belle de Mai
+URL:https://www.lafriche.org/evenements/albatros/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Entrez libres
@@ -2822,13 +2792,12 @@ URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Sens la foudre sous ma peau
-DTSTART;VALUE=DATE:20270402
-DTEND;VALUE=DATE:20270403
+DTSTART;TZID=Europe/Paris:20270402T190000
+DTEND;TZID=Europe/Paris:20270402T210000
 UID:c266940f6a18@marseille-agenda
 CATEGORIES:culture
-DESCRIPTION:Générations en dialogue sur l'amour dès 14 ans Une proposit
- ion de Théâtre Massalia\nhttps://www.lafriche.org/evenements/sens-la-fou
- dre-sous-ma-peau/
+DESCRIPTION:Générations en dialogue sur l'amour dès 14 ans\nhttps://www
+ .lafriche.org/evenements/sens-la-foudre-sous-ma-peau/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/sens-la-foudre-sous-ma-peau/
 END:VEVENT
@@ -2841,18 +2810,6 @@ CATEGORIES:culture
 DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/mucem-remix-3/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/mucem-remix-3/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sens la foudre sous ma peau
-DTSTART;VALUE=DATE:20270403
-DTEND;VALUE=DATE:20270404
-UID:16065997f19d@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Générations en dialogue sur l'amour dès 14 ans Une proposit
- ion de Théâtre Massalia\nhttps://www.lafriche.org/evenements/sens-la-fou
- dre-sous-ma-peau/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/sens-la-foudre-sous-ma-peau/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Baby PaySans
@@ -2875,6 +2832,17 @@ DESCRIPTION:https://mucem.org/evenement/visite-multisensorielle-de-lexposi
 LOCATION:Mucem - J4 / Salle d'exposition - R+2
 URL:https://mucem.org/evenement/visite-multisensorielle-de-lexposition-man
  ger-les-images/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sens la foudre sous ma peau
+DTSTART;TZID=Europe/Paris:20270403T190000
+DTEND;TZID=Europe/Paris:20270403T210000
+UID:16065997f19d@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Générations en dialogue sur l'amour dès 14 ans\nhttps://www
+ .lafriche.org/evenements/sens-la-foudre-sous-ma-peau/
+LOCATION:Friche la Belle de Mai
+URL:https://www.lafriche.org/evenements/sens-la-foudre-sous-ma-peau/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Dimanche entrée libre
@@ -2952,17 +2920,6 @@ LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Les séparables
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
-UID:9a85b9e56ac9@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Spectacle sur l'amitié dès 8 ans Une proposition de Théâtr
- e Massalia\nhttps://www.lafriche.org/evenements/les-separables/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/les-separables/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Baby populaire
 DTSTART;TZID=Europe/Paris:20270417T103000
 DTEND;TZID=Europe/Paris:20270417T111500
@@ -2981,6 +2938,17 @@ CATEGORIES:culture
 DESCRIPTION:https://mucem.org/evenement/visites-guidees-en-lsf-de-paysans/
 LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/visites-guidees-en-lsf-de-paysans/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Les séparables
+DTSTART;TZID=Europe/Paris:20270417T190000
+DTEND;TZID=Europe/Paris:20270417T210000
+UID:9a85b9e56ac9@marseille-agenda
+CATEGORIES:culture
+DESCRIPTION:Spectacle sur l'amitié dès 8 ans\nhttps://www.lafriche.org/e
+ venements/les-separables/
+LOCATION:Friche la Belle de Mai
+URL:https://www.lafriche.org/evenements/les-separables/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Champ libre !

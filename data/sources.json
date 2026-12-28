@@ -75,7 +75,7 @@
     "generator_model": "anthropic/claude-sonnet-5",
     "version": 1
    },
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "last_error": null,
    "last_event_count": 0,
    "content_hash": "8ed22d2e279a8099",
@@ -259,10 +259,10 @@
     "generator_model": "anthropic/claude-sonnet-5",
     "version": 1
    },
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "last_error": null,
-   "last_event_count": 155,
-   "content_hash": "52ce0e9e5422ccfd",
+   "last_event_count": 153,
+   "content_hash": "8e56ed6af5cc8efa",
    "consecutive_failures": 0,
    "regenerations": 0,
    "next_generation": null,
@@ -359,10 +359,10 @@
     "generator_model": "manual",
     "version": 2
    },
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "last_error": null,
-   "last_event_count": 32,
-   "content_hash": "75b4c8be82f83f5f",
+   "last_event_count": 31,
+   "content_hash": "0cd206db48b89485",
    "consecutive_failures": 0,
    "regenerations": 0,
    "next_generation": null,
@@ -449,10 +449,10 @@
     "version": 1
    },
    "last_ok": "2026-12-27",
-   "last_error": null,
+   "last_error": "fetch: timed out",
    "last_event_count": 2,
    "content_hash": "abbc3501ad24fa81",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "regenerations": 0,
    "next_generation": null,
    "load_more": null
@@ -534,7 +534,7 @@
     "generator_model": "anthropic/claude-sonnet-5",
     "version": 1
    },
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "last_error": null,
    "last_event_count": 7,
    "content_hash": "ba04ac5bdf62a8e2",
@@ -689,7 +689,7 @@
     "generator_model": "anthropic/claude-sonnet-5",
     "version": 1
    },
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "last_error": null,
    "last_event_count": 2,
    "content_hash": "2a8daa4ec5113b03",
@@ -914,7 +914,7 @@
     "generator_model": "anthropic/claude-sonnet-5",
     "version": 1
    },
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "last_error": null,
    "last_event_count": 0,
    "content_hash": "a20a5b789af13205",
@@ -1079,10 +1079,10 @@
     "generator_model": "induction",
     "version": 1
    },
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "last_error": null,
    "last_event_count": 0,
-   "content_hash": "ec4841ae5223d628",
+   "content_hash": "4199c37d7373c3f3",
    "consecutive_failures": 0,
    "regenerations": 0,
    "next_generation": null,
@@ -1188,7 +1188,7 @@
     "generator_model": "anthropic/claude-sonnet-5",
     "version": 1
    },
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "last_error": null,
    "last_event_count": 65,
    "content_hash": "98a9a46ac675bd9a",
@@ -1393,7 +1393,7 @@
     "generator_model": "induction",
     "version": 1
    },
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "last_error": null,
    "last_event_count": 0,
    "content_hash": "e82e52a77eeb20cd",
@@ -1472,7 +1472,7 @@
     "generator_model": "induction",
     "version": 1
    },
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "last_error": null,
    "last_event_count": 12,
    "content_hash": "b99c23bf6cc3b301",
@@ -1544,7 +1544,7 @@
     "generator_model": "induction",
     "version": 1
    },
-   "last_ok": "2026-12-27",
+   "last_ok": "2026-12-28",
    "last_error": null,
    "last_event_count": 0,
    "content_hash": "2b383553d8404b3b",

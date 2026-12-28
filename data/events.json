@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T06:19:53+01:00",
- "today": "2026-12-27",
+ "generated_at": "2026-12-28T06:23:04+01:00",
+ "today": "2026-12-28",
  "venues": [
   {
    "id": "amis-du-monde-diplomatique",
@@ -20,7 +20,7 @@
    "lat": 43.2966941,
    "lng": 5.3610825,
    "website": null,
-   "event_count": 154
+   "event_count": 152
   },
   {
    "id": "manifesten",
@@ -368,7 +368,7 @@
    "verifier": "accept",
    "verifier_reason": "The post is a forward-looking announcement (\"Début le jeudi 17 sept\", \"Début des cours : Jeudi 17 septembre 2026\") and the flyer confirms the extracted slot for that very date: \"Ce jeudi 17 septembre : cours de 17h45 à 18h45\", with the regular slot \"Dès le jeudi 24 septembre : cours de 19h00 à 20h00\" applying only from the following week. The venue matches exactly (\"La Colorada — 76 rue Consolat, 13001 Marseille\"), nothing is cancelled (\"Places limitées\" is not a sell-out), and 17 September 2026 is indeed a jeudi as written.",
    "first_seen": "2026-09-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3005,
    "lng": 5.387
   },
@@ -404,7 +404,7 @@
    "verifier": "accept",
    "verifier_reason": "The caption announces a real, dated public event at the stated venue: \"A partir del sábado 26 de setiembre Les es parte de la familia de La Colorada\", \"Todos los sábados de 10h - 11h45\", \"Precio por curso de 15 euros\", \"📍 La Colorada Marsella, 76 rue Consolat, 13001 Marseille\". Publication date 2026-09-15 precedes the start date, and 26 September 2026 is indeed a Saturday, consistent with the written weekday; no contradiction or cancellation wording appears.",
    "first_seen": "2026-09-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3005,
    "lng": 5.387
   },
@@ -440,7 +440,7 @@
    "verifier": "accept",
    "verifier_reason": "Caption announces a new, dated workshop: \"Nuevo taller a La Colorada... CLUB DE DESSIN... Desde el 30 de setiembre, 2 veces por mes\", with \"Dos miércoles al mes / 17h - 18h45 / Precio: 15€\". 30 September 2026 is indeed a mercredi, matches the 17:00–18:45 slot, and the venue is La Colorada; no cancellation or recap language. Note only that the end_date 2027-01-31 is not stated in the post (the series length is open-ended), which does not contradict anything written.",
    "first_seen": "2026-09-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3005,
    "lng": 5.387
   },
@@ -469,13 +469,13 @@
    "source_url": "https://www.lafriche.org/agenda/",
    "source_kind": "html",
    "evidence": [
-    "[2026-12-27] (https://www.lafriche.org/evenements/ce-que-nous-voyons-nous-regarde/) Festival Les Instants Vidéo (https://www.lafriche.org/temps-forts/festival-les-instants-video-2/) Exposition (https://www.lafriche.org/agenda/?categorie=exposition) Numérique (https://www.lafriche.org/agenda/?categor",
-    "same entry listed on every day from 2026-12-27 to 2027-01-17"
+    "[2026-12-30] (https://www.lafriche.org/evenements/ce-que-nous-voyons-nous-regarde/) Festival Les Instants Vidéo (https://www.lafriche.org/temps-forts/festival-les-instants-video-2/) Exposition (https://www.lafriche.org/agenda/?categorie=exposition) Numérique (https://www.lafriche.org/agenda/?categor",
+    "same entry listed on every day from 2026-12-30 to 2027-01-17"
    ],
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms the exhibition 'Ce que nous voyons nous regarde' starting on [2026-11-04] with hours '14h-19h' at URL https://www.lafriche.org/evenements/ce-que-nous-voyons-nous-regarde/.",
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -511,7 +511,7 @@
    "verifier": "accept",
    "verifier_reason": "The caption announces a future event: \"À partir du dimanche 8 novembre 2026, retrouvons-nous chaque dimanche\" with \"🕑 De 14h à 16h\" and \"📍 Studio Accrorap, 2ᵉ étage de la Manufacture, La Friche la Belle de Mai\". The start date 2026-11-08 is a Sunday (matching \"dimanche 8 novembre 2026\"), is after the publication date (2026-11-06), the 14:00 time matches \"De 14h à 16h\", the venue is inside La Friche la Belle de Mai, and the post is an announcement (not a recap) with no cancellation.",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -574,13 +574,13 @@
    "source_url": "https://www.lafriche.org/agenda/",
    "source_kind": "html",
    "evidence": [
-    "[2026-12-27] (https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/) Exposition (https://www.lafriche.org/agenda/?categorie=exposition) Le Mauvais œil 89 : Daisuke Ichiba (https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/) Une proposition de Le Dernier Cri Expos",
-    "same entry listed on every day from 2026-12-27 to 2027-01-25"
+    "[2026-12-28] (https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/) Exposition (https://www.lafriche.org/agenda/?categorie=exposition) Le Mauvais œil 89 : Daisuke Ichiba (https://www.lafriche.org/evenements/le-mauvais-oeil-89-daisuke-ichiba/) Une proposition de Le Dernier Cri Expos",
+    "same entry listed on every day from 2026-12-28 to 2027-01-25"
    ],
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'jeudi 26 novembre' with time '10h', matching the extracted exhibition 'Le mauvais œil 89 : Daisuke Ichiba'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -615,75 +615,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-27",
-   "lat": 43.2966941,
-   "lng": 5.3610825
-  },
-  {
-   "uid": "dddfc5f473ce",
-   "venue_id": "mucem",
-   "venue_name": "Mucem",
-   "category": "culture",
-   "title": "Le goûter à histoires",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-27",
-   "start_time": "15:00:00",
-   "end_date": null,
-   "end_time": "15:45:00",
-   "location_name": "J4",
-   "url": "https://mucem.org/evenement/le-gouter-a-histoires/",
-   "price": null,
-   "summary": null,
-   "status": "scheduled",
-   "event_type": null,
-   "free": false,
-   "recurring": false,
-   "image": "img/dddfc5f473ce.webp",
-   "image_source": "https://mucem.org/uploads/2025/10/histoire-de-gouter_Fanny-768x480.png",
-   "source_url": "https://mucem.org/api/mainApi/posts/evenement?upcoming=1&perPage=100",
-   "source_kind": "json",
-   "evidence": [
-    "Le goûter à histoires | 20261227 | 15:00"
-   ],
-   "verifier": null,
-   "verifier_reason": null,
-   "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
-   "lat": 43.2966941,
-   "lng": 5.3610825
-  },
-  {
-   "uid": "ba603e1824c2",
-   "venue_id": "mucem",
-   "venue_name": "Mucem",
-   "category": "culture",
-   "title": "Gâteaux d’art",
-   "title_truncated": false,
-   "title_completed_from": null,
-   "start_date": "2026-12-27",
-   "start_time": "15:30:00",
-   "end_date": null,
-   "end_time": "17:00:00",
-   "location_name": "J4",
-   "url": "https://mucem.org/evenement/gateaux-dart/",
-   "price": "Gratuit",
-   "summary": null,
-   "status": "scheduled",
-   "event_type": null,
-   "free": true,
-   "recurring": false,
-   "image": "img/ba603e1824c2.webp",
-   "image_source": "https://mucem.org/uploads/2026/09/1.atelier-patisserie_1280x800-768x480.jpg",
-   "source_url": "https://mucem.org/api/mainApi/posts/evenement?upcoming=1&perPage=100",
-   "source_kind": "json",
-   "evidence": [
-    "Gâteaux d’art | 20261227 | 15:30"
-   ],
-   "verifier": null,
-   "verifier_reason": null,
-   "first_seen": "2026-10-06",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -717,7 +649,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -751,7 +683,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -785,7 +717,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Marché paysan' is scheduled on 'lundi 28 décembre' from '16h-20h' with URL 'https://www.lafriche.org/evenements/marche-paysan/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -819,7 +751,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -888,7 +820,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -922,7 +854,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -956,7 +888,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -990,7 +922,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1024,7 +956,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'dimanche 3 janvier' [2027-01-03] for 'Terre ludique' at https://www.lafriche.org/evenements/terre-ludique/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -1058,7 +990,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-06",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1092,7 +1024,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1126,7 +1058,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'L'Ecole des femmes' running '5 - 24 janvier 2027' with the corresponding URL.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -1160,7 +1092,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1194,7 +1126,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -1228,7 +1160,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -1297,7 +1229,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -1331,7 +1263,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1365,7 +1297,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -1399,7 +1331,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1433,7 +1365,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1467,7 +1399,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Le Cryptozoologue' is scheduled on 2027-01-09 with matching URL and description ('Dans ce spectacle déambulatoire...').",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -1501,7 +1433,7 @@
    "verifier": "accept",
    "verifier_reason": "The event is scheduled for 2027-01-09 with 'Visite flash' tours at '15h / 16h / 17h' at https://www.lafriche.org/evenements/visite-flash-16/.",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -1535,7 +1467,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'FamilyTech' is scheduled under [2027-01-09] with matching URL and details ('Création d'hologrammes...').",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -1569,7 +1501,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt clearly lists 'UP TOWN MUSIC BAND #25' on '10 Jan 2027' at '18:30' at '@ Le Molotov'.",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -1603,7 +1535,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly confirms 'Le Chant des Oiseaux' on '11 janvier 2027' with the corresponding URL.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -1637,7 +1569,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1671,7 +1603,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1705,7 +1637,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -1739,7 +1671,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -1773,7 +1705,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -1842,7 +1774,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -1876,7 +1808,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1910,7 +1842,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1944,7 +1876,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -1978,7 +1910,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2012,7 +1944,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2046,7 +1978,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2080,7 +2012,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2114,7 +2046,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2148,7 +2080,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2182,7 +2114,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2216,7 +2148,7 @@
    "verifier": "accept",
    "verifier_reason": "The event is confirmed for 2027-01-16 starting at 15h with slots at '15h / 16h / 17h' ('Visite flash', 'Gratuit !').",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -2250,7 +2182,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'NumériTech' is listed under machine date [2027-01-16] with time '15h30-17h30', URL 'https://www.lafriche.org/evenements/numeritech-9/', and price 'Gratuit !'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -2284,7 +2216,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2318,7 +2250,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2352,7 +2284,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2386,7 +2318,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Terre ludique' is confirmed for dimanche 17 janvier 2027 ('[2027-01-17] dimanche 17 janvier') with URL 'https://www.lafriche.org/evenements/terre-ludique/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -2420,7 +2352,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-05",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2454,7 +2386,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2488,7 +2420,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2522,7 +2454,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2556,7 +2488,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -2590,7 +2522,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Gorfou-Tornade' is confirmed for '20 - 27 janvier 2027' with matching URL.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -2624,7 +2556,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2693,7 +2625,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2727,7 +2659,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2761,7 +2693,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2795,7 +2727,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2829,7 +2761,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2863,7 +2795,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2897,7 +2829,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2931,7 +2863,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -2965,7 +2897,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms the concert '55ASKY + 1ère partie' on 2027-01-22 (followed by 'samedi 23 janvier' for the next day) from '19h30-22h30'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -2999,7 +2931,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -3033,7 +2965,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3067,7 +2999,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Jouer le jeu' is scheduled for 'samedi 23 janvier' ([2027-01-23]) with matching URL and details.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -3101,7 +3033,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3135,7 +3067,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3169,7 +3101,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -3203,7 +3135,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3237,7 +3169,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3271,7 +3203,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3305,7 +3237,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3339,7 +3271,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'FamilyTech' is scheduled for 2027-01-23 at the matching URL, confirmed by '[2027-01-23]' and 'dimanche 24 janvier'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -3373,7 +3305,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly lists 'Le samedi 23 janvier 2027 à 17 heures L’écoféminisme' under 'Prochaines causeries'.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3003,
    "lng": 5.3852
   },
@@ -3407,7 +3339,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3441,7 +3373,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3475,7 +3407,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3509,7 +3441,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3543,7 +3475,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3577,7 +3509,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3611,7 +3543,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'L'hors-présence ou Chimères du pays de Morsan' running '27 - 30 janvier 2027' with URL 'https://theatre-lacriee.com/programmation/evenements/lhors-presence'.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -3645,7 +3577,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -3679,7 +3611,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -3749,7 +3681,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'En liesse' is listed under machine date [2027-01-28] matching the subsequent 'vendredi 29 janvier' header with url https://www.lafriche.org/evenements/en-liesse/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -3783,7 +3715,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Gorfou-Tornade' on '29 - 30 janvier 2027' with URL 'https://theatre-lacriee.com/programmation/evenements/gorfou-tornade-astronef'.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -3817,7 +3749,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3851,7 +3783,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2953,
    "lng": 5.3815
   },
@@ -3885,7 +3817,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Sam Quealy' is scheduled for [2027-01-29] from '19h-22h30' at the given URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -3919,7 +3851,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3953,7 +3885,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -3987,7 +3919,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4021,7 +3953,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'FamilyTech' is confirmed for 2027-01-30 by the excerpt marker '[2027-01-30]' and matching URL 'https://www.lafriche.org/evenements/familytech-10/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -4055,7 +3987,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4089,7 +4021,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -4123,7 +4055,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4157,7 +4089,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4191,7 +4123,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4225,7 +4157,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -4259,7 +4191,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Fusées' runs '3 - 6 février 2027' at https://theatre-lacriee.com/programmation/evenements/fusees.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -4293,7 +4225,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -4327,7 +4259,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -4396,7 +4328,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -4430,7 +4362,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4464,7 +4396,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'La Peau des autres' is scheduled for '5 - 6 février 2027' with matching URL.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -4498,7 +4430,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4532,7 +4464,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -4566,7 +4498,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -4600,7 +4532,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -4634,7 +4566,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -4668,7 +4600,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4702,7 +4634,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4736,7 +4668,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4770,7 +4702,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -4804,7 +4736,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms '6 Fév 2027 @ Le Molotov / 20:30' for 'JOZEF VAN WISSEM' with URL 'https://lemolotov.com/events/jozef-van-wissem-2/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -4838,7 +4770,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4872,7 +4804,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly lists '7 Fév 2027 @ Le Dodu / 19:30' for 'THE OCEAN + A.A. Williams' at 'https://lemolotov.com/events/the-ocean-a-a-williams/'.",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -4906,7 +4838,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4940,7 +4872,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -4974,7 +4906,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5008,7 +4940,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5042,7 +4974,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Comme un vertige...' is confirmed for 10 - 13 février 2027 with matching URL and scheduled status.",
    "first_seen": "2026-10-10",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -5076,7 +5008,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5110,7 +5042,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5144,7 +5076,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5178,7 +5110,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5212,7 +5144,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5246,7 +5178,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5315,7 +5247,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5349,7 +5281,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5383,7 +5315,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5417,7 +5349,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5451,7 +5383,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Hyperboles' scheduled for '12 - 14 février 2027' at the corresponding URL.",
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -5485,7 +5417,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5519,7 +5451,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5553,7 +5485,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5587,7 +5519,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Traversée' is confirmed for 2027-02-12 (supported by the following heading 'samedi 13 février' for 2027-02-13) at https://www.lafriche.org/evenements/traversee/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -5621,7 +5553,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-28",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5655,7 +5587,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5689,7 +5621,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5723,7 +5655,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5757,7 +5689,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5791,7 +5723,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5825,7 +5757,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -5859,7 +5791,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly lists 'Le samedi 13 février 2027 à 17 heures' for 'Le paria et le colon : une autre histoire de l’antisémitisme' under 'Prochaines causeries'.",
    "first_seen": "2026-11-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3003,
    "lng": 5.3852
   },
@@ -5893,7 +5825,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Traversée' is listed for '[2027-02-13]' (confirmed by following heading 'mercredi 17 février' for 2027-02-17) at URL 'https://www.lafriche.org/evenements/traversee/'.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -5927,7 +5859,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5961,7 +5893,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -5995,7 +5927,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6029,7 +5961,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6063,7 +5995,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6097,7 +6029,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6131,7 +6063,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6200,7 +6132,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6234,7 +6166,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms 'Les temps incertains' from '18 - 20 février 2027' at 'https://theatre-lacriee.com/programmation/evenements/les-temps-incertains'.",
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -6268,7 +6200,7 @@
    "verifier": "accept",
    "verifier_reason": "The play 'Marie Stuart' is confirmed for '18 - 20 février 2027' with matching URL and upcoming status.",
    "first_seen": "2026-11-15",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -6302,7 +6234,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Lewis OfMan au Grand Cab' is scheduled for 2027-02-18 from '19h30-22h30', matching the URL and details in the excerpt.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -6336,7 +6268,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6371,7 +6303,7 @@
    "verifier": "accept",
    "verifier_reason": "The event is confirmed by the excerpt showing 'samedi 20 février' [2027-02-20] with '3 pM – 3 petits Moments' and matching URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -6406,7 +6338,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6440,7 +6372,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6474,7 +6406,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6508,7 +6440,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6542,7 +6474,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6576,7 +6508,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6610,7 +6542,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6644,7 +6576,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6678,7 +6610,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6712,7 +6644,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6746,7 +6678,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6816,7 +6748,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6850,7 +6782,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6884,7 +6816,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6919,7 +6851,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -6953,7 +6885,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -6988,7 +6920,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7022,7 +6954,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7056,7 +6988,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -7090,7 +7022,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7124,7 +7056,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7158,7 +7090,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7227,7 +7159,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7261,7 +7193,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7295,7 +7227,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7329,7 +7261,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7363,7 +7295,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7397,7 +7329,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'MØL * WARM UP HEADBANG FESTIVAL*' is explicitly scheduled for '9 Mar 2027' at '20:00' at '@ Le Molotov' with matching URL.",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -7431,7 +7363,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'La Rive' is scheduled for '10 - 19 mars 2027' with the corresponding URL confirmed in the excerpt.",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2924,
    "lng": 5.368
   },
@@ -7500,7 +7432,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7534,7 +7466,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7568,7 +7500,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7602,7 +7534,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7636,7 +7568,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt clearly lists '14 Mar 2027 @ Le Molotov / 18:30' for 'UP TOWN MUSIC BAND #26' at 5€.",
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -7670,7 +7602,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7739,7 +7671,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'What we talk about when we talk about skateboarding' is scheduled for 2027-03-19 at 19h as confirmed by the excerpt.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -7773,7 +7705,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7807,7 +7739,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-30",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7841,7 +7773,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'What we talk about when we talk about skateboarding' is scheduled for '[2027-03-20]' at '17h' with matching URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -7875,7 +7807,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7909,7 +7841,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7943,7 +7875,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -7977,7 +7909,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8011,7 +7943,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Albatros' is confirmed for 'mercredi 24 mars' (2027-03-24) at the URL https://www.lafriche.org/evenements/albatros/.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -8080,7 +8012,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8114,7 +8046,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8148,7 +8080,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8182,7 +8114,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8216,7 +8148,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8285,7 +8217,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt confirms the event 'Sens la foudre sous ma peau' scheduled under '[2027-04-02]' (preceding 'samedi 3 avril' [2027-04-03]) at Théâtre Massalia.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -8319,7 +8251,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8353,7 +8285,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8387,7 +8319,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8421,7 +8353,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Sens la foudre sous ma peau' is confirmed for date [2027-04-03] at Théâtre Massalia with the matching URL.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -8455,7 +8387,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8489,7 +8421,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8558,7 +8490,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8592,7 +8524,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8661,7 +8593,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8695,7 +8627,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8729,7 +8661,7 @@
    "verifier": "accept",
    "verifier_reason": "The event 'Les séparables' is scheduled for 2027-04-17 (confirmed by the subsequent 'mercredi 21 avril' anchor for 2027-04-21) at Friche la Belle de Mai.",
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.3105,
    "lng": 5.3906
   },
@@ -8763,7 +8695,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8798,7 +8730,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8867,7 +8799,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8901,7 +8833,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8935,7 +8867,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -8969,7 +8901,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9003,7 +8935,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly lists '25 Avr 2027 @ Le Molotov / 20:00' for 'LONE ASSEMBLY + Alice Kean' at URL 'https://lemolotov.com/events/lone-assembly-alice-kean/'.",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -9037,7 +8969,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9106,7 +9038,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9140,7 +9072,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9174,7 +9106,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9208,7 +9140,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9242,7 +9174,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9311,7 +9243,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9345,7 +9277,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9379,7 +9311,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9413,7 +9345,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9447,7 +9379,7 @@
    "verifier": "accept",
    "verifier_reason": "The excerpt explicitly confirms '9 Mai 2027 @ Le Molotov / 18:30' for 'UP TOWN MUSIC BAND #27' at 'https://lemolotov.com/events/up-town-music-band-27/'.",
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2938,
    "lng": 5.3835
   },
@@ -9481,7 +9413,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-19",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9550,7 +9482,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9584,7 +9516,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9618,7 +9550,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9652,7 +9584,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9755,7 +9687,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9824,7 +9756,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9858,7 +9790,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9927,7 +9859,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -9961,7 +9893,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10030,7 +9962,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10099,7 +10031,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10133,7 +10065,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10202,7 +10134,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-12",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10236,7 +10168,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10305,7 +10237,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -10339,7 +10271,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10513,7 +10445,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10652,7 +10584,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10686,7 +10618,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.299,
    "lng": 5.3767
   },
@@ -10720,7 +10652,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10754,7 +10686,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   },
@@ -10788,7 +10720,7 @@
    "verifier": null,
    "verifier_reason": null,
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-28",
    "lat": 43.2966941,
    "lng": 5.3610825
   }

@@ -133,38 +133,6 @@ LOCATION:Mucem - J4
 URL:https://mucem.org/evenement/visites-flash/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Le goûter à histoires
-DTSTART;TZID=Europe/Paris:20261228T150000
-DTEND;TZID=Europe/Paris:20261228T154500
-UID:376339284c2a@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:https://mucem.org/evenement/le-gouter-a-histoires/
-LOCATION:Mucem - J4
-URL:https://mucem.org/evenement/le-gouter-a-histoires/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Gâteaux d’art
-DTSTART;TZID=Europe/Paris:20261228T153000
-DTEND;TZID=Europe/Paris:20261228T170000
-UID:3ba295a1c714@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Prix : Gratuit\nhttps://mucem.org/evenement/gateaux-dart/
-LOCATION:Mucem - J4
-URL:https://mucem.org/evenement/gateaux-dart/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Marché paysan
-DTSTART;TZID=Europe/Paris:20261228T160000
-DTEND;TZID=Europe/Paris:20261228T200000
-UID:57be34ea747e@marseille-agenda
-CATEGORIES:culture
-DESCRIPTION:Le traditionnel marché des producteurs\, tous les lundis\, po
- ur faire ses courses\nPrix : Entrée libre\nhttps://www.lafriche.org/evene
- ments/marche-paysan/
-LOCATION:Friche la Belle de Mai
-URL:https://www.lafriche.org/evenements/marche-paysan/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Le banquet des images
 DTSTART;TZID=Europe/Paris:20261230T110000
 DTEND;TZID=Europe/Paris:20261230T130000
@@ -3244,13 +3212,12 @@ URL:https://www.lafriche.org/evenements/entrez-libres-7/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:La fabuleuse histoire de BasarKus
-DTSTART;VALUE=DATE:20270522
-DTEND;VALUE=DATE:20270523
+DTSTART;TZID=Europe/Paris:20270522T100000
+DTEND;TZID=Europe/Paris:20270522T160000
 UID:524f97d68d4c@marseille-agenda
 CATEGORIES:culture
-DESCRIPTION:Duo d'acrobatie et de jonglage dès 3 ans Une proposition de T
- héâtre Massalia\nhttps://www.lafriche.org/evenements/la-fabuleuse-histoi
- re-de-basarkus/
+DESCRIPTION:Duo d'acrobatie et de jonglage dès 3 ans\nhttps://www.lafrich
+ e.org/evenements/la-fabuleuse-histoire-de-basarkus/
 LOCATION:Friche la Belle de Mai
 URL:https://www.lafriche.org/evenements/la-fabuleuse-histoire-de-basarkus/
 END:VEVENT
